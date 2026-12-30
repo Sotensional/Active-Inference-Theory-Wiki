@@ -244,6 +244,7 @@ async function renderGraph(graph: HTMLElement, fullSlug: FullSlug) {
       if (d.tags.includes("Regular")) return "#44AA99"      // teal
       if (d.tags.includes("Assumption")) return "#332288"   // purple
       if (d.tags.includes("Relational")) return "#882255"    // magenta
+      if (d.tags.includes("Definition")) return "#117733"   // green
     }
     
     // Default grey for nodes without specified tags

@@ -23,4 +23,4 @@ Assumes [[Assuming systems show NESS]]
 ***
 #Sentence
 
-#ToDo
+#Definition
