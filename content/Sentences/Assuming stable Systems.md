@@ -1,6 +1,6 @@
 The dynamics $f(x)$ do not themselves change with time.
 ***
-$$ f^*(x) $$
+$$ \frac{\partial f(x,t)}{\partial t} = 0 $$
 ***
 ### Evidence
 ##### Supporting

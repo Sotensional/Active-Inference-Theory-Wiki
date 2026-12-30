@@ -1,7 +1,7 @@
-Sentence
+[[Terms/Expected Free Energy|Expected free energy]] is the sum of risk, the expected [[Terms/Complexity|complexity]], and [[Terms/Ambiguity|ambiguity]], the expected [[Terms/Accuracy|inaccuracy]].
 ***
-$$G(\pi)= \mathbf{E}_{p(e_t,\pi_t)|\pi_t)}[\ln p(e_t|\pi_t,\pi_0)- \ln p^*(e,\pi)] $$
-$$= \underbrace{\mathbf{E}_{p(e_t,\pi_t)|\pi_t}[-\ln p^*(\pi|e)]}_{\text{Ambiguity}}+\underbrace{D_{KL}[p(e_t|\pi_t,\pi_0)\|p^*(e)]}_{\text{Risk}}$$
+$$G(\pi)= \mathbf{E}_{p(e_t,\pi_t|\pi_0)}[\ln p(e_t|\pi_t,\pi_0)- \ln p^*(e,\pi)] $$
+$$= \underbrace{\mathbf{E}_{p(e_t,\pi_t|\pi_0)}[-\ln p^*(\pi|e)]}_{\text{Ambiguity}}+\underbrace{D_{KL}[p(e_t|\pi_t,\pi_0)\|p^*(e)]}_{\text{Risk}}$$
 ***
 ### Evidence
 ##### Supporting

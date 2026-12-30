@@ -5,14 +5,14 @@ $$ \mathbb{E}_{p^*(i|e,b)}[f_e(x)] = (\Gamma_{e,e} - Q_{e,e})\nabla_e \ln p^*(e,
 
 using the marginal flow lemma, while $\alpha = (a, i)$: 
 
-$$ f_\alpha(x) = (\Gamma \alpha\alpha − Q_{\alpha\alpha})\nabla_\alpha \ln p^*(i, s, a) $$
+$$ f_\alpha(x) = (\Gamma_{\alpha\alpha} − Q_{\alpha\alpha})\nabla_\alpha \ln p^*(i, s, a) $$
 
 series of mathematical ‘inflationary devices’ (adding and subtracting the same quantity,so the total is 0, in order to introduce it to the equation) to express this surprisal in terms of its interaction with the external states beyond the blanket.
 
 $$ − \ln p^*(i, s, a) = E_{p^*(e|i,s,a)}  [ − \ln p^*(i, s, a)]$$
 $$ = E_{p^*(e|i,s,a)}  [ \ln p^*(e|i, s, a) − \ln p^*(e, i, s, a)]$$
 $$ = E_{p^*(e|i,s,a)}  [ \ln p^*(e|i, s, a) − \ln p^*(i,s,a|e) - \ln p^*(e)]$$
-$$ = \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \underbrace{D_{KL}[p*(e|i,s,a)\|p(e)]}_{\text{Complexity}}$$
+$$ = \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \underbrace{D_{KL}[p^*(e|i,s,a)\|p(e)]}_{\text{Complexity}}$$
 ***
 ### Evidence
 ##### Supporting

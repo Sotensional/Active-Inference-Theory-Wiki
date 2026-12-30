@@ -1,6 +1,6 @@
 Existing dynamics ([[System]]) can be expressed in terms of a Langevin stochastic differential equation.
 ***
-$$ \frac{dx}{dy}= f(x) + \omega$$
+$$ \frac{dx}{dt}= f(x) + \omega$$
 $$ \dot{x} = f(x,t) + \omega$$
 ***
 ### Evidence
@@ -22,7 +22,6 @@ Underlying Assumptions:
 [[Assuming Noise is Gaussian]]
 [[Assuming Noise is additive]]
 [[Assuming Noise is white]]
-[[Assuming stable Systems]]
 [[Assuming stable Systems]]
 [[Assuming systems show NESS]]
 [[Assuming unitary NESS]]

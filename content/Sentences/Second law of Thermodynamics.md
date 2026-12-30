@@ -1,6 +1,7 @@
-In closed systems entropy tends to increase.
+In isolated systems entropy tends to increase.
 ***
-$$dS = \frac{\delta Q}{T}$$
+$$ dS \geq \frac{\delta Q}{T} $$
+$S$: entropy; $\delta Q$: heat received; $T$: temperature. Equality holds for reversible processes; in an isolated system $\delta Q = 0$ and therefore $dS \geq 0$.
 ***
 ### Evidence
 ##### Supporting

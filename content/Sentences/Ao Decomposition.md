@@ -1,6 +1,6 @@
 Through application of the Ao (or Helmholtz) decomposition on the [[Systems exists|Langevin stochastic differential equation]] the system can be decomposed into [[Solenoidal Flow|solenoidal]] (rotational) and [[Dissipation|gradient]] (dissipative) components.  
 ***
-$$ \dot{x}= (\Gamma-Q){\nabla}_x\ln p^x(x) $$
+$$ \dot{x}= (\Gamma-Q){\nabla}_x\ln p^*(x) $$
 ***
 ### Evidence
 ##### Supporting

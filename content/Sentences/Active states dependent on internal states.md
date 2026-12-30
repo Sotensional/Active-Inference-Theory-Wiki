@@ -1,7 +1,7 @@
 Active states are blanket states that are causal children of the internal states; not of external states. 
 ***
 $$ a|i $$
-$$ \not= s|e $$
+$$ \not= a|e $$
 ***
 ### Evidence
 ##### Supporting

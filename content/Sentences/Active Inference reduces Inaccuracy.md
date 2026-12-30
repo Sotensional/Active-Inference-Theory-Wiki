@@ -1,6 +1,6 @@
 In this decomposition of [[Variational Free Energy|Variational Free Energy]] only [[Accuracy|Inaccuracy]] depends on [[Active States|active states]]. This describes systems at equilibrium, maintaining equilibrium.
 ***
-$$ \mathcal{F}(i,s,a)= \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \underbrace{D_{KL}[p*(e|i,s,a)\|p(e)]}_{\text{Complexity}}$$
+$$ \mathcal{F}(i,s,a)= \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \underbrace{D_{KL}[p^*(e|i,s,a)\|p(e)]}_{\text{Complexity}}$$
 ***
 ### Evidence
 ##### Supporting
