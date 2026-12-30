@@ -13,6 +13,7 @@ $$
 | Da Costa et al. 2021 | Bayesian mechanics for stationary processes                         |                              | [](http://dx.doi.org/10.1098/rspa.2021.0518)       |
 | Friston & Frith 2015 | Active inference, communication and hermeneutics                    |                              | [](http://dx.doi.org/10.1016/j.cortex.2015.03.025) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 8 · cited (Friston 2019 [3]) · Synchronisation map lets internal states track externals: "in terms of internal states ‘sensing’ or ‘tracking’ external states through the Markov blanket" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 104 · empirical · Internal states track external motion in simulation: "the real motion lies, almost universally, within the 90% confidence intervals that are based on the variational density" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

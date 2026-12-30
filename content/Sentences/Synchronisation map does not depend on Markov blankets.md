@@ -10,6 +10,7 @@ In linear [[Terms/System|systems]], an invertible mapping between most likely in
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 26 · cited (Parr et al. 2020 [4]) · Synchronisation map follows from a Markov blanket: "The FEP often states that the existence of this mapping is a consequence of a Markov blanket" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 95 · argued · Internal mode maps onto external mode: "there must be a mapping between the most likely internal and external states, when conditioned on blanket states" | [](https://arxiv.org/abs/1906.10184) |
 
 ***
 ### Connections

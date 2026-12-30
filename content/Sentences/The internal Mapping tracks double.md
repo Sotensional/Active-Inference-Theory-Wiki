@@ -11,6 +11,7 @@ $$ \mathcal{I}(e) = \frac{\partial^2D_{KL}[p(e;\mathbf{e})\|(q(e;\mathbf{e}+\del
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ----------------------------------- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 13                        | [](http://arxiv.org/abs/2108.13343) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 98 · derived · "the uncertainty about external states manifests as a Fisher information metric that equips the internal statistical manifold with a representational (i.e., information) geometry" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

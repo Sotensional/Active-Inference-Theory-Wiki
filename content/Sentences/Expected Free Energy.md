@@ -8,7 +8,8 @@ $$= \underbrace{\mathbf{E}_{p(e_t,\pi_t)|\pi_t}[-\ln p^*(\pi|e)]}_{\text{Ambigui
 
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 87 · derived · "the complexity and accuracy terms become risk (i.e., expected complexity) and ambiguity (i.e., expected inaccuracy)" | [](https://arxiv.org/abs/1906.10184) |
+| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 19 · derived; Eq. 31 is printed with a surplus bracket and $\pi_t$ as the condition of the expectation, corrected here to $\pi_0$ as in Eq. 32 · "the EFE mandates the minimization of both ambiguity […] and risk" | [](http://arxiv.org/abs/2108.13343) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

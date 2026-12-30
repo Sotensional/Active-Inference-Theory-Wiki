@@ -15,6 +15,7 @@ $$ e(b) = \sigma(i(b)) $$
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 17 · assumed · "There is a smooth and differentiable function […] that maps between the most likely internal and external states given a blanket state" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 15 · defined · "describe change in internal and external states through variables encoding the most likely […] internal and external states conditioned on the blanket" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 15 · argued · Modes and expectations coincide in Gaussian systems: "in some cases the expectation has been proposed as an alternative statistic. However, in the case of Gaussian systems these two functions are equivalent" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 96 · argued · "The existence of this smooth […] is assured because for every point in blanket space there is a unique pair of conditional modes in the external and internal state-space" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

@@ -19,9 +19,11 @@ $$ = \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \
 
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                 |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------ |
-| Friston 2019         | A Free Energy Principle for a Particular Physics                       |                              | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | pp. 17–18 · derived · "the marginal flow […] of any subset of states […], averaged under the complement of another […] can be expressed in terms of the gradients of the logarithm of the corresponding marginal density" | [](https://arxiv.org/abs/1906.10184) |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 10; the printed formula averages over $e$ and omits the logarithm in the last term, corrected here | [](http://arxiv.org/abs/2108.13343)  |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 15 · defined · "the average flow of the system (or marginal flow) conditioned on the blanket […] can be computed from the SDE decomposition" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 17 · derived · Uncoupled flow equals its average: "if the flow of one subset of states does not depend on another, then it becomes the flow expected under the second subset" | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 18 · derived · Expected flow follows own marginal density: "averaged over all other states depends only on the gradients of its marginal density, provided there is no solenoidal coupling with its complement" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

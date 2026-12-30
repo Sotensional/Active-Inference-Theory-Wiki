@@ -7,7 +7,8 @@ $$ equation $$
 
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 22 · derived · "autonomous flow resists the dispersion of particular states due to random fluctuations and the influences of external states" | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 98 · derived · "any particle will appear to actively resist the dispersion of its Markov blanket by engaging in approximate Bayesian inference" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

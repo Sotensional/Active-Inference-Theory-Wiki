@@ -8,6 +8,8 @@ $$ F [Q,y] = \underbrace{D_{KL}[Q(x)]\|P(x)]}_{\text{Complexity}}- \underbrace{{
 | Handle                      | Title                                    | Summary of relevant evidence | Link                                                                                                 |
 | --------------------------- | ---------------------------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------------- |
 | Parr, Pezzulo, Friston 2022 | Active Inference Textbook configuration. | p. 28-29                     | [](https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 86 · derived · Free energy is inaccuracy plus complexity: "this can be decomposed into the negative log likelihood of particular states (i.e., accuracy) and the KL divergence between posterior and prior densities (i.e., complexity)" | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 22 · argued · "Reducing complexity cost underwrites Occam's principle" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
