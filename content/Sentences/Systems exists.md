@@ -23,6 +23,7 @@ Underlying Assumptions:
 [[Assuming stable Systems]]
 [[Assuming systems show NESS]]
 [[Assuming unitary NESS]]
+[[Assuming a differentiable flow function]]
 
 Basis for [[Ao Decomposition]]
 ***

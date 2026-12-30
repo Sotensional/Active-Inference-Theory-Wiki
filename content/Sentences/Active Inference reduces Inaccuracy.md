@@ -16,6 +16,7 @@ $$ \mathcal{F}(i,s,a)= \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\tex
 ***
 ### Connections
 Leads to [[content/Sentences/Expected Free Energy|Expected Free Energy]], which describes dynamics towards equalibrium.
+Derivation from [[Active inference follows from free energy descent]]
 ***
 ##### Metadata
 ***

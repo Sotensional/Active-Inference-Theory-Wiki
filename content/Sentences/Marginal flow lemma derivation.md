@@ -32,6 +32,7 @@ Formulation of [[The Free-Energy Principle]]
 Is traceable by [[Variational Inference]]
 Can be used to derive [[Active Inference reduces Inaccuracy]]
 - Add Assumptions from Millidge et al. Appendix 10.3.2 
+The formula for $\alpha$ assumes [[Assuming solenoidal coupling within autonomous states]]
 ***
 ##### Metadata
 ***

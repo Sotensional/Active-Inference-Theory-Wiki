@@ -1,0 +1,25 @@
+Describing the most likely [[Terms/State|states]] as following a negative [[Terms/Free Energy|free energy]] gradient can be extended to the dynamics of [[Terms/Action|actions]], which yields the principle of [[Terms/Active Inference|active inference]].
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 19 · cited (Parr et al. 2020 [4]; Friston et al. 2007 [10]; Buckley et al. 2017 [12]) · "this can be extended to the dynamics of actions […], deriving the principle of active inference" | [](http://arxiv.org/abs/2105.11203) |
+| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 18 · derived · "we can partition this descent into separate (marginal) descents on the internal and the active states, allowing us to write the dynamics of the active states" | [](http://arxiv.org/abs/2108.13343) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Derivation from [[Most likely internal states descend free energy]]
+Derivation from [[The Free-Energy Principle]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Derivation
