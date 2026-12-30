@@ -10,6 +10,7 @@ $$ \geq -\mathcal{F}(D,\theta) $$
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ----------------------------------- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 11                        | [](http://arxiv.org/abs/2108.13343) |
+| Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 13 · derived · "This free energy constitutes a bound on the surprise, which is exact when the variational distribution […] is equal to the reference distribution" | [](http://arxiv.org/abs/2105.11203) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

@@ -21,6 +21,7 @@ $$ = \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------ |
 | Friston 2019         | A Free Energy Principle for a Particular Physics                       |                              | [](https://arxiv.org/abs/1906.10184) |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 10; the printed formula averages over $e$ and omits the logarithm in the last term, corrected here | [](http://arxiv.org/abs/2108.13343)  |
+| Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 15 · defined · "the average flow of the system (or marginal flow) conditioned on the blanket […] can be computed from the SDE decomposition" | [](http://arxiv.org/abs/2105.11203) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
