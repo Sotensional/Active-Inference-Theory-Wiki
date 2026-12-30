@@ -15,7 +15,7 @@ $$ equation $$
 
 ***
 ### Connections
-
+Derivation from [[Things exist only if measurable]]
 ***
 ##### Metadata
 ***

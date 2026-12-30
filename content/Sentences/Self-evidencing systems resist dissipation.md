@@ -17,6 +17,7 @@ $$ equation $$
 ### Connections
 [[Self-organizing systems dissipate]]
 [[Sentences/Self-evidencing|Self-evidencing]]
+Derivation from [[Autonomous states descend particular surprisal]]
 
 ***
 ##### Metadata

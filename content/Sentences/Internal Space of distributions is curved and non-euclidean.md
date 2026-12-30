@@ -15,7 +15,7 @@ $$ equation $$
 
 ***
 ### Connections
-
+Derivation from [[Representation Manifold]]
 ***
 ##### Metadata
 ***
