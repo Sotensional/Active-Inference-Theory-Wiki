@@ -1,4 +1,4 @@
-Self-organizing, self-evidencing systems maintain themselves at a non-equilibrium-steady state, and thereby implicitly performing variational Bayesian inference.
+Self-organizing, self-evidencing systems with a [[Markov Blanket Condition|Markov blanket]] maintain themselves at a non-equilibrium steady state and can thereby be interpreted as performing variational Bayesian inference.
 ***
 $$ \pi, o, s = \text{arg min } F(\tilde{o}, \pi|s) $$
 For Perception (Variational Free Energy):
@@ -25,6 +25,7 @@ For Active Inference see:
 ### Connections
 Can be recomposed to: [[Jaynes's maximum entropy principle]]
 Can be recomposed to: [[Occam's Razzor]]
+Assumes [[Markov Blanket Condition]]
 
 ***
 ##### Metadata

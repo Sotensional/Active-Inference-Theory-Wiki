@@ -19,7 +19,10 @@ $$
 ### Connections
 [[Systems exists]]
 
-[[Assumptions on Covariance Gamma]]
+[[Assuming Gamma is constant in time]]
+[[Assuming Gamma is state-independent]]
+[[Assuming Gamma is diagonal]]
+[[Assuming Noise is white]]
 
 ***
 ##### Metadata

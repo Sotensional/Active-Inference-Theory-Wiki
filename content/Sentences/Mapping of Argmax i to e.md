@@ -1,4 +1,4 @@
-There is a mapping of the most likely [[Internal State|internal state]] to the most likely [[External State|external state]] given a [[Blanket State|blanket state]].
+There is a smooth and differentiable mapping of the most likely [[Internal State|internal state]] to the most likely [[External State|external state]] given a [[Blanket State|blanket state]].
 ***
 Definition of most likely internal and external states given a blanket state:
 $$ e(b) = \text{argmax}_e \, p(e|b) $$
@@ -19,9 +19,9 @@ $$ e(b) = \sigma(i(b)) $$
 
 ***
 ### Connections
-Follows, from the, and needs the [[Markov Blanket Condition]]
+Needs no Markov blanket in linear systems: [[Synchronisation map does not depend on Markov blankets]]
 leads to the creation of a [[Synchronisation Manifold]]
-Always exists in [[Linear OU Processes have Mappings]]
+Exists under conditions in [[Linear OU Processes have Mappings]]
 Creates a space of distributions of internal states over external states[[Representation Manifold]]
 
 Assuming: 

@@ -18,6 +18,7 @@ $$ \dot{x}= (\Gamma-Q){\nabla}_x\ln p^x(x) $$
 Derivation  from [[Systems exists]]
 Assumes [[Assuming a differentiable flow function]]
 Assumes [[Assuming a state-independent solenoidal matrix]]
+Assumes [[Assuming Gamma is state-independent]]
 
 ***
 ##### Metadata

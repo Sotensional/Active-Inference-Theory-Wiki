@@ -1,9 +1,9 @@
-[[Variational Free Energy|Variational Inference]] trace a upper bound on the, mostly untraceable, [[Free Energy|Free Energy]].
+[[Variational Free Energy|Variational free energy]] is an upper bound on the, mostly intractable, [[Surprise|surprise]]. It becomes exact when the variational density equals the true posterior.
 ***
-$$\mathcal{F}(D, \theta) = \mathbb{E}_{q(H|D)}[\ln q(H|D;\theta]-\ln p(H|D)]
+$$\mathcal{F}(D, \theta) = \mathbb{E}_{q(H|D)}[\ln q(H|D;\theta)-\ln p(H,D)]
 $$
 $$ = D_{KL}[q(H|D;\theta)\|p(H|D)]- \ln p(D)$$
-$$ \geq D_{KL}[q(H|D;\theta)\|p(H|D)] $$
+$$ \geq - \ln p(D) $$
 commonly written as:
 $$ F[Q, y] = \underbrace{D_{KL}[Q(x)\|P(x|y)]}_{Divergence}-\underbrace{\ln P(y)}_{Evidence} $$
 ***

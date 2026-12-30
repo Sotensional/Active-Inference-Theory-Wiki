@@ -19,6 +19,7 @@ $$ \dot{x} = f(x,t) + \omega$$
 Underlying Assumptions: 
 [[Assuming Noise is Gaussian]]
 [[Assuming Noise is additive]]
+[[Assuming Noise is white]]
 [[Assuming stable Systems]]
 [[Assuming stable Systems]]
 [[Assuming systems show NESS]]

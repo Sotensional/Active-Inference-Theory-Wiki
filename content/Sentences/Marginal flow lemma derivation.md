@@ -1,6 +1,7 @@
-Mathematical derivation of the Marginal Flow Lemma from the [[Ao Decomposition]] and the [[Markov Blanket Condition]]; forming in the last formulation the formular for [[content/Sentences/Self-evidencing|Self-evidencing]].
+Averaged over the [[Internal State|internal states]], the flow of the [[External State|external states]] depends only on the gradients of the steady-state density over external and [[Blanket State|blanket states]].
+Mathematical derivation of this Marginal Flow Lemma from the [[Ao Decomposition]] and the [[Markov Blanket Condition]]; forming in the last formulation the formular for [[content/Sentences/Self-evidencing|Self-evidencing]].
 ***
-$$ fe(x) = \mathbb{E}_p(e|b)  [f_e(x)] = (\Gamma_{e,e}- Q_{e,e})\nabla_e \ln p^*(e) − Q_{e,b}\nabla_b p(e,b) $$
+$$ \mathbb{E}_{p^*(i|e,b)}[f_e(x)] = (\Gamma_{e,e} - Q_{e,e})\nabla_e \ln p^*(e,b) - Q_{e,b}\nabla_b \ln p^*(e,b) $$
 
 using the marginal flow lemma, while $\alpha = (a, i)$: 
 
@@ -19,7 +20,7 @@ $$ = \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                 |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------ |
 | Friston 2019         | A Free Energy Principle for a Particular Physics                       |                              | [](https://arxiv.org/abs/1906.10184) |
-| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 10                        | [](http://arxiv.org/abs/2108.13343)  |
+| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 10; the printed formula averages over $e$ and omits the logarithm in the last term, corrected here | [](http://arxiv.org/abs/2108.13343)  |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
