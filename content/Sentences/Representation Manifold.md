@@ -1,6 +1,7 @@
 The internal space of distributions effectively represents a space of distributions over external states, parametrized by internal states.
 ***
-$$ equation $$
+$$ q(e; e(b)) = q(e; \sigma(i(b))) $$
+$q$: density over the external states $e$; $e(b)$, $i(b)$: most likely external and internal states given the blanket states $b$; $\sigma$: map from $i(b)$ to $e(b)$.
 ***
 ### Evidence
 ##### Supporting
@@ -19,12 +20,12 @@ $$ equation $$
 
 ***
 ### Connections
-Increasing the likelyhood of a [[Synchronisation Manifold]]
+Increasing the likelihood of a [[Synchronisation Manifold]]
 Is usually [[Internal Space of distributions is curved and non-euclidean]]
-Leeds to [[The internal Mapping tracks double]]
+Leads to [[The internal Mapping tracks double]]
 ***
 ##### Metadata
 ***
-#Sentence 
+#Sentence
 
-#
+#Derivation

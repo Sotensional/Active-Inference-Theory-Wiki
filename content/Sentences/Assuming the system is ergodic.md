@@ -1,7 +1,5 @@
 The [[System]] is ergodic, which means that [[State|state]] and time averages coincide or, alternatively, that there must be some probability of ultimately reaching every part of the system from every other part.
 ***
-$$ equation $$
-***
 ### Evidence
 ##### Supporting
 

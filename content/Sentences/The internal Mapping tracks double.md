@@ -23,6 +23,6 @@ $$ \mathcal{I}(\mathbf{e}) = \frac{\partial^2D_{KL}[q(e;\mathbf{e})\|q(e;\mathbf
 ***
 ##### Metadata
 ***
-#Sentence 
+#Sentence
 
-#
+#Derivation

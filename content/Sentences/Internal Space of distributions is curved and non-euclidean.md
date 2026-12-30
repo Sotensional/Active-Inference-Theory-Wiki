@@ -1,6 +1,7 @@
-The space of distributions maybe, and usually is, curves and non-euclidean in nature.
+The space of distributions may be, and usually is, curved and non-euclidean in nature.
 ***
-$$ equation $$
+$$ g(i) = \nabla_{i^\prime i^\prime} D_{KL}[q_{i^\prime}(e)\,\|\,q_i(e)]\,\big|_{i^\prime = i} $$
+$g(i)$: metric on the internal states $i$ (Fisher information); $q_i(e)$: density over the external states $e$, parameterised by $i$.
 ***
 ### Evidence
 ##### Supporting
@@ -20,6 +21,6 @@ Derivation from [[Representation Manifold]]
 ***
 ##### Metadata
 ***
-#Sentence 
+#Sentence
 
-#
+#Derivation

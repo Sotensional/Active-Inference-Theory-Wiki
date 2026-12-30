@@ -1,6 +1,4 @@
-The existence of a [[Solenoidal Flow|Solenoidal Flow]] in a system leads to faster convergence to [[Non-Equilibrium Steady State|NESS]] then dissipative Dynamics alone.
-***
-$$ equation $$
+The existence of a [[Solenoidal Flow|Solenoidal Flow]] in a system leads to faster convergence to [[Non-Equilibrium Steady State|NESS]] than dissipative Dynamics alone.
 ***
 ### Evidence
 ##### Supporting
@@ -20,3 +18,5 @@ $$ equation $$
 ##### Metadata
 ***
 #Sentence
+
+#Regular

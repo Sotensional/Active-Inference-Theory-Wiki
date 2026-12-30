@@ -1,6 +1,7 @@
 Mappings between internal and external states always exist if we assume injectivity between the most likely internal and the blanket state.
 ***
-$$ equation $$
+$$ i(b_1) = i(b_2) \Rightarrow b_1 = b_2 $$
+$i(b)$: most likely internal states given the blanket states $b$.
 ***
 ### Evidence
 ##### Supporting

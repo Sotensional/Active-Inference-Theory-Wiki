@@ -1,6 +1,7 @@
 There is an energy cost to irreversibly read-write any information in a physical medium
 ***
-$$ equation $$
+$$ E \geq k_B T \ln 2 $$
+$E$: energy dissipated as heat per erased bit; $k_B$: Boltzmann constant; $T$: temperature of the environment.
 ***
 ### Evidence
 ##### Supporting

@@ -1,7 +1,5 @@
 An organism's [[Terms/Self-evidencing|self-evidencing]] underwrites [[Self-organization|self-organisation]] and the very [[Ergodicity|ergodicity]] upon which both rest
 ***
-$$ equation $$
-***
 ### Evidence
 ##### Supporting
 
@@ -24,3 +22,5 @@ $$ equation $$
 ##### Metadata
 ***
 #Sentence
+
+#Relational

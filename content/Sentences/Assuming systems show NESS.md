@@ -1,6 +1,7 @@
 The [[System|system]] possesses a well characterized [[Non-Equilibrium Steady State|non-equilibrium-steady state density]], which does not change over time.
 ***
-$$ equation $$
+$$ \nabla\cdot(\Gamma\nabla - f(x))\,p^*(x) = 0 $$
+$p^*$: steady-state density over the states $x$; $f$: flow; $\Gamma$: noise covariance.
 ***
 ### Evidence
 ##### Supporting

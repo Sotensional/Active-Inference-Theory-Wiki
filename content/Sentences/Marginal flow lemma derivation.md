@@ -1,5 +1,5 @@
 Averaged over the [[Internal State|internal states]], the flow of the [[External State|external states]] depends only on the gradients of the steady-state density over external and [[Blanket State|blanket states]].
-Mathematical derivation of this Marginal Flow Lemma from the [[Ao Decomposition]] and the [[Markov Blanket Condition]]; forming in the last formulation the formular for [[Sentences/Self-evidencing|Self-evidencing]].
+Mathematical derivation of this Marginal Flow Lemma from the [[Ao Decomposition]] and the [[Markov Blanket Condition]]; forming in the last formulation the formula for [[Sentences/Self-evidencing|Self-evidencing]].
 ***
 $$ \mathbb{E}_{p^*(i|e,b)}[f_e(x)] = (\Gamma_{e,e} - Q_{e,e})\nabla_e \ln p^*(e,b) - Q_{e,b}\nabla_b \ln p^*(e,b) $$
 
@@ -7,7 +7,7 @@ using the marginal flow lemma, while $\alpha = (a, i)$:
 
 $$ f_\alpha(x) = (\Gamma_{\alpha\alpha} − Q_{\alpha\alpha})\nabla_\alpha \ln p^*(i, s, a) $$
 
-series of mathematical ‘inflationary devices’ (adding and subtracting the same quantity,so the total is 0, in order to introduce it to the equation) to express this surprisal in terms of its interaction with the external states beyond the blanket.
+series of mathematical ‘inflationary devices’ (adding and subtracting the same quantity, so the total is 0, in order to introduce it to the equation) to express this surprisal in terms of its interaction with the external states beyond the blanket.
 
 $$ − \ln p^*(i, s, a) = E_{p^*(e|i,s,a)}  [ − \ln p^*(i, s, a)]$$
 $$ = E_{p^*(e|i,s,a)}  [ \ln p^*(e|i, s, a) − \ln p^*(e, i, s, a)]$$
@@ -31,11 +31,11 @@ $$ = \underbrace{E_{p^*(e|i,s,a)}  [ -\ln p^*(i,s,a|e)]}_{\text{Inaccuracy}} + \
 
 ***
 ### Connections
-Derrivation on the [[Ao Decomposition]] after addition of the [[Markov Blanket Condition]]
+Derivation from the [[Ao Decomposition]] after addition of the [[Markov Blanket Condition]]
 Formulation of [[The Free-Energy Principle]]
 Is traceable by [[Variational Inference]]
 Can be used to derive [[Active Inference reduces Inaccuracy]]
-- Add Assumptions from Millidge et al. Appendix 10.3.2 
+The link to free energy assumes [[Assuming no solenoidal coupling between blocks]] (Millidge et al. 2021, Appendix 10.3.2)
 The formula for $\alpha$ assumes [[Assuming solenoidal coupling within autonomous states]]
 ***
 ##### Metadata
@@ -43,5 +43,3 @@ The formula for $\alpha$ assumes [[Assuming solenoidal coupling within autonomou
 #Sentence
 
 #Derivation 
-
-#ToDo

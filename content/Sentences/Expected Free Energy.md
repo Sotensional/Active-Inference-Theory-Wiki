@@ -17,7 +17,7 @@ $$= \underbrace{\mathbf{E}_{p(e_t,\pi_t|\pi_0)}[-\ln p^*(\pi|e)]}_{\text{Ambigui
 
 ***
 ### Connections
-Describes Systems that move towards a equilibrium; [[Active Inference reduces Inaccuracy]] tracks only at equilibrium.
+Describes Systems that move towards an equilibrium; [[Active Inference reduces Inaccuracy]] tracks only at equilibrium.
 
 ***
 ##### Metadata

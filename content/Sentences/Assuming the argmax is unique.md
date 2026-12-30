@@ -1,6 +1,7 @@
 The argmax for the distribution of external and internal state has to be unique.
 ***
-$$ equation $$
+$$ |\arg\max_e p^*(e|b)| = |\arg\max_i p^*(i|b)| = 1 \;\; \forall b $$
+$|\cdot|$: number of maximisers; $e$, $i$, $b$: external, internal and blanket states; $p^*$: steady-state density.
 ***
 ### Evidence
 ##### Supporting

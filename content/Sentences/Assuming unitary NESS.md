@@ -1,6 +1,7 @@
 Once the system reaches this [[Non-Equilibrium Steady State|NESS]] density it cannot escape it – there is no metastability or multiple competing [[Attractor|attractors]]. This does not mean, however, that the NESS attractor cannot be complex itself and can contain limit cycles.
 ***
-$$ equation $$
+$$ \lim_{t\to\infty} D_{KL}[p(x,t)\,\|\,p^*(x)] = 0 $$
+$p(x,t)$: density over the states $x$ at time $t$, from any initial state; $p^*$: steady-state density.
 ***
 ### Evidence
 ##### Supporting

@@ -1,7 +1,5 @@
 [[Self-organization|Self-organizing]] systems tend to [[Dissipation|dissipate]]. Most self-organizing systems dissipate.
 ***
-$$ equation $$
-***
 ### Evidence
 ##### Supporting
 
@@ -21,3 +19,5 @@ Following [[Second law of Thermodynamics]]
 ##### Metadata
 ***
 #Sentence
+
+#Regular

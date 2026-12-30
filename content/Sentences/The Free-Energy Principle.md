@@ -6,7 +6,7 @@ $$F[Q,y] = \underbrace{D_{KL}[Q(x)\|P(x)]}_{\text{Complexity}}-\underbrace{\math
 $$
 Can be also arranged as:
 $$ \mathcal{F}(D,\theta) = -\underbrace{\mathbb{E}_{q(H|D;\theta)}[\ln p(D|H)]}_{\text{Accuracy}}+\underbrace{D_{KL}[q(H|D;\theta)\|p(H)]}_{\text{Complexity}} $$
-For Active Inference see: 
+For Active Inference see: [[Active Inference reduces Inaccuracy]] and [[Sentences/Expected Free Energy|Expected Free Energy]]
 
 ***
 ### Evidence
@@ -34,7 +34,7 @@ For Active Inference see:
 ***
 ### Connections
 Can be recomposed to: [[Jaynes's maximum entropy principle]]
-Can be recomposed to: [[Occam's Razzor]]
+Can be recomposed to: [[Occam's Razor]]
 Assumes [[Markov Blanket Condition]]
 
 ***

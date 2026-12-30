@@ -1,6 +1,7 @@
 [[Self-organization|Self-organizing]] systems resist [[Dissipation|dissipation]] by ensuring futile actions through [[Terms/Self-evidencing|self-evidencing]].
 ***
-$$ equation $$
+$$ \dot{H}^\alpha = -\int p^*(\pi)\,\nabla_\alpha\mathfrak{I}(\pi)\cdot\Gamma_{\alpha\alpha}\nabla_\alpha\mathfrak{I}(\pi)\,d\pi \leq 0 $$
+$\dot{H}^\alpha$: change in entropy due to the flow of the autonomous (active and internal) states $\alpha$; $\pi = (i, s, a)$: states of the particle; $\Gamma_{\alpha\alpha}$: noise covariance of the autonomous states; $\mathfrak{I}(\pi) = -\ln p^*(\pi)$: surprise.
 ***
 ### Evidence
 ##### Supporting
@@ -24,3 +25,5 @@ Derivation from [[Autonomous states descend particular surprisal]]
 ##### Metadata
 ***
 #Sentence
+
+#Derivation

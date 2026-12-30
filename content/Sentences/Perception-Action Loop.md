@@ -1,7 +1,5 @@
 The circular causality between [[External State|external]] $\rightarrow$ [[Perception|perceptive]] $\rightarrow$ [[Internal State|internal]] $\rightarrow$ and [[Active States|active]] States and back to external states mandates the perception-action loop. 
 ***
-$$ equation $$
-***
 ### Evidence
 ##### Supporting
 
@@ -22,3 +20,5 @@ $$ equation $$
 ##### Metadata
 ***
 #Sentence
+
+#Derivation

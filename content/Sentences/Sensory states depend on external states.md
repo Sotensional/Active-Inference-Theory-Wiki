@@ -25,4 +25,6 @@ $$ \not= s|i $$
 ***
 #Sentence
 
+#Definition
+
 #ToDo

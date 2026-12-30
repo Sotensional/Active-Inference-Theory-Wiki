@@ -1,12 +1,7 @@
 Systems [[Self-organization|self-organise]] toward [[Non-Equilibrium Steady State|Nonequilibrium Steady States]] (NESS), where the probability distribution over states becomes stationary.
-
----
-
-## Equation
-$$
-ṗ(x, τ) = ∇ · (\Gamma \nabla − f(x))p(x, τ)
-$$
-- Steady-state condition: $(ṗ(x) = 0)$
+***
+$$ \dot{p}(x,\tau) = \nabla\cdot(\Gamma\nabla - f(x))\,p(x,\tau) $$
+Steady-state condition: $\dot{p}(x) = 0$
 ***
 ### Evidence
 ##### Supporting
@@ -22,7 +17,6 @@ $$
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 |        |       |                              |      |
-|        |       |                              |      |
 
 ***
 ### Connections
@@ -34,3 +28,5 @@ $$
 ##### Metadata
 ***
 #Sentence
+
+#Regular

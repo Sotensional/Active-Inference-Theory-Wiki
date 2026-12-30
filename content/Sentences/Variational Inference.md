@@ -31,10 +31,12 @@ Used to trace and minimize the Variational Free Energy [[The Free-Energy Princip
 Assumes [[Surprise is negative log steady-state probability]]
 
 Can be recomposed to [[Jaynes's maximum entropy principle]]
-and [[Occam's Razzor]]
+and [[Occam's Razor]]
 ***
 ##### Metadata
 ***
 #Sentence
+
+#Derivation
 
 - [ ] WiP

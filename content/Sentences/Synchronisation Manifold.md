@@ -1,7 +1,7 @@
 [[Internal State|Internal]] and [[External State|external states]] synchronise over time, forming a synchronisation manifold linking internal beliefs to external causes.
 ***
 $$
-\eta(\tau) \leftrightarrow \mu(\tau)
+e(\tau) \leftrightarrow i(\tau)
 $$
 ***
 ### Evidence
@@ -21,7 +21,7 @@ $$
 
 ***
 ### Connections
-Can be arriven at by [[Mapping of Argmax i to e]]
+Can be arrived at by [[Mapping of Argmax i to e]]
 [[Landauer's Principle]] via everything is read-write
 [[Sentences/Self-evidencing|Self-evidencing]]
 ***

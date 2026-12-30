@@ -1,6 +1,7 @@
 The noise is additive to the dynamics.
 ***
-$$ equation $$
+$$ \dot{x} = f(x) + \omega $$
+$x$: states of the system; $f$: flow; $\omega$: noise.
 ***
 ### Evidence
 ##### Supporting

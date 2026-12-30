@@ -1,7 +1,5 @@
 To exist as an individuated thing is to gather conversational evidence for such a generative [[Self-model|self-model]], thus [[Terms/Self-evidencing|self-evidencing]].
 ***
-$$ equation $$
-***
 ### Evidence
 ##### Supporting
 
@@ -21,3 +19,5 @@ Derivation from [[Things exist only if measurable]]
 ##### Metadata
 ***
 #Sentence
+
+#Derivation
