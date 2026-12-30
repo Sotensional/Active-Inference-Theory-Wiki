@@ -1,5 +1,5 @@
 Averaged over the [[Internal State|internal states]], the flow of the [[External State|external states]] depends only on the gradients of the steady-state density over external and [[Blanket State|blanket states]].
-Mathematical derivation of this Marginal Flow Lemma from the [[Ao Decomposition]] and the [[Markov Blanket Condition]]; forming in the last formulation the formular for [[content/Sentences/Self-evidencing|Self-evidencing]].
+Mathematical derivation of this Marginal Flow Lemma from the [[Ao Decomposition]] and the [[Markov Blanket Condition]]; forming in the last formulation the formular for [[Sentences/Self-evidencing|Self-evidencing]].
 ***
 $$ \mathbb{E}_{p^*(i|e,b)}[f_e(x)] = (\Gamma_{e,e} - Q_{e,e})\nabla_e \ln p^*(e,b) - Q_{e,b}\nabla_b \ln p^*(e,b) $$
 

@@ -5,7 +5,7 @@ For Perception (Variational Free Energy):
 $$F[Q,y] = \underbrace{D_{KL}[Q(x)\|P(x)]}_{\text{Complexity}}-\underbrace{\mathbb{E}_{Q(x)[\ln P(y|x)]}}_{\text{Accuracy}}
 $$
 Can be also arranged as:
-$$ \mathcal{F}(D,\theta) = \underbrace{\mathbb{E}_{q(H|D;\theta)}[\ln p(D|H)]}_{\text{Accuracy}}+\underbrace{D_{KL}[q(H|D;\theta)\|p(H)]}_{\text{Complexity}} $$
+$$ \mathcal{F}(D,\theta) = -\underbrace{\mathbb{E}_{q(H|D;\theta)}[\ln p(D|H)]}_{\text{Accuracy}}+\underbrace{D_{KL}[q(H|D;\theta)\|p(H)]}_{\text{Complexity}} $$
 For Active Inference see: 
 
 ***
@@ -14,7 +14,7 @@ For Active Inference see:
 
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                       |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------------ |
-| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 11                        | [](http://arxiv.org/abs/2108.13343)        |
+| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 11; second arrangement: Eq. 11 on p. 12, printed there without the minus sign, corrected here | [](http://arxiv.org/abs/2108.13343)        |
 | Friston 2010         | The free-energy principle: a unified brain theory?                     |                              | [](http://www.nature.com/articles/nrn2787) |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 7 · derived · "any system that maintains itself at a non-equilibrium steady state, and possesses a Markov Blanket, can be interpreted as modelling, and performing approximate variational inference upon the external states" | [](http://arxiv.org/abs/2108.13343) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 2 · cited (Friston 2019 [3]; Parr et al. 2020 [4]) · "any self-organizing system (i.e. any dynamical system, and therefore any living or cognitive entity) equipped with a Markov blanket […] can be interpreted as performing Bayesian inference upon the surrounding environment" | [](http://arxiv.org/abs/2105.11203) |

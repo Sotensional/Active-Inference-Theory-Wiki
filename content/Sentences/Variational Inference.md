@@ -24,13 +24,13 @@ $$ F[Q, y] = \underbrace{D_{KL}[Q(x)\|P(x|y)]}_{Divergence}-\underbrace{\ln P(y)
 
 ***
 ### Connections
-Used to approximate [[content/Sentences/Self-evidencing|Self-evidencing]]
+Used to approximate [[Sentences/Self-evidencing|Self-evidencing]]
 Used to trace and minimize the Variational Free Energy [[The Free-Energy Principle]]
 
 Assumes [[Surprise is negative log steady-state probability]]
 
-Can be recomposed to [[]]
-and [[]]
+Can be recomposed to [[Jaynes's maximum entropy principle]]
+and [[Occam's Razzor]]
 ***
 ##### Metadata
 ***
