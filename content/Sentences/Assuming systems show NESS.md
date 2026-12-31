@@ -23,7 +23,7 @@ $p^*$: steady-state density over the states $x$; $f$: flow; $\Gamma$: noise cova
 
 ***
 ### Connections
-[[Systems exists]]
+Relates [[Assuming stable Systems]]
 
 ***
 ##### Metadata

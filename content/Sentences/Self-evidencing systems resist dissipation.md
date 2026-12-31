@@ -17,8 +17,8 @@ $\dot{H}^\alpha$: change in entropy due to the flow of the autonomous (active an
 
 ***
 ### Connections
-[[Self-organizing systems dissipate]]
-[[Sentences/Self-evidencing|Self-evidencing]]
+Limits [[Self-organizing systems dissipate]]
+Relates [[Sentences/Self-evidencing|Self-evidencing]]
 Derivation from [[Autonomous states descend particular surprisal]]
 
 ***

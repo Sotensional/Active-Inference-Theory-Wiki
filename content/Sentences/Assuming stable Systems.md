@@ -15,7 +15,6 @@ $$ \frac{\partial f(x,t)}{\partial t} = 0 $$
 
 ***
 ### Connections
-[[Systems exists]]
 
 ***
 ##### Metadata

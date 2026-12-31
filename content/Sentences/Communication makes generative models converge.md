@@ -16,7 +16,7 @@ Through [[Terms/Learning|perceptual learning]] during communication, the [[Terms
 
 ***
 ### Connections
-Supports [[Assuming agents share a generative model]]
+Assumes [[Assuming agents share a generative model]]
 Supports [[Coupled active inference yields generalised synchrony]]
 Assumes [[Assuming separation of temporal scales]]
 
