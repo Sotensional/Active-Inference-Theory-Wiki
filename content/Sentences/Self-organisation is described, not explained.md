@@ -10,6 +10,7 @@ The [[Terms/Free Energy Principle|free energy principle]] describes which proper
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 20 · argued · "It offers an interpretation only" | [](http://arxiv.org/abs/2108.13343) |
 | Bruineberg et al. 2021 | The Emperor's New Markov Blankets | ms. p. 50 · cited (Colombo et al. 2018; Litwin & Miłkowski 2020; Cao 2020) · "considered to offer, at best, a redescription of existing data" | [](https://doi.org/10.1017/S0140525X21002351) |
 | Ramstead et al. 2019 | Variational ecology and the physics of sentient systems | p. 195 · argued · Also for larger blankets: "VNE does not tell us how large scale ensembles self-organise so as to form higher-order MBs" | [](https://doi.org/10.1016/j.plrev.2018.12.002) |
+| Friston et al. 2024 | Federated inference and belief sharing | p. 2 · assumed · Free energy minimisation is a way of describing: "Free energy minimisation is just a way of describing self organisation in open—and therefore nonequilibrium—systems that are coupled to each other." | [](https://doi.org/10.1016/j.neubiorev.2023.105500) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

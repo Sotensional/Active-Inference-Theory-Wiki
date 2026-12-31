@@ -10,7 +10,7 @@
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Friston et al. 2024 | Federated inference and belief sharing | p. 9 · assumed · Sensory attenuation is modelled here without turn taking: "here, we imagine that the sentinels are constantly reporting their beliefs to each other" | [](https://doi.org/10.1016/j.neubiorev.2023.105500) |
 
 ***
 ### Connections

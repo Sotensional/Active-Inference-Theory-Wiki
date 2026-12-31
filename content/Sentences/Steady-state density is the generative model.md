@@ -12,6 +12,7 @@ $p^*(e,b)$: steady-state density over external and blanket states, the generativ
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 101 · argued · "the NESS density underwrites the generative model" | [](https://arxiv.org/abs/1906.10184) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 101 · argued · Agent is rather than has generative model: "the agent is (or entails) a generative model of its world – as opposed to possessing a generative model" | [](https://arxiv.org/abs/1906.10184) |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 15 · argued · "the generative model of the system is simply its NESS density" | [](http://arxiv.org/abs/2108.13343) |
+| Veissière et al. 2020 | Thinking Through Other Minds: A Variational Approach to Cognition and Culture | ms. p. 74 · assumed · "regards the probability density at nonequilibrium steady-state as a generative model" | [](https://doi.org/10.1017/S0140525X19001213) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

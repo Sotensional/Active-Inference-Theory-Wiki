@@ -18,7 +18,7 @@ $f$: flow function with one component per state type; $e$, $s$, $a$, $i$: extern
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Di Paolo et al. 2022 | Laying down a forking path: Tensions between enaction and the free energy principle | p. 30 · argued · Some influences are not mediated: "External processes affect internal variables without mediation in all of these cases." | [](https://doi.org/10.33735/phimisci.2022.9187) |
 
 ***
 ### Connections

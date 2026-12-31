@@ -11,7 +11,7 @@ A [[Terms/Friston Blanket|Friston blanket]] is a [[Terms/Markov Blanket|Markov b
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Fox 2021 | Active Inference: Applicability to Different Types of Social Organization Explained through Reference to Industrial Engineering and Quality Management | p. 10 · cited (Andrews 2020) · Markov blankets are only ascribed afterwards: "Markov blankets are not real features of real-world systems. Rather they are intuitive post hoc ascriptions made in order to model real-world systems" | [](https://doi.org/10.3390/e23020198) |
 
 ***
 ### Connections

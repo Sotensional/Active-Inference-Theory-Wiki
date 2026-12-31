@@ -12,6 +12,7 @@ An [[Terms/Agent|agent]] does not have a [[Terms/Generative Model|generative mod
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Bruineberg et al. 2021 | The Emperor's New Markov Blankets | ms. p. 44 · cited (van Es 2020; Ramstead et al. 2020) · Realism about the model is disputed: "Do agents really possess a model of their environment, or are they merely usefully modeled as such?" | [](https://doi.org/10.1017/S0140525X21002351) |
+| Di Paolo et al. 2022 | Laying down a forking path: Tensions between enaction and the free energy principle | p. 8 · cited (Baltieri et al. 2020; van Es 2021) · The model may be a description by the observer: "de-emphasize the idea that the organism implements or is itself a model of its environment, and argue instead that these models correspond to descriptions available to the observer" | [](https://doi.org/10.33735/phimisci.2022.9187) |
 
 ***
 ### Connections
