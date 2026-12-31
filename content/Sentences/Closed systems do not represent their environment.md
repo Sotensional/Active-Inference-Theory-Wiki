@@ -1,0 +1,25 @@
+An operationally closed system does not represent, mirror or simulate its environment within itself.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 114 · derived · Break with the traditional view: "die annahm, dass etwas aus der Umwelt in den Erkennenden eindringt und die Umwelt innerhalb eines erkennenden Systems repräsentiert, gespiegelt, imitiert oder simuliert wird" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Derivation from [[Operations cannot reach the environment]]
+Contradicts [[Representation Manifold]]
+Limits [[Agents are models of their environment]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Derivation
