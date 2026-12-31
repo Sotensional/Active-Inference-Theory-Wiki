@@ -16,7 +16,6 @@ Meaning excludes nothing, because every negation uses meaning itself.
 ### Connections
 Relates [[Meaning links communication and consciousness]]
 Relates [[Contingency is neither necessary nor impossible]]
-Limits [[Shared meanings exist only for groups]]
 
 ***
 ##### Metadata

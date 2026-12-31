@@ -16,7 +16,7 @@ Symbolically generalised media such as money, power or truth link motives to con
 ***
 ### Connections
 Assumes [[Writing and complexity make rejection likelier]]
-Limits [[Shared culture cannot explain emerging order]]
+Relates [[Shared culture cannot explain emerging order]]
 Relates [[Deontic value adds directly to policy selection]]
 Relates [[Cooperation depends on socially shaped preferences]]
 

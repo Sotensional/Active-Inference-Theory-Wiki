@@ -19,7 +19,7 @@ As long as an autopoietic system continues, it is adapted; its environment toler
 Derivation from [[Autopoiesis is self-production and self-distinction]]
 Supports [[Closed systems build their own structures]]
 Relates [[Self-evidencing is existing]]
-Limits [[Organisations persist only by exploring]]
+Relates [[Organisations persist only by exploring]]
 
 ***
 ##### Metadata

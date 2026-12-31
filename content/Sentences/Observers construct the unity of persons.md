@@ -16,7 +16,7 @@ The unity of body, life, consciousness and communication in a person is construc
 ### Connections
 Derivation from [[Social and psychic systems are mutual environments]]
 Supports [[Communication constructs the persons it addresses]]
-Limits [[Communication and consciousness are co-produced]]
+Relates [[Communication and consciousness are co-produced]]
 
 ***
 ##### Metadata

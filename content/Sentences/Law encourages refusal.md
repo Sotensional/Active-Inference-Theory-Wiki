@@ -14,7 +14,7 @@ Law does not avoid conflicts but encourages people to say no, because courts bac
 ***
 ### Connections
 Assumes [[Conflict is communicated refusal]]
-Limits [[Cooperation can follow from surprise minimisation]]
+Relates [[Cooperation can follow from surprise minimisation]]
 Relates [[Success media make acceptance probable]]
 Supports [[Communication reproduces conflict and consensus together]]
 

@@ -17,7 +17,7 @@ Observing is not tied to consciousness: a system that links its observations to 
 Derivation from [[Observing is distinguishing and indicating]]
 Assumes [[Social systems consist of communication]]
 Relates [[Groups with Markov blankets can be agents]]
-Limits [[Communication cannot perceive]]
+Relates [[Communication cannot perceive]]
 
 ***
 ##### Metadata

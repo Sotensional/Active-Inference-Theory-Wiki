@@ -17,7 +17,7 @@ A function system such as politics can influence others but cannot determine the
 Derivation from [[Structural coupling irritates without determining states]]
 Assumes [[Functional differentiation makes unequals equal]]
 Limits [[Systems close by modelling or controlling environments]]
-Limits [[Only organisations readily act as a whole]]
+Relates [[Only organisations readily act as a whole]]
 
 ***
 ##### Metadata
