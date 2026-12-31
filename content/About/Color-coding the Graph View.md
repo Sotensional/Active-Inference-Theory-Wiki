@@ -1,4 +1,4 @@
-In the graph view you could find 6 differently colored nodes, plus the uncolored grey nodes; ideally there would be only colored notes in the network. 
+In the graph view you could find 7 differently colored nodes, plus the uncolored grey nodes; ideally there would be only colored notes in the network. 
 
 <table>
   <tr>
@@ -50,19 +50,22 @@ In the graph view you could find 6 differently colored nodes, plus the uncolored
     <td>Sentences, that describe concrete observable situations or are functional in concrete observations or predictions.</td>
     <td>Hypothesis, Predictions </td>
 </tr>
-</table>
-
-The color-scheme should be accessible for color blind people and is by [Paul Tol](https://personal.sron.nl/~pault/) and was found on [Davis Nichols](https://davidmathlogic.com/colorblind) site. The scheme has 8 colors thus two colors could still be used for later additions:  
-<table>
   <tr>
+    <td>Definition</td>
     <td style="background-color:#117733"></td>
     <td>#117733</td>
+    <td>Sentences that fix what a term or quantity means. They are set, not derived or observed.</td>
+    <td>Surprise as negative log-probability</td>
 </tr>
+</table>
+
+The color-scheme should be accessible for color blind people and is by [Paul Tol](https://personal.sron.nl/~pault/) and was found on [Davis Nichols](https://davidmathlogic.com/colorblind) site. The scheme has 8 colors thus one color could still be used for later additions:  
+<table>
   <tr>
     <td style="background-color:#AA4499"></td>
     <td>#AA4499</td>
 </tr>
 </table>
 
-The typology of sentences used here was developed in my master thesis. The classes Assumptions, Derivations and Relational where clamped to a class of sentences that disambiguate or relate other sentences. Interestingly I couldn't seem to find a clear short name for this class.
+The typology of sentences used here was developed in my master thesis; the type Definition was added later. The classes Assumptions, Derivations and Relational where clamped to a class of sentences that disambiguate or relate other sentences. Interestingly I couldn't seem to find a clear short name for this class.
 

@@ -9,6 +9,7 @@ $$ \dot{x} = f(x,t) + \omega$$
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ----------------------------------- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 7                         | [](http://arxiv.org/abs/2108.13343) |
+| Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 10 · assumed · "the FEP assumes a random dynamical system described in terms of a Langevin stochastic differential equation" | [](http://arxiv.org/abs/2105.11203) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
@@ -19,10 +20,12 @@ $$ \dot{x} = f(x,t) + \omega$$
 Underlying Assumptions: 
 [[Assuming Noise is Gaussian]]
 [[Assuming Noise is additive]]
+[[Assuming Noise is white]]
 [[Assuming stable Systems]]
 [[Assuming stable Systems]]
 [[Assuming systems show NESS]]
 [[Assuming unitary NESS]]
+[[Assuming a differentiable flow function]]
 
 Basis for [[Ao Decomposition]]
 ***

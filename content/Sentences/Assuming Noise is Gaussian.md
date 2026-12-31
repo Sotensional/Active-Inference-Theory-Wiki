@@ -10,6 +10,7 @@ $$
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ----------------------------------- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 28                        | [](http://arxiv.org/abs/2108.13343) |
+| Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 10 · assumed · "is a Gaussian white noise with covariance […], which is a diagonal matrix" | [](http://arxiv.org/abs/2105.11203) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
@@ -19,7 +20,10 @@ $$
 ### Connections
 [[Systems exists]]
 
-[[Assumptions on Covariance Gamma]]
+[[Assuming Gamma is constant in time]]
+[[Assuming Gamma is state-independent]]
+[[Assuming Gamma is diagonal]]
+[[Assuming Noise is white]]
 
 ***
 ##### Metadata

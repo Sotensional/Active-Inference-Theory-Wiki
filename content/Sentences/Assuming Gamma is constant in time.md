@@ -1,8 +1,6 @@
-- $\Gamma$ does not change with time
-- $\Gamma$ has no state dependence (no heteroscedastic noise)
-- $\Gamma$ is a diagonal matrix (each state dimension has independent noise) 
+The noise covariance $\Gamma$ does not change with time.
 ***
-$$ equation $$
+$$ \frac{d\Gamma}{dt} = 0 $$
 ***
 ### Evidence
 ##### Supporting
@@ -13,7 +11,7 @@ $$ equation $$
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 29 · argued · "the further assumptions on the Γ covariance matrix – that it is diagonal, state-independent, and time-independent – are also strong additional restrictions" | [](http://arxiv.org/abs/2108.13343) |
 
 ***
 ### Connections

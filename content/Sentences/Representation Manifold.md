@@ -8,6 +8,7 @@ $$ equation $$
 | Handle               | Title                                                                  | Summary of relevant evidence | Link                                |
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ----------------------------------- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 12                        | [](http://arxiv.org/abs/2108.13343) |
+| Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 2 · cited (Friston 2019 [3]; Parr et al. 2020 [4]) · Internal states encode beliefs about external states: "its internal states come to encode probabilistic beliefs about the external environment" | [](http://arxiv.org/abs/2105.11203) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
