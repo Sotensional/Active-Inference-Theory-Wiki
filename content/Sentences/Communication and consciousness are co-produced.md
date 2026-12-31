@@ -1,0 +1,27 @@
+Communication and consciousness are two sides of a single process; neither exists on its own, and only an observer sees them as two.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 4 · argued · "die Antagonisten in der Differenz (Kommunikation/Bewußtsein) die Als-Zwei-Beobachtung-eines-Einheitsgeschehens" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 3 · defined · Conditioned co-production: "alles, was erscheint, seine Epiphanie historisch (das bedeutet das Adjektiv ‚konditioniert'8) erwirtschaftet, und – zweitens – daß diese Erwirtschaftung an die Ökonomie einer Einheit gebunden ist, die nur für einen Beobachter eine Zweiheit ist" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 15 · argued · Neither side has an essence: "Weder die eine Seite der Unterscheidung noch die andere läßt sich in terms des Wesens, der Essenz, des Eigenstandes beschreiben." | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 19 · argued · Consciousness outlasts communication for a while: "Im Unterschied zur Kommunikation, die ohne Bewußtsein sofort zusammenbricht, wird das Bewußtsein eine Weile aufrechterhalten" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+
+***
+### Connections
+Assumes [[A system is its difference from its environment]]
+Limits [[Social and psychic systems are mutual environments]]
+Relates [[Assuming things have separable internal states]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Hinge
