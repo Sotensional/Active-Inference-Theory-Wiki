@@ -9,6 +9,7 @@ Through [[Terms/Learning|perceptual learning]] during communication, the [[Terms
 | Friston & Frith 2015 | Active inference, communication and hermeneutics | p. 140 · empirical · Mutual predictability is the end point: "a mutual predictability that is underwritten by a convergence of the (parameters of) generative models subtending predictions" | [](http://dx.doi.org/10.1016/j.cortex.2015.03.025) |
 | Waade et al. 2025 | As One and Many: Relating Individual and Emergent Group-Level Generative Models in Active Inference | p. 4 · cited (Friston & Frith 2015 [35]) · Not independent of Friston & Frith: "these linked active inference agents reach a free energy minimum over time by aligning their generative models" | [](https://doi.org/10.3390/e27020143) |
 | Cheadle et al. 2024 | Active Inference and Social Actors: Towards a Neuro-Bio-Social Theory of Brains and Bodies in Their Worlds | p. 336 · argued · Actors shape each other's models: "actors actively contribute to one another's generative models" | [](https://doi.org/10.1007/s11577-024-00936-4) |
+| Friston et al. 2024b | Designing ecosystems of intelligence from first principles | p. 10 · cited (Friston & Frith 2015; Isomura et al. 2019) · Holds for whole ensembles: "any dyad or ensemble of self-evidencing agents will come to share a generative model" | [](https://doi.org/10.1177/26339137231222481) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
