@@ -16,6 +16,7 @@ Through [[Terms/Learning|perceptual learning]] during communication, the [[Terms
 | ------ | ----- | ---------------------------- | ---- |
 | Friston & Frith 2015 | Active inference, communication and hermeneutics | p. 130 · argued · Birdsong is no model of language: "we do not pretend this is a meaningful model of linguistic communication" | [](http://dx.doi.org/10.1016/j.cortex.2015.03.025) |
 | Klüver & Klüver 2007 | On Communication. An Interdisciplinary and Mathematical Approach | p. 203 · empirical (simulation) · Convergence remains incomplete: "Total correspondence or understanding, respectively, is apparently very difficult to obtain in communicative groups" | [](https://doi.org/10.1007/1-4020-5464-5) |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 335 · argued · Communication reproduces conflict and consensus alike: "dass in der Operation selbst Konflikt und Konsens ständig als Alternative, als Dual reproduziert werden" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 
 ***
 ### Connections
