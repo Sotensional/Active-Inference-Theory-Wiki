@@ -12,6 +12,7 @@ $G$: expected free energy; second term: expected information gain; $\alpha_t = (
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 89 · derived · "minimising expected free energy maximises information gain" | [](https://arxiv.org/abs/1906.10184) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 115 · empirical · Simulated agents forage for information: "active sampling of the visual scene was driven purely by informational imperatives to resolve uncertainty about the causes of sensations" | [](https://arxiv.org/abs/1906.10184) |
 | Waade et al. 2025 | As One and Many: Relating Individual and Emergent Group-Level Generative Models in Active Inference | p. 8 · defined · Only alongside pragmatic value: "the negative sum of the expected change in beliefs (the information gain) and the expected conformity with the preference prior C (the pragmatic value)" | [](https://doi.org/10.3390/e27020143) |
+| Friston et al. 2024b | Designing ecosystems of intelligence from first principles | p. 5 · argued · "it favors choices that ensure the greatest resolution of uncertainty, under the constraint that preferred outcomes are realized" | [](https://doi.org/10.1177/26339137231222481) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

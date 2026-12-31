@@ -7,6 +7,7 @@
 | ------ | ----- | ---------------------------- | ---- |
 | Di Paolo et al. 2022 | Laying down a forking path: Tensions between enaction and the free energy principle | p. 15 · argued · "We see no straightforward relation between operational closure (an organizational statement about how a network of processes actively produces and distinguishes itself) and Markov blankets (a statement about statistical conditional independence between sets of variables)." | [](https://doi.org/10.33735/phimisci.2022.9187) |
 | Di Paolo et al. 2022 | Laying down a forking path: Tensions between enaction and the free energy principle | p. 29 · argued · Self-distinction neither yields nor needs independence: "selfdistinction is not sufficiently specified by a statement about statistical dependencies or sparsity of connections between variables, nor does it entail any such statement" | [](https://doi.org/10.33735/phimisci.2022.9187) |
+| Guénin-Carlut 2026 | A Tale of Two Principles—Towards a Relational Perspective on the Free Energy Principle | p. 13 · argued · Not a product of the system: "not an organizationally precarious and thermodynamically costly product of the system's own activity" | [](https://doi.org/10.3390/e28101103) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
