@@ -1,4 +1,4 @@
-To exist as an individuated thing is to gather conversational evidence for such a generative [[Self-model|self-model]], thus [[Terms/Self-evidencing|self-evidencing]].
+To exist as an individuated thing is to gather observational evidence for such a generative [[Self-model|self-model]], thus [[Terms/Self-evidencing|self-evidencing]].
 ***
 ### Evidence
 ##### Supporting
