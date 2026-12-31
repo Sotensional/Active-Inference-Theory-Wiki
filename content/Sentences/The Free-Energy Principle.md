@@ -6,7 +6,7 @@ $$F[Q,y] = \underbrace{D_{KL}[Q(x)\|P(x)]}_{\text{Complexity}}-\underbrace{\math
 $$
 Can be also arranged as:
 $$ \mathcal{F}(D,\theta) = -\underbrace{\mathbb{E}_{q(H|D;\theta)}[\ln p(D|H)]}_{\text{Accuracy}}+\underbrace{D_{KL}[q(H|D;\theta)\|p(H)]}_{\text{Complexity}} $$
-For Active Inference see: 
+For Active Inference see: [[Active Inference reduces Inaccuracy]] and [[Sentences/Expected Free Energy|Expected Free Energy]]
 
 ***
 ### Evidence
@@ -20,6 +20,8 @@ For Active Inference see:
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 2 · cited (Friston 2019 [3]; Parr et al. 2020 [4]) · "any self-organizing system (i.e. any dynamical system, and therefore any living or cognitive entity) equipped with a Markov blanket […] can be interpreted as performing Bayesian inference upon the surrounding environment" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 14 · cited (no source given) · "any system with a Markov blanket partition that reaches a non-equilibrium steady-state (NESS) can be construed as performing an elementary sort of Bayesian inference" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 18 · derived · "the dynamics of a system can be described as if performing variational inference" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 85 · derived · "the most likely path of autonomous states, given sensory states, can be expressed as a (solenoidal) gradient flow on a free energy functional of a particle's states" | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 122 · derived · "any self-organising system that preserves its form, in virtue of possessing an attracting (random dynamical) set can be construed as inferring the causes of its sensations" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
@@ -27,11 +29,12 @@ For Active Inference see:
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 32 · argued · Principle fails across its intended system class: "the FEP cannot be fully implemented in a broad set of systems from the class it was designed for" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 4 · argued · Assumptions of the principle rarely survive nonlinearity: "if the assumptions and steps of the FEP do not hold in such simple systems, we consider it unlikely that they hold in more complex nonlinear systems where the dynamics are expected to be more deeply intertwined" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 34 · cited (Di Paolo et al. 2021 [55]) · Enactive history-dependence conflicts with the principle: "enactive principles stress the history-dependence of living systems, and this supposes a fundamental incompatibility with the assumptions of the FEP" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 108 · argued · "This interpretation could be read as a purely epistemological exercise, in the sense that one can also cast self-evidencing as a gradient flow on particular surprisal or log-evidence" | [](https://arxiv.org/abs/1906.10184) |
 
 ***
 ### Connections
 Can be recomposed to: [[Jaynes's maximum entropy principle]]
-Can be recomposed to: [[Occam's Razzor]]
+Can be recomposed to: [[Occam's Razor]]
 Assumes [[Markov Blanket Condition]]
 
 ***

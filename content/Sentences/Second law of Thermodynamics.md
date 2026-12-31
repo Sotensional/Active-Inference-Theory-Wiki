@@ -1,13 +1,16 @@
-In closed systems entropy tends to increase.
+In isolated systems entropy tends to increase.
 ***
-$$dS = \frac{\delta Q}{T}$$
+$$ dS \geq \frac{\delta Q}{T} $$
+$S$: entropy; $\delta Q$: heat received; $T$: temperature. Equality holds for reversible processes; in an isolated system $\delta Q = 0$ and therefore $dS \geq 0$.
 ***
 ### Evidence
 ##### Supporting
 
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Garanin 2021 | Thermodynamics (lecture notes) | p. 23; formula: Eq. 143 on p. 21 · derived · "the entropy of an isolated system can only increase" | [](https://www.lehman.edu/faculty/dgaranin/Statistical_Thermodynamics/Thermodynamics.pdf) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 74 · cited (Seifert 2012) · Expected entropy production is non-negative: "This IFT can be considered as a refinement of the second law; namely, that conservative entropy production is expected to be greater than zero" | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 24 · argued; closed here means isolated · "statistical thermodynamics that normally appeals to an increase in the entropy of a closed system" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

@@ -1,7 +1,7 @@
 In biological systems, active inference implements self-evidencing, where action and perception work together to maintain a viable exchange with the world.
 ***
 $$
-ȧ = f_a(s, a, μ)
+\dot{a} = f_a(s, a, i)
 $$
 ***
 ### Evidence

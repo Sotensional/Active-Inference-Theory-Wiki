@@ -14,6 +14,7 @@ A perception-action interface, a [[Terms/Markov Blanket|Markov blanket]] and the
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 6 · cited (Friston 2013 [2]) · Perception-action interface naturally yields a Markov blanket: "the FEP suggests that a Markov blanket arises naturally from the perception-action interface" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 126 · derived · Uncoupled flows imply a Markov blanket: "An alternative formulation starts with flow constraints that lead to a Markov Blanket (and suppression of solenoidal coupling)." | [](https://arxiv.org/abs/1906.10184) |
 
 ***
 ### Connections

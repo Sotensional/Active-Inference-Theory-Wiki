@@ -1,7 +1,7 @@
 Active states are blanket states that are causal children of the internal states; not of external states. 
 ***
 $$ a|i $$
-$$ \not= s|e $$
+$$ \not= a|e $$
 ***
 ### Evidence
 ##### Supporting
@@ -10,6 +10,8 @@ $$ \not= s|e $$
 | -------------------- | ---------------------------------------------------------------------- | ---------------------------- | ----------------------------------- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 10                        | [](http://arxiv.org/abs/2108.13343) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 21 · assumed · "external and sensory states do not depend on internal states, and that action and internal states do not depend on external states" | [](http://arxiv.org/abs/2105.11203) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 17 · defined · "partitioned into two sets that are, and are not, children of external states. We will refer to these as sensory states and active states respectively" | [](https://arxiv.org/abs/1906.10184) |
+| Friston 2019 | A Free Energy Principle for a Particular Physics | p. 17 · assumed · "the conditional independencies among the partition of states that result from precluding an influence of external states on active and internal states – and an influence of internal states on sensory and external states" | [](https://arxiv.org/abs/1906.10184) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
@@ -22,3 +24,5 @@ $$ \not= s|e $$
 ##### Metadata
 ***
 #Sentence
+
+#Definition
