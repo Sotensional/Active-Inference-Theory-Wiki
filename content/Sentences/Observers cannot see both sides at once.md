@@ -1,0 +1,25 @@
+An observer cannot indicate both sides of a distinction at the same time, so [[Terms/System|system]] and environment appear as separate things.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 16 · argued · "Es gibt keine Möglichkeit der Simultanbeobachtung der Seiten einer Form." | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 15 · argued · Systems condense into things: "im Zuge alternierender Aufmerksamkeit für die eine oder andere Seite der Unterscheidung (Bewußtsein/Kommunikation) Systeme wie Dinge kondensieren, die getrennt ansteuerbar erscheinen" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Supports [[Communication and consciousness are co-produced]]
+Relates [[Markov blankets are model-relative]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Regular

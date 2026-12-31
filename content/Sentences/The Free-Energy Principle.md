@@ -22,6 +22,7 @@ For Active Inference see: [[Active Inference reduces Inaccuracy]] and [[Sentence
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 18 · derived · "the dynamics of a system can be described as if performing variational inference" | [](http://arxiv.org/abs/2105.11203) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 85 · derived · "the most likely path of autonomous states, given sensory states, can be expressed as a (solenoidal) gradient flow on a free energy functional of a particle's states" | [](https://arxiv.org/abs/1906.10184) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 122 · derived · "any self-organising system that preserves its form, in virtue of possessing an attracting (random dynamical) set can be construed as inferring the causes of its sensations" | [](https://arxiv.org/abs/1906.10184) |
+| Waade et al. 2025 | As One and Many: Relating Individual and Emergent Group-Level Generative Models in Active Inference | p. 2 · cited (Friston et al. [4–8]) · "any system that maintains a stable boundary—formalized as a Markov blanket—can be described as minimizing the variational free energy of its sensory states" | [](https://doi.org/10.3390/e27020143) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

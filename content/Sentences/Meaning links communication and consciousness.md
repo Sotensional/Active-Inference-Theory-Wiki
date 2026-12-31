@@ -1,0 +1,26 @@
+Meaning is the medium, itself no [[Terms/System|system]], in which both communication and consciousness distinguish what is actual from what is possible.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 4 · cited (no source given) · "deshalb muß ein Medium hinzugedacht werden, das weder das eine noch das andere System, ja überhaupt kein System ist" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 4 · defined · "durch den Einsatz der für jede Beobachtung unverzichtbaren Differenz von Aktualität/Potentialität" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Leydesdorff 2008 | The Communication of Meaning in Anticipatory Systems: A Simulation Study of the Dynamics of Intentionality in Social Interactions | ms. p. 7 · argued · Both systems interpret each other's meaning: "each system can provide meaning to its own operation and reflexively to the meaning-processing in the structurally coupled one" | [](https://arxiv.org/abs/0911.1448) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Relates [[Social and psychic systems are mutual environments]]
+Relates [[Shared meanings exist only for groups]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Definition

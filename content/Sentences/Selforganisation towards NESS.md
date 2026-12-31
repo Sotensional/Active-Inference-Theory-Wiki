@@ -20,10 +20,11 @@ Steady-state condition: $\dot{p}(x) = 0$
 
 ***
 ### Connections
-- [[Systems exists]]
-- [[Markov Blanket Condition]]
-- [[Ao Decomposition]]
-- [[Self-evidencing systems resist dissipation]]
+Assumes [[Systems exists]]
+Assumes [[Assuming systems show NESS]]
+Relates [[Markov Blanket Condition]]
+Relates [[Ao Decomposition]]
+Relates [[Self-evidencing systems resist dissipation]]
 ***
 ##### Metadata
 ***

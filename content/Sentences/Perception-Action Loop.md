@@ -14,8 +14,8 @@ The circular causality between [[External State|external]] $\rightarrow$ [[Perce
 
 ***
 ### Connections
-[[Active states dependent on internal states]]
-[[Sensory states depend on external states]]
+Assumes [[Active states dependent on internal states]]
+Assumes [[Sensory states depend on external states]]
 ***
 ##### Metadata
 ***

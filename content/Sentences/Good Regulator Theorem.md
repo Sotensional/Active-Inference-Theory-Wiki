@@ -16,8 +16,8 @@ Every good Regulator of a system needs to use a model that is homomorphic to the
 
 ***
 ### Connections
-[[Self-evidencing underwrites self-organisation]]
-[[Synchronisation Manifold]]
+Relates [[Self-evidencing underwrites self-organisation]]
+Relates [[Synchronisation Manifold]]
 ***
 ##### Metadata
 ***

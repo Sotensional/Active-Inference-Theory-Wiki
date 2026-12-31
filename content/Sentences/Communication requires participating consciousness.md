@@ -1,0 +1,24 @@
+No communication takes place without the participation of consciousness.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 10 · cited (no source given) · "Keine Kommunikation ohne Beteiligung von Bewußtsein." | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 10 · argued · Media alone do not communicate: "definitiv ausgeschlossen, daß Bücher mit Büchern, Kunstwerke mit Kunstwerken, Geldscheine mit Geldscheinen kommunizieren" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 11 · argued · Machines could keep up the sequence: "Auch die maschinelle Konstellation kann sich in der Zeit voran propellieren." | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+
+***
+### Connections
+Supports [[Communication and consciousness are co-produced]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Assumption

@@ -24,7 +24,6 @@ $$ e(b) = \sigma(i(b)) $$
 ***
 ### Connections
 Needs no Markov blanket in linear systems: [[Synchronisation map does not depend on Markov blankets]]
-leads to the creation of a [[Synchronisation Manifold]]
 Exists under conditions in [[Linear OU Processes have Mappings]]
 Creates a space of distributions of internal states over external states[[Representation Manifold]]
 

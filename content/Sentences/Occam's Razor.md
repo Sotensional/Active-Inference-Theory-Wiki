@@ -10,6 +10,7 @@ $$ F [Q,y] = \underbrace{D_{KL}[Q(x)\|P(x)]}_{\text{Complexity}}- \underbrace{{\
 | Parr, Pezzulo, Friston 2022 | Active Inference Textbook configuration. | p. 28-29                     | [](https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 86 · derived · Free energy is inaccuracy plus complexity: "this can be decomposed into the negative log likelihood of particular states (i.e., accuracy) and the KL divergence between posterior and prior densities (i.e., complexity)" | [](https://arxiv.org/abs/1906.10184) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 22 · argued · "Reducing complexity cost underwrites Occam's principle" | [](https://arxiv.org/abs/1906.10184) |
+| Bruineberg et al. 2021 | The Emperor's New Markov Blankets | ms. p. 17 · cited (MacKay 2003; Bishop 2006; Friston 2010; Daunizeau 2017) · "the one with the lowest free energy is thus taken to be the one that accounts for the data in the most parsimonious way" | [](https://doi.org/10.1017/S0140525X21002351) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
