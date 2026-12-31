@@ -14,6 +14,7 @@ Interacting [[Terms/Agent|agents]] have sufficiently similar [[Terms/Generative 
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Waade et al. 2025 | As One and Many: Relating Individual and Emergent Group-Level Generative Models in Active Inference | p. 4 · cited (Isomura et al. 2019 [29]; Devaine et al. 2014 [32]) · Interaction with different agents remains possible: "This allows for explicit perspective-taking and interacting with agents different from oneself, but it is a complex and computationally costly process that may often not be necessary for coordination" | [](https://doi.org/10.3390/e27020143) |
+| Klüver & Klüver 2007 | On Communication. An Interdisciplinary and Mathematical Approach | p. 38 · derived · Same signal, different meanings: "we may assume that in most cases of communication the communicators attach different meaning to the same signal" | [](https://doi.org/10.1007/1-4020-5464-5) |
 
 ***
 ### Connections

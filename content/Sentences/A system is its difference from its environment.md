@@ -7,6 +7,8 @@ A [[Terms/System|system]] is not one side of a distinction but the difference be
 | ------ | ----- | ---------------------------- | ---- |
 | Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 2 · cited (no source given) · "Das System, so lautet die kanonische Formel, ist die Differenz von System und Umwelt. Es ist weder die eine noch die andere Seite der Differenz" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
 | Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 3 · argued · No side exists without the other: "es die eine Seite der Differenz (das System) ohne die andere Seite (die Umwelt)" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 66 · defined · A system is the difference: "Ein System 'ist' die Differenz zwischen System und Umwelt" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 77 · argued · The difference arises from operations of one type: "Die Differenz von System und Umwelt entsteht allein aus der Tatsache, dass eine Operation eine weitere Operation gleichen Typs erzeugt" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
