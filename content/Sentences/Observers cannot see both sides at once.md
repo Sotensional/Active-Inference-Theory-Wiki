@@ -16,6 +16,7 @@ An observer cannot indicate both sides of a distinction at the same time, so [[T
 
 ***
 ### Connections
+Derivation from [[Observing is distinguishing and indicating]]
 Supports [[Communication and consciousness are co-produced]]
 Relates [[Markov blankets are model-relative]]
 

@@ -19,7 +19,6 @@ $S$: entropy; $\delta Q$: heat received; $T$: temperature. Equality holds for re
 
 ***
 ### Connections
-[[Self-organizing systems dissipate]]
 ***
 ##### Metadata
 ***

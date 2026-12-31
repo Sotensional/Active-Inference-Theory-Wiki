@@ -17,7 +17,7 @@ The [[System]] is ergodic, which means that [[State|state]] and time averages co
 
 ***
 ### Connections
-[[Systems exists]]
+Relates [[Systems exists]]
 
 ***
 ##### Metadata
