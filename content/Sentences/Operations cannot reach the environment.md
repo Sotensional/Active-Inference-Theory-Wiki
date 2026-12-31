@@ -1,0 +1,25 @@
+An operationally closed system cannot use its own operations to make contact with its environment.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 93 · derived · "dass ein System seine eigenen Operationen nicht benutzen kann, um sich mit der Umwelt in Verbindung zu setzen" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Derivation from [[Operational closure is mutual enabling of processes]]
+Limits [[Assuming a perception-action interface]]
+Supports [[Markov blankets are not operational closure]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Derivation

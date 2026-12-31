@@ -21,7 +21,6 @@ $q$: density over the external states $e$; $e(b)$, $i(b)$: most likely external 
 ***
 ### Connections
 Increasing the likelihood of a [[Synchronisation Manifold]]
-Is usually [[Internal Space of distributions is curved and non-euclidean]]
 Leads to [[The internal Mapping tracks double]]
 ***
 ##### Metadata
