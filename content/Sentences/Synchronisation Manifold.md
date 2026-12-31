@@ -22,7 +22,7 @@ $$
 ***
 ### Connections
 Derivation from [[Mapping of Argmax i to e]]
-[[Landauer's Principle]] via everything is read-write
+Relates [[Landauer's Principle]] via everything is read-write
 Relates [[Sentences/Self-evidencing|Self-evidencing]]
 ***
 ##### Metadata
