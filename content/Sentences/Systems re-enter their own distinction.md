@@ -1,0 +1,26 @@
+A system can repeat the difference between itself and its environment within itself and so distinguish itself from its environment.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 80 · defined · "dass ein System sich selbst von seiner Umwelt unterscheiden kann" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 84 · defined · The distinction is available inside the system: "Das System kann dann mit eigenen Operationen zwischen System und Umwelt unterscheiden" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Derivation from [[A system is its difference from its environment]]
+Relates [[Autopoiesis is self-production and self-distinction]]
+Relates [[Assuming things have separable internal states]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Definition
