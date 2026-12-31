@@ -17,8 +17,8 @@ $$
 
 ***
 ### Connections
-[[Self-evidencing is existing]]
-[[Self-evidencing underwrites self-organisation]]
+Relates [[Self-evidencing is existing]]
+Relates [[Self-evidencing underwrites self-organisation]]
 ***
 ##### Metadata
 ***

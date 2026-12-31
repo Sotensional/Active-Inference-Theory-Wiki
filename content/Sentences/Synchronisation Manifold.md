@@ -21,9 +21,9 @@ $$
 
 ***
 ### Connections
-Can be arrived at by [[Mapping of Argmax i to e]]
+Derivation from [[Mapping of Argmax i to e]]
 [[Landauer's Principle]] via everything is read-write
-[[Sentences/Self-evidencing|Self-evidencing]]
+Relates [[Sentences/Self-evidencing|Self-evidencing]]
 ***
 ##### Metadata
 ***

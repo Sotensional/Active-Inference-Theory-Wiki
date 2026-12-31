@@ -19,6 +19,7 @@ Every thing that exists has a [[Terms/Markov Blanket|Markov blanket]] that separ
 ***
 ### Connections
 Assumes [[Assuming things have separable internal states]]
+Assumes [[Friston blankets are real system boundaries]]
 Supports [[Markov Blanket Condition]]
 
 ***

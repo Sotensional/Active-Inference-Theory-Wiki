@@ -15,7 +15,7 @@ The [[Terms/Particle|particles]] that form a [[Terms/Markov Blanket|Markov blank
 
 ***
 ### Connections
-Limits [[Markov Blanket Condition]]
+Limits [[Friston blankets are real system boundaries]]
 
 ***
 ##### Metadata

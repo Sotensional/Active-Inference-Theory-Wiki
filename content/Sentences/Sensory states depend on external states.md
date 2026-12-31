@@ -20,12 +20,10 @@ $$ \not= s|i $$
 
 ***
 ### Connections
-[[Markov Blanket Condition]]
+Assumes [[Markov Blanket Condition]]
 ***
 ##### Metadata
 ***
 #Sentence
 
 #Definition
-
-#ToDo

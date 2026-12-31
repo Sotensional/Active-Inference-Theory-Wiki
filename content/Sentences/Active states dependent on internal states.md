@@ -20,7 +20,7 @@ $$ \not= a|e $$
 
 ***
 ### Connections
-[[Markov Blanket Condition]]
+Assumes [[Markov Blanket Condition]]
 ***
 ##### Metadata
 ***

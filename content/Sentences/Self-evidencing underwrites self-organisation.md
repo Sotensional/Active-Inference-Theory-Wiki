@@ -16,7 +16,8 @@ An organism's [[Terms/Self-evidencing|self-evidencing]] underwrites [[Self-organ
 
 ***
 ### Connections
-[[Self-evidencing is existing]]
+Relates [[Self-evidencing is existing]]
+Supports [[Assuming the system is ergodic]]
 
 ***
 ##### Metadata
