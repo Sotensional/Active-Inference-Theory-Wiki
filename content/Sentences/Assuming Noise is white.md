@@ -20,8 +20,7 @@ $$ \mathbb{E}[\omega_t\, \omega_{t+\delta}^T] = 0 \;\; \text{for} \;\; \delta \n
 
 ***
 ### Connections
-[[Systems exists]]
-[[Assuming Noise is Gaussian]]
+Relates [[Assuming Noise is Gaussian]]
 
 ***
 ##### Metadata

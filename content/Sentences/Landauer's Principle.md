@@ -22,9 +22,9 @@ $E$: energy dissipated as heat per erased bit; $k_B$: Boltzmann constant; $T$: t
 
 ***
 ### Connections
-[[The Free-Energy Principle]]
-[[Self-evidencing is existing]]
-[[Self-evidencing systems resist dissipation]]
+Relates [[The Free-Energy Principle]]
+Relates [[Self-evidencing is existing]]
+Relates [[Self-evidencing systems resist dissipation]]
 ***
 ##### Metadata
 ***

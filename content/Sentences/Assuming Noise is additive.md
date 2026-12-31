@@ -18,7 +18,6 @@ $x$: states of the system; $f$: flow; $\omega$: noise.
 
 ***
 ### Connections
-[[Systems exists]]
 
 ***
 ##### Metadata

@@ -22,7 +22,7 @@ $p(x,t)$: density over the states $x$ at time $t$, from any initial state; $p^*$
 
 ***
 ### Connections
-[[Systems exists]]
+Assumes [[Assuming systems show NESS]]
 
 ***
 ##### Metadata
