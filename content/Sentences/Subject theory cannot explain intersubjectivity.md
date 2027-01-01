@@ -10,7 +10,7 @@ If each subject is the ground of its own world, it remains unexplained how there
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Albarracin et al. 2024 | Shared Protentions in Multi-Agent Active Inference | p. 4 · cited (Husserl) · Husserl ties the self to others from the start: "The self realizes its constitutive role only within a network of intersubjective relations to other selves" | [](https://doi.org/10.3390/e26040303) |
 
 ***
 ### Connections

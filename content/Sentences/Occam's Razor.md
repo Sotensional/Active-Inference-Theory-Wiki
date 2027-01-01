@@ -12,6 +12,7 @@ $$ F [Q,y] = \underbrace{D_{KL}[Q(x)\|P(x)]}_{\text{Complexity}}- \underbrace{{\
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 22 · argued · "Reducing complexity cost underwrites Occam's principle" | [](https://arxiv.org/abs/1906.10184) |
 | Bruineberg et al. 2021 | The Emperor's New Markov Blankets | ms. p. 17 · cited (MacKay 2003; Bishop 2006; Friston 2010; Daunizeau 2017) · "the one with the lowest free energy is thus taken to be the one that accounts for the data in the most parsimonious way" | [](https://doi.org/10.1017/S0140525X21002351) |
 | Friston et al. 2024b | Designing ecosystems of intelligence from first principles | p. 4 · argued · "it automatically maximizes the predictive accuracy of its model while minimizing its complexity" | [](https://doi.org/10.1177/26339137231222481) |
+| Albarracin et al. 2024 | Shared Protentions in Multi-Agent Active Inference | p. 6 · cited (self-evidencing) · Simple but accurate account of sensory data: "to provide a simple but accurate account of the sensorium (i.e., minimizing complexity while maximizing accuracy)" | [](https://doi.org/10.3390/e26040303) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

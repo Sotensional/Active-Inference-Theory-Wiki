@@ -14,7 +14,7 @@ $$ \dot{x} = f(x,t) + \omega$$
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 14 · argued · Independent existence cannot be known: "Ob Systeme eine unabhängige Existenz haben, lässt sich nicht wissen." | [](https://doi.org/10.5771/9783845277288) |
 
 ***
 ### Connections

@@ -8,6 +8,7 @@ An operationally closed system cannot use its own operations to make contact wit
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 93 · derived · "dass ein System seine eigenen Operationen nicht benutzen kann, um sich mit der Umwelt in Verbindung zu setzen" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann-Lexikon 2005 | "Erkenntnis" | argued · Contact with the environment only as self-contact: "Umweltkontakt als Realitätskontakt nur durch Selbstkontakt herstellen" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "System, autopoietisches" | argued · No intervention in the environment: "nicht in seine Umwelt eingreifen" | [](https://d-nb.info/97394272X) |
+| Luhmann 1991 | Die Form „Person“ | p. 167 · argued · No reaching through to the outside: "Es gibt keinen Durchgriff nach außen. Das System arbeitet als ein operativ geschlossenes System." | [](https://www.jstor.org/stable/40877669) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

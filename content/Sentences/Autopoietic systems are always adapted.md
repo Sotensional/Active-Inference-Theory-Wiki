@@ -10,6 +10,7 @@ As long as an autopoietic system continues, it is adapted; its environment toler
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 269 · derived · Only structures compatible with the environment: "als sie keine anderen Strukturen aufbauen kann als solche, die mit der Umwelt kompatibel sind" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 270 · argued · Adaptation does not direct operations: "ohne dass Anpassung eine Operationsdirektive ist" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann-Lexikon 2005 | "System, autopoietisches" | defined · Adaptation belongs to the concept: "gehört seine Umweltangepasstheit" | [](https://d-nb.info/97394272X) |
+| Luhmann 1991 | Die Form „Person“ | p. 174 · derived · Adapted through interpenetration and irritability: "Im Gesamteffekt operieren autopoietische Systeme daher schon immer umweltangepaßt" | [](https://www.jstor.org/stable/40877669) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
