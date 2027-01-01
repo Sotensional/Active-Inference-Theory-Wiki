@@ -11,7 +11,7 @@
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 170 · cited (Haun & Tomasello 2011) · Conformity despite clearly wrong judgements: "Wenn beispielsweise Kleinkinder sehen, dass Gleichaltrige aus ihrer Eigengruppe eindeutig falsche Urteile abgeben, stimmen sie häufig trotzdem mit ihnen überein" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 
 ***
 ### Connections

@@ -12,7 +12,7 @@ There are no negative facts in the world; negation is an operation of language.
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 117 · cited (Call 2004; Bermudez 2003) · Great apes use a simple negation: "beinhalten diese Schlüsse und Paradigmen die beiden Schlüsselelemente des logischen Denkens: das Wenn-dann-Konditional und die Negation" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 
 ***
 ### Connections
