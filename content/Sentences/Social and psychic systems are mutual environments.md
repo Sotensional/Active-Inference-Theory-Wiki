@@ -17,6 +17,7 @@ Social and psychic [[Terms/System|systems]] do not contain each other; each belo
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 1 · argued · The relevant psychic environment stays unspecified: "die Spezifikation der relevanten psychischen Umwelt sozialer Systeme nicht recht gelingen wollte" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 9 · argued · Separation as an interim solution: "die Separierbarkeit beider Systemtypen zwar pragmatisch für legitim, aber zugleich für eine Zwischenlösung, ein Moratorium, eine Stundung hält" | [](https://doi.org/10.5771/9783845277288) |
 
 ***
 ### Connections

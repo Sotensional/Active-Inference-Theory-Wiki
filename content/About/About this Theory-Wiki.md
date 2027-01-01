@@ -1,6 +1,9 @@
 This Theory-Wiki ist the prototype of the idea that lead to my master-thesis: "Re-Entry of the system: Theory as a network". Herein I recompose the theory of Active Inference and  [[The Free-Energy Principle]], created by Karl Friston and many others. 
 Browse the sentence folder to start. Good entries would be [[Systems exists]], [[Markov Blanket Condition]], or [[Sentences/Self-evidencing|Self-evidencing]]. 
 
+> [!note] Test version
+> This version of the wiki is a test of how the Theory-Wiki can be extended and completed by searching [Consensus](https://consensus.app), a search engine for scientific papers. The procedure and the prompt are described in [[Extending the Theory-Wiki with Consensus]].
+
 The Theory-Wiki is split in three layers. The core layer are the sentences. Here the theory is decomposed into sentences, mostly highly formalized equations accompanied by explications. Those are connected with sentences that are influenced, or influence the sentence. E.g. related through mathematical derivations or by omission or additions of terms of by other transformations; necessary assumptions; inhibiting or elevating factors. The current graph view shows non-directed connections in uniform color. It is planed to set up a custom website that uses Juggl for the graph-view and thus supports custom connections. This would allow to differentiate different connections at a glance.
 
 #### Terms

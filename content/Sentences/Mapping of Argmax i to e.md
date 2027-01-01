@@ -26,10 +26,8 @@ $$ e(b) = \sigma(i(b)) $$
 Needs no Markov blanket in linear systems: [[Synchronisation map does not depend on Markov blankets]]
 Exists under conditions in [[Linear OU Processes have Mappings]]
 Creates a space of distributions of internal states over external states[[Representation Manifold]]
-
-Assuming: 
-[[Assuming injectivity between internal and blanket states]]
-[[Assuming the argmax is unique]]
+Assumes [[Assuming injectivity between internal and blanket states]]
+Assumes [[Assuming the argmax is unique]]
 
 ***
 ##### Metadata

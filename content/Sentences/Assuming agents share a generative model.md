@@ -10,6 +10,7 @@ Interacting [[Terms/Agent|agents]] have sufficiently similar [[Terms/Generative 
 | Ramstead et al. 2019 | Variational ecology and the physics of sentient systems | p. 194 · assumed · Condition for adding free energies: "each system or agent that comprises the ensemble shares the same generative model" | [](https://doi.org/10.1016/j.plrev.2018.12.002) |
 | Friston et al. 2024 | Federated inference and belief sharing | p. 2 · assumed · Only parts of the models have to correspond: "This necessitates generative models in which some belief structures, or representations, are conserved over agents." | [](https://doi.org/10.1016/j.neubiorev.2023.105500) |
 | Friston et al. 2024b | Designing ecosystems of intelligence from first principles | p. 10 · assumed · Condition for taking up beliefs: "rests upon a shared generative model or hypothesis space that enables you to assimilate the beliefs of another" | [](https://doi.org/10.1177/26339137231222481) |
+| Albarracin et al. 2024 | Shared Protentions in Multi-Agent Active Inference | p. 8 · cited (Bayesian theory of mind) · Intersubjectivity as consequence of similar models: "Intersubjectivity here is seen as a consequence of agents conforming to the dependence structures harnessed in the same (or similar) generative models" | [](https://doi.org/10.3390/e26040303) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

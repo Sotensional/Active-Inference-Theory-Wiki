@@ -19,6 +19,7 @@ Structural coupling supplies a system with irritations from its environment but 
 Assumes [[Operations cannot reach the environment]]
 Limits [[Synchronisation Manifold]]
 Relates [[Informational closure does not explain existence]]
+Supports [[Autopoietic systems are always adapted]]
 
 ***
 ##### Metadata

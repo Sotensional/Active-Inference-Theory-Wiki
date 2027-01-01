@@ -17,7 +17,7 @@ $$ \Gamma(x) = \Gamma $$
 
 ***
 ### Connections
-[[Assuming Noise is Gaussian]]
+Relates [[Assuming Noise is Gaussian]]
 
 ***
 ##### Metadata

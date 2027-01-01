@@ -18,6 +18,7 @@ $$ F[Q, y] = \underbrace{D_{KL}[Q(x)\|P(x|y)]}_{Divergence}-\underbrace{\ln P(y)
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 13 · derived · "This free energy constitutes a bound on the surprise, which is exact when the variational distribution […] is equal to the reference distribution" | [](http://arxiv.org/abs/2105.11203) |
 | Aguilera et al. 2022 | How particular is the physics of the free energy principle? | p. 14 · derived · Minimizing free energy approximates the external-state posterior: "that minimizes the variational free energy is equivalent to approximating the distribution" | [](http://arxiv.org/abs/2105.11203) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 96 · derived · "variational free energy is an upper bound on the surprisal of blanket states, as opposed to particular states" | [](https://arxiv.org/abs/1906.10184) |
+| Albarracin et al. 2023 | Mapping Husserlian Phenomenology onto Active Inference | p. 2 · cited (Friston) · Bound in place of an intractable quantity: "Instead we consider an upper bound on surprisal called 'variational free energy'" | [](https://arxiv.org/abs/2208.09058) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

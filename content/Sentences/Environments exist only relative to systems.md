@@ -8,6 +8,7 @@ An environment exists only as the environment of a system; the system is the con
 | Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 203 · argued · "Es gibt nicht nur eine einzige Umwelt für alle Organismen." | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 | Luhmann-Lexikon 2005 | "System, autopoietisches" | argued · The system is the condition of the environment: "Umwelt ist nicht Voraussetzung von System, sondern System ist Voraussetzung von Umwelt" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "Umwelt" | defined · No environment in itself: "immer nur in Bezug auf etwas, z.B. ein System" | [](https://d-nb.info/97394272X) |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 32 · argued · Seen from the system: "Sie ist immer Umwelt-von-Systemen-aus." | [](https://doi.org/10.5771/9783845277288) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

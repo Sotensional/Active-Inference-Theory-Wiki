@@ -15,7 +15,6 @@ In linear [[Terms/System|systems]], an invertible mapping between most likely in
 ***
 ### Connections
 Derivation from [[Linear OU Processes have Mappings]]
-Relates [[Mapping of Argmax i to e]]
 Relates [[Markov Blanket Condition]]
 Relates [[Assuming a perception-action interface]]
 
