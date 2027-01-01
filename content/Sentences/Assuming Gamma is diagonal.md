@@ -19,7 +19,7 @@ $$ \Gamma_{jk} = 0 \;\; \text{for} \;\; j \neq k $$
 
 ***
 ### Connections
-[[Assuming Noise is Gaussian]]
+Relates [[Assuming Noise is Gaussian]]
 
 ***
 ##### Metadata

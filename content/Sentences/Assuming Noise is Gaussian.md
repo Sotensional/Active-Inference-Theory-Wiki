@@ -20,9 +20,6 @@ $$
 
 ***
 ### Connections
-[[Assuming Gamma is constant in time]]
-[[Assuming Gamma is state-independent]]
-[[Assuming Gamma is diagonal]]
 
 ***
 ##### Metadata

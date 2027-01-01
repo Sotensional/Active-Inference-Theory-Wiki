@@ -25,7 +25,6 @@ $Q$: solenoidal matrix; indices $e$, $s$, $a$, $i$: external, sensory, active an
 ***
 ### Connections
 Assumes [[Ao Decomposition]]
-Relates [[Marginal flow lemma derivation]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ The existence of a [[Solenoidal Flow|Solenoidal Flow]] in a system leads to fast
 
 ***
 ### Connections
-[[Ao Decomposition]]
+Assumes [[Ao Decomposition]]
 ***
 ##### Metadata
 ***

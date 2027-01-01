@@ -8,6 +8,7 @@ Every thing that exists has a [[Terms/Markov Blanket|Markov blanket]] that separ
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 4 · argued · "This separation implies the existence of a Markov blanket; namely, a set of states that render the internal and external states conditionally independent." | [](https://arxiv.org/abs/1906.10184) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 50 · argued · "the integrity of constituent particles is underwritten by the preservation of a Markov blanket that enables us to talk about 'things'" | [](https://arxiv.org/abs/1906.10184) |
 | Friston 2019 | A Free Energy Principle for a Particular Physics | p. 37 · empirical · Markov blankets emerge in simulated ensembles: "a macroscopic Markov blanket has emerged from simple self-organisation" | [](https://arxiv.org/abs/1906.10184) |
+| Fields & Levin 2020 | How Do Living Systems Create Meaning? | p. 4 · derived · Holds for every separable pair of system and environment: "The interaction between any S and its E thus satisfies the Markov blanket" | [](https://doi.org/10.3390/philosophies5040036) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

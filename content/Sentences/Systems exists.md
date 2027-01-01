@@ -14,20 +14,18 @@ $$ \dot{x} = f(x,t) + \omega$$
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 14 · argued · Independent existence cannot be known: "Ob Systeme eine unabhängige Existenz haben, lässt sich nicht wissen." | [](https://doi.org/10.5771/9783845277288) |
 
 ***
 ### Connections
-Underlying Assumptions: 
-[[Assuming Noise is Gaussian]]
-[[Assuming Noise is additive]]
-[[Assuming Noise is white]]
-[[Assuming stable Systems]]
-[[Assuming systems show NESS]]
-[[Assuming unitary NESS]]
-[[Assuming a differentiable flow function]]
+Assumes [[Assuming Noise is Gaussian]]
+Assumes [[Assuming Noise is additive]]
+Assumes [[Assuming Noise is white]]
+Assumes [[Assuming stable Systems]]
+Assumes [[Assuming systems show NESS]]
+Assumes [[Assuming unitary NESS]]
+Assumes [[Assuming a differentiable flow function]]
 
-Basis for [[Ao Decomposition]]
 ***
 ##### Metadata
 ***

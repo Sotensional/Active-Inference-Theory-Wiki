@@ -17,7 +17,7 @@ $$
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Fields et al. 2025 | How do inner screens enable imaginative experience? Applying the free-energy principle directly to the study of conscious experience | p. 4 · argued · Internal states do not directly track external states: "the internal states of a system do not directly track or covary with the external states of a system" | [](https://doi.org/10.1093/nc/niaf009) |
 
 ***
 ### Connections

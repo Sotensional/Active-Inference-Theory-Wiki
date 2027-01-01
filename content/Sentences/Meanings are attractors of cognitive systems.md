@@ -7,6 +7,7 @@ The meaning of a signal is the [[Terms/Attractor|attractor]] that the signal gen
 | ------ | ----- | ---------------------------- | ---- |
 | Klüver & Klüver 2007 | On Communication. An Interdisciplinary and Mathematical Approach | p. 30 · defined · "we have to define the meaning of a signal by the topology and the according attractor" | [](https://doi.org/10.1007/1-4020-5464-5) |
 | Klüver & Klüver 2007 | On Communication. An Interdisciplinary and Mathematical Approach | p. 29 · argued · One stable state for one meaning: "only a point attractor generates an unambiguous meaning" | [](https://doi.org/10.1007/1-4020-5464-5) |
+| Fields & Levin 2020 | How Do Living Systems Create Meaning? | p. 6 · derived · Reference frames as attractors: "Hence, RFs are state-space attractors" | [](https://doi.org/10.3390/philosophies5040036) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

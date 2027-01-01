@@ -7,6 +7,7 @@ For an observing system, objects are indications it can reuse, not things given 
 | ------ | ----- | ---------------------------- | ---- |
 | Luhmann-Lexikon 2005 | "Objekte" | defined · References, not given things: "Referenzen und nicht etwa in ihrer Außenwelt gegebene Dinge" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "Theorien/Methoden" | argued · Theories construct the objects they explain: "der Gegenstand, als eine konstruierte theoretische Eigenleistung zu begreifen ist" | [](https://d-nb.info/97394272X) |
+| Fields & Levin 2020 | How Do Living Systems Create Meaning? | p. 4 · cited (Pattee) · Cuts are relative to the observing system: "are purely epistemic and hence relative to the system making the observations" | [](https://doi.org/10.3390/philosophies5040036) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
