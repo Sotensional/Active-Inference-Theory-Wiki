@@ -13,6 +13,7 @@ In the relational formulation of the [[Terms/Free Energy Principle|free energy p
 
 ***
 ### Connections
+Limits [[Physics cannot see its own observing]]
 Relates [[Classical free energy principle omits structural change]]
 Relates [[Historical systems change their space of possibilities]]
 

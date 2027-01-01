@@ -18,6 +18,7 @@ Contradicts [[Observing has no author]]
 Supports [[Genesis of social systems depends on agents]]
 Limits [[Activity systems can be described without their agents]]
 Limits [[Actions are attributed within communication]]
+Limits [[The author of an utterance blurs]]
 
 ***
 ##### Metadata

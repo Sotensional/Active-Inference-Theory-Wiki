@@ -7,6 +7,7 @@ Meaning exists only while it is used in operations; it is not contained in texts
 | ------ | ----- | ---------------------------- | ---- |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 50 · argued · "Jenseits der Operation ist Sinn: nichts. Er ist nirgends ›enthalten‹, nicht in Texten, nicht in Gesprächen" | [](https://doi.org/10.5771/9783845277288) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 97 · argued · Letters, mails and books: "Äußerungen, Briefe, E-Mails, Videos, Bücher etc. enthalten keinen Sinn" | [](https://doi.org/10.5771/9783845277288) |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 40 fn. · argued · The medium lies nowhere in the world: "Nirgendwo in der Welt steht das Medium herum, auch nicht: in Bibliotheken." | [](https://doi.org/10.5771/9783845277288) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

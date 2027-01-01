@@ -9,7 +9,7 @@ A system relates differently to its environment as a whole than to the systems i
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 119 · argued · Meaning systems do not exist side by side: "sie sind in einem genauen Sinne nicht addierbar" | [](https://doi.org/10.5771/9783845277288) |
 
 ***
 ### Connections

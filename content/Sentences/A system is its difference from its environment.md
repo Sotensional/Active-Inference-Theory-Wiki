@@ -21,7 +21,6 @@ A [[Terms/System|system]] is not one side of a distinction but the difference be
 
 ***
 ### Connections
-Relates [[Things have Markov blankets]]
 
 ***
 ##### Metadata
