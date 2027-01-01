@@ -14,7 +14,8 @@ Human hyperflexibility is the capacity to take on lasting, quasi-organic traits 
 
 ***
 ### Connections
-
+Supports [[Learning raises structural complexity]]
+Supports [[Niche construction redirects selection to abilities]]
 
 ***
 ##### Metadata

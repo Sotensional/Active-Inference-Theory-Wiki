@@ -13,7 +13,9 @@ In the information age the realities of [[Terms/System|systems]] last only as re
 
 ***
 ### Connections
-
+Contradicts [[Analysts cannot freely choose system boundaries]]
+Supports [[Systems do not exist in themselves]]
+Supports [[Laws and truth become local to systems]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Between antiquity and modernity there is no continuous culture, yet the later le
 
 ***
 ### Connections
-
+Supports [[One recursive pattern spans all human history]]
 
 ***
 ##### Metadata

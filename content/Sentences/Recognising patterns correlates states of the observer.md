@@ -14,7 +14,8 @@ To see that two intervals are equal an observer must relate its own [[Terms/Stat
 
 ***
 ### Connections
-
+Supports [[External standards presuppose internal reference frames]]
+Supports [[Known regularities stabilise states of the knower]]
 
 ***
 ##### Metadata

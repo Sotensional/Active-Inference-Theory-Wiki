@@ -13,7 +13,7 @@ What the absolute was for antiquity, nature is for modernity, an opaque continuu
 
 ***
 ### Connections
-
+Supports [[New abstractions come to count as more real]]
 
 ***
 ##### Metadata

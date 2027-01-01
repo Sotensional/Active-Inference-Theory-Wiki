@@ -13,7 +13,7 @@ In tertiary tool use the maker and user of tools is addressed as a whole, as a s
 
 ***
 ### Connections
-
+Supports [[Civilisation domesticates potential agency]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ The human relation to time and the human way of recognising patterns arose toget
 
 ***
 ### Connections
-
+Supports [[Experience has temporal thickness]]
 
 ***
 ##### Metadata

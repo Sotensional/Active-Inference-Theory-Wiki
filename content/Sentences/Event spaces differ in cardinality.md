@@ -17,7 +17,8 @@ The events a higher capacity can realise are uncountable by those of a lower one
 
 ***
 ### Connections
-
+Derivation from [[Cultures are phase spaces of events]]
+Supports [[Higher stages translate lower ones, not the reverse]]
 
 ***
 ##### Metadata

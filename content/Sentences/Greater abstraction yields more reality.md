@@ -14,7 +14,7 @@ Abstraction adds reality instead of removing it, because more events can be conn
 
 ***
 ### Connections
-
+Derivation from [[Higher capacity means more realisable events]]
 
 ***
 ##### Metadata

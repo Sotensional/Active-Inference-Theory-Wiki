@@ -15,7 +15,8 @@ Only a culture integrated by capital, contract and science can treat all culture
 
 ***
 ### Connections
-
+Supports [[Modern society has many ontologies]]
+Supports [[Theories of history project their own time]]
 
 ***
 ##### Metadata

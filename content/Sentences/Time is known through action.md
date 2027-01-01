@@ -13,7 +13,8 @@ Without acting towards something not yet given, we would not know what time is.
 
 ***
 ### Connections
-
+Supports [[The human niche is time]]
+Limits [[Time is seen through before and after]]
 
 ***
 ##### Metadata

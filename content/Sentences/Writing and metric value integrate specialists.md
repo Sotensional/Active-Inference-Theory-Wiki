@@ -15,7 +15,8 @@ Writing and measured value couple specialised [[Terms/Agent|agents]], strata and
 
 ***
 ### Connections
-
+Supports [[Writing shifts memory to social systems]]
+Supports [[Civilisations integrate ever more abstract units]]
 
 ***
 ##### Metadata

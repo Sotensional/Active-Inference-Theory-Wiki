@@ -14,7 +14,8 @@
 
 ***
 ### Connections
-
+Derivation from [[Media become objects at the next stage]]
+Supports [[Published predictions change society]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Selection describes that new structures appear in culture but explains neither h
 
 ***
 ### Connections
-
+Supports [[Natural selection eliminates but does not shape]]
+Supports [[Evolution theory makes no causal claims]]
 
 ***
 ##### Metadata

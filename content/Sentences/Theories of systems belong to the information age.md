@@ -14,7 +14,8 @@ Apparatus yields [[Terms/Information|information]], information yields [[Terms/S
 
 ***
 ### Connections
-
+Derivation from [[Information emerges from coupled machines]]
+Supports [[Supertheories answer for their first distinction]]
 
 ***
 ##### Metadata

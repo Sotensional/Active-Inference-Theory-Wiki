@@ -15,7 +15,7 @@ Protestant inwardness adapts the psyche to anonymous contracts, markets and mach
 
 ***
 ### Connections
-
+Supports [[Minds and institutions lag behind technology]]
 
 ***
 ##### Metadata

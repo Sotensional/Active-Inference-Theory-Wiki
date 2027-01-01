@@ -14,7 +14,7 @@ Disparate things become comparable when a metasystem normalises them, that is, w
 
 ***
 ### Connections
-
+Supports [[Differences are detectable only against reference frames]]
 
 ***
 ##### Metadata

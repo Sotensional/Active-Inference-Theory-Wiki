@@ -15,7 +15,8 @@ Cultural capacities are unstable: from every level further development, decline 
 
 ***
 ### Connections
-
+Limits [[Evolutionary achievements are practically irreversible]]
+Limits [[The cultural ratchet locks in through minds]]
 
 ***
 ##### Metadata

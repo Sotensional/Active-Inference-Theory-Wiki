@@ -14,7 +14,10 @@ A culture becomes an object to itself when it meets another culture or its own p
 
 ***
 ### Connections
-
+Supports [[Self-knowledge runs through other minds]]
+Supports [[Pure self-reference is impossible]]
+Supports [[Contact between cultures called for universal truth]]
+Limits [[Observing others presupposes self-observation]]
 
 ***
 ##### Metadata

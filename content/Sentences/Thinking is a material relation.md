@@ -14,7 +14,9 @@ Thinking and referring to objects are themselves relations of matter that arose 
 
 ***
 ### Connections
-
+Contradicts [[Bodies neither think nor experience]]
+Supports [[Mind unfolds under regular conditions]]
+Limits [[Minds must not be equated with brains]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ A culture cannot see the mechanisms by which it relates to the world, because it
 
 ***
 ### Connections
-
+Derivation from [[Blindness is the condition of seeing]]
+Supports [[Physics cannot see its own observing]]
 
 ***
 ##### Metadata

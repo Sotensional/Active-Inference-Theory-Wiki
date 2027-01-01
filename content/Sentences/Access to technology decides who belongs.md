@@ -13,7 +13,8 @@ In world society, inclusion and exclusion depend no longer on territory but on c
 
 ***
 ### Connections
-
+Supports [[Exclusion spreads across function systems]]
+Supports [[Function systems share no territorial borders]]
 
 ***
 ##### Metadata

@@ -16,7 +16,9 @@ Strata are nested levels of operation, each with its own horizon of time, its ow
 
 ***
 ### Connections
-
+Supports [[Subsystems code meaning differently]]
+Supports [[Minds and cultures differentiate together]]
+Limits [[Social systems are not nested like boxes]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Norms, values and obligations turn the general possibility of later cooperation 
 
 ***
 ### Connections
-
+Supports [[Joint commitment reduces uncertainty]]
 
 ***
 ##### Metadata

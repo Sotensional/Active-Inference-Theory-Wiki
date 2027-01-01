@@ -13,7 +13,8 @@ All axial religions independently developed a general ethic of reciprocity as in
 
 ***
 ### Connections
-
+Supports [[Coordinating roles requires the other's perspective]]
+Supports [[Deeper operation chains change the subject]]
 
 ***
 ##### Metadata

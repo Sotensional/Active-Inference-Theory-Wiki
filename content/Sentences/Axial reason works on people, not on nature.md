@@ -15,7 +15,7 @@ Greek reason allows deliberate and methodical [[Terms/Action|action]] upon peopl
 
 ***
 ### Connections
-
+Derivation from [[Coin, alphabet and argument integrate human collectives]]
 
 ***
 ##### Metadata

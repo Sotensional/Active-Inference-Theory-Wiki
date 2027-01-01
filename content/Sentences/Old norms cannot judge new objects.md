@@ -13,7 +13,8 @@ Genetic engineering falls through the grid of earlier ethics and can be judged o
 
 ***
 ### Connections
-
+Supports [[Critique must address how subjects and values form]]
+Limits [[Normative expectations persist, cognitive ones adapt]]
 
 ***
 ##### Metadata

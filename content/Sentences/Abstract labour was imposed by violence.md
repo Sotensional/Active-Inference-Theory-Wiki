@@ -13,7 +13,8 @@ People did not adapt to wage labour and contracts by themselves but were forced 
 
 ***
 ### Connections
-
+Limits [[Norms bind by agreement, not authority]]
+Limits [[The Reformation fitted minds to machine culture]]
 
 ***
 ##### Metadata

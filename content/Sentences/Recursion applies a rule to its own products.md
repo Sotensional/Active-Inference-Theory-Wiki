@@ -13,7 +13,8 @@ Recursion is the reintroduction of a sequence into itself, or the application of
 
 ***
 ### Connections
-
+Supports [[Stable forms arise from repeated operations]]
+Supports [[Applying processes to themselves amplifies them]]
 
 ***
 ##### Metadata

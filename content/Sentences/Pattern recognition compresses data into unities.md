@@ -14,7 +14,8 @@ Pattern recognition is the synthesis of data points scattered in space and time 
 
 ***
 ### Connections
-
+Supports [[Occam's Razor]]
+Supports [[Minds turn events into lasting units]]
 
 ***
 ##### Metadata

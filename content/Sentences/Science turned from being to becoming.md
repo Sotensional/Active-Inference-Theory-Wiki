@@ -14,7 +14,7 @@ From about 1850 every science looks for the structures and processes that genera
 
 ***
 ### Connections
-
+Supports [[Technological civilisation domesticates becoming]]
 
 ***
 ##### Metadata

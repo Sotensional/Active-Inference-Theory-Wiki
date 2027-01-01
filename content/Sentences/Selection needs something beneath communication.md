@@ -14,7 +14,8 @@ Social evolution can select only from possibilities that physical, chemical and 
 
 ***
 ### Connections
-
+Derivation from [[Closed systems rest on elements that precede them]]
+Limits [[Evolution is self-selection, not environmental selection]]
 
 ***
 ##### Metadata

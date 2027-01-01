@@ -13,7 +13,8 @@ A group has a culture once it keeps several traditions and rules for choosing am
 
 ***
 ### Connections
-
+Derivation from [[Traditions are lasting learned habits of groups]]
+Supports [[Culture is a heritable setting of local rules]]
 
 ***
 ##### Metadata

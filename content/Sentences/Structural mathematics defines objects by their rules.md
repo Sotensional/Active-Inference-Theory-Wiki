@@ -15,7 +15,7 @@ Since about 1870 an object is whatever a consistent system of operations can gen
 
 ***
 ### Connections
-
+Derivation from [[Each stage has its own concept of number]]
 
 ***
 ##### Metadata

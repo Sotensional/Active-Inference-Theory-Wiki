@@ -13,7 +13,8 @@ To treat history as an object at all implies qualitatively different phases, so 
 
 ***
 ### Connections
-
+Supports [[Human history is a regular process]]
+Limits [[Theories of history project their own time]]
 
 ***
 ##### Metadata

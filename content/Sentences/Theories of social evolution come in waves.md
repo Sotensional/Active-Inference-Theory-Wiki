@@ -13,7 +13,7 @@ Since 1840 theories of linear development have alternated with phases that rejec
 
 ***
 ### Connections
-
+Supports [[Theories of history project their own time]]
 
 ***
 ##### Metadata

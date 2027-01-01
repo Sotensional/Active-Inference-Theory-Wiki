@@ -15,7 +15,8 @@ Applying a rule to its results in a flat loop produces longer sequences but no h
 
 ***
 ### Connections
-
+Limits [[Stable forms arise from repeated operations]]
+Limits [[Recursion applies a rule to its own products]]
 
 ***
 ##### Metadata

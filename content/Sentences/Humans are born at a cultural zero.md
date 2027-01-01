@@ -13,7 +13,7 @@ Humans come into the world without a culture but with a natural capacity to form
 
 ***
 ### Connections
-
+Supports [[Minds acquire meaning only through socialisation]]
 
 ***
 ##### Metadata

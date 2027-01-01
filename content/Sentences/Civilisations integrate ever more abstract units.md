@@ -15,7 +15,7 @@ Early states integrate specialists, antiquity integrates human collectives, mode
 
 ***
 ### Connections
-
+Derivation from [[Axial breaks are degrees of civilisational capacity]]
 
 ***
 ##### Metadata

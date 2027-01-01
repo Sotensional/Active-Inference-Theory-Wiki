@@ -13,7 +13,7 @@ Inquiry into technological civilisation should ask what this civilisation reveal
 
 ***
 ### Connections
-
+Derivation from [[Humans and technology emerge together]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Each higher level of cultural capacity has longer operation chains and a greater
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
 
 ***
 ##### Metadata

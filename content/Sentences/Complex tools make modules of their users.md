@@ -13,7 +13,7 @@ With tools such as bow and arrow the user becomes one component of the assemblag
 
 ***
 ### Connections
-
+Derivation from [[Composite parts function only in the whole]]
 
 ***
 ##### Metadata

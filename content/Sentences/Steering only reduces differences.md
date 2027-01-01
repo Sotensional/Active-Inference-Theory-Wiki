@@ -14,6 +14,7 @@ Control does not bring a system into a chosen overall state but only keeps certa
 ***
 ### Connections
 Relates [[Good Regulator Theorem]]
+Limits [[The future of the future becomes negotiable]]
 Relates [[Allostasis is predictive body regulation]]
 Limits [[Systems close by modelling or controlling environments]]
 

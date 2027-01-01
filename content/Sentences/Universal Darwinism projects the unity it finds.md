@@ -14,7 +14,7 @@ Darwinian models of culture gain their unity by projecting mechanisms onto selec
 
 ***
 ### Connections
-
+Supports [[Generativity, not selection, drives cultural evolution]]
 
 ***
 ##### Metadata

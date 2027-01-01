@@ -16,7 +16,7 @@ The performances of the modern era share one form, in which motion is an object,
 
 ***
 ### Connections
-
+Supports [[Fields of one period share one form]]
 
 ***
 ##### Metadata

@@ -17,7 +17,9 @@ A construct is no mere fiction of its [[Terms/System|system]]: it changes the sy
 
 ***
 ### Connections
-
+Supports [[Institutional facts exist by agreement]]
+Supports [[Systems are neither things nor fictions]]
+Supports [[Reality lies in what becomes realisable]]
 
 ***
 ##### Metadata

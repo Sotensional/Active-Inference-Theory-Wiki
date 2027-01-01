@@ -13,7 +13,7 @@ A pattern belongs neither to the mind nor to matter but marks the seam where bot
 
 ***
 ### Connections
-
+Supports [[Neither matter nor mind explains history]]
 
 ***
 ##### Metadata

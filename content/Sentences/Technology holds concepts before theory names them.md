@@ -15,7 +15,7 @@ Machines already isolate principles such as force, which economy and physics onl
 
 ***
 ### Connections
-
+Supports [[Technology comes before economy]]
 
 ***
 ##### Metadata

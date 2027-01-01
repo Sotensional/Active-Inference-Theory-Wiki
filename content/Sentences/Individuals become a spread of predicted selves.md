@@ -15,7 +15,8 @@ Under predictive technology each moment of life branches into calculated future 
 
 ***
 ### Connections
-
+Supports [[Persons are forms, not systems]]
+Supports [[Predictive technology makes possible futures into objects]]
 
 ***
 ##### Metadata

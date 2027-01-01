@@ -13,7 +13,8 @@ Capacity rises because humans turn their own ways of producing and interacting i
 
 ***
 ### Connections
-
+Supports [[Every solution becomes a new problem]]
+Supports [[Cultural innovation is not random variation]]
 
 ***
 ##### Metadata

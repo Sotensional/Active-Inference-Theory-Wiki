@@ -15,7 +15,7 @@ It may end in a modernity spread across the globe, in a new stage of civilisatio
 
 ***
 ### Connections
-
+Assumes [[Axial breaks are degrees of civilisational capacity]]
 
 ***
 ##### Metadata

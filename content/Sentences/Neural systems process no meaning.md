@@ -17,6 +17,7 @@ Neural [[Terms/System|systems]] process neither meaning nor perceptions, althoug
 Derivation from [[Neural systems form a type of their own]]
 Contradicts [[Every detectable difference is meaningful]]
 Limits [[Meanings are attractors of cognitive systems]]
+Limits [[Coupled brains would end the history of media]]
 
 ***
 ##### Metadata

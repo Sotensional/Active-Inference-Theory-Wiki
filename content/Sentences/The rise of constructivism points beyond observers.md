@@ -14,7 +14,9 @@ That constructivist observation appeared only at some point in history indicates
 
 ***
 ### Connections
-
+Derivation from [[Modern consciousness shifts to second-order observation]]
+Supports [[Observers form by a regularity outside them]]
+Limits [[Every statement depends on an observer]]
 
 ***
 ##### Metadata

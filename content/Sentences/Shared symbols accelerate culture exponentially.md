@@ -13,7 +13,7 @@ Once language and signs couple many recognisers, patterns and the events that fo
 
 ***
 ### Connections
-
+Supports [[World resolution grows with connected agents]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Cultural capacities grow as more platonic process forms are discovered and set f
 
 ***
 ### Connections
-
+Derivation from [[Platonic process forms are the same everywhere]]
 
 ***
 ##### Metadata

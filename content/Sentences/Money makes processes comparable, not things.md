@@ -14,7 +14,8 @@ Coins equalise access to things by lifting whole practices out of the local cont
 
 ***
 ### Connections
-
+Derivation from [[Commensurability arises from a metasystem]]
+Supports [[Success media make acceptance probable]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ The larger a collective grows, the more its members' experiences diverge, so its
 
 ***
 ### Connections
-
+Supports [[Dyadic order does not scale to populations]]
+Supports [[Producing coherence is the constant task of culture]]
 
 ***
 ##### Metadata

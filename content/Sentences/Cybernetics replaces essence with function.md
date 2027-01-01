@@ -14,7 +14,8 @@ Cybernetics studies ways of behaving, so that essence turns into function and fu
 
 ***
 ### Connections
-
+Supports [[Active inference makes no metaphysical claims]]
+Supports [[Science turned from being to becoming]]
 
 ***
 ##### Metadata

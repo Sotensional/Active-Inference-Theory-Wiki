@@ -17,7 +17,7 @@ Perspective drawing structures reality itself, because it matches [[Terms/Percep
 
 ***
 ### Connections
-
+Supports [[Some media exist to connect other media]]
 
 ***
 ##### Metadata

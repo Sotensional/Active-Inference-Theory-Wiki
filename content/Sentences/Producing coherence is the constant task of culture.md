@@ -13,7 +13,7 @@ Religion, metaphysics and ideas are, in ever new formats, ways of aligning motiv
 
 ***
 ### Connections
-
+Supports [[Collectives need overlapping world models]]
 
 ***
 ##### Metadata

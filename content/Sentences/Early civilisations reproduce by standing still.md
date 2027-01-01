@@ -13,7 +13,8 @@ The first civilisations reproduce through tradition aimed at stasis, without dyn
 
 ***
 ### Connections
-
+Supports [[Modern society stabilises itself through change]]
+Supports [[Sufficient coupling keeps a society at its stage]]
 
 ***
 ##### Metadata

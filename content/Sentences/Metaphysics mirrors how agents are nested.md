@@ -14,7 +14,8 @@ A metaphysics is a fingerprint of how many [[Terms/Agent|agents]] and events a c
 
 ***
 ### Connections
-
+Derivation from [[A nexus integrates the worlds of a culture]]
+Supports [[Social structure limits plausible self-descriptions]]
 
 ***
 ##### Metadata

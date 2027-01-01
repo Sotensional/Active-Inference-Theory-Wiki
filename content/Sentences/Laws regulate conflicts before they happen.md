@@ -13,7 +13,8 @@ Laws anticipate what may happen between [[Terms/Agent|agents]] and balance their
 
 ***
 ### Connections
-
+Derivation from [[Norms bind possible future cooperation]]
+Limits [[Law encourages refusal]]
 
 ***
 ##### Metadata

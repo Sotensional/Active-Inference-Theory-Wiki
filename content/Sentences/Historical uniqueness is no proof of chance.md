@@ -15,7 +15,7 @@ That modern achievements arose only once does not make them accidental, because 
 
 ***
 ### Connections
-
+Derivation from [[Cultural inventions converge]]
 
 ***
 ##### Metadata

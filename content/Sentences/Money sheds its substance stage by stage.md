@@ -13,7 +13,8 @@ From coined metal through paper money to virtual money, value passes from a subs
 
 ***
 ### Connections
-
+Supports [[Success media rest on trust in systems]]
+Supports [[New media increase the distance to the world]]
 
 ***
 ##### Metadata

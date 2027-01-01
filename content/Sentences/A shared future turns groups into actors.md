@@ -13,7 +13,8 @@ Cooperating groups become intentional actors only through their relation to a sh
 
 ***
 ### Connections
-
+Supports [[Shared intentionality needs shared anticipated content]]
+Supports [[Concepts of time connect cooperating units]]
 
 ***
 ##### Metadata

@@ -18,7 +18,7 @@ Writing, the wheel and the calendar were invented several times independently, b
 
 ***
 ### Connections
-
+Supports [[Four principles unite the history of culture]]
 
 ***
 ##### Metadata

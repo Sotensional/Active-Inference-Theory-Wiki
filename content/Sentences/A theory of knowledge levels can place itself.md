@@ -17,7 +17,10 @@ If scientific reason is one historical type of pattern recognition, a theory of 
 
 ***
 ### Connections
-
+Derivation from [[Universal theories must include themselves]]
+Derivation from [[Civilisation is pattern recognition applied to itself]]
+Assumes [[True and false beliefs need the same explanation]]
+Limits [[Supertheories answer for their first distinction]]
 
 ***
 ##### Metadata

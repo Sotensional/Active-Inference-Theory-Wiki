@@ -17,6 +17,7 @@ In modern society every attempt to unite different views adds a further view and
 Derivation from [[Modern society lacks a binding description]]
 Supports [[Communication reproduces conflict and consensus together]]
 Limits [[Belief sharing pools complementary perspectives]]
+Limits [[Producing coherence is the constant task of culture]]
 
 ***
 ##### Metadata

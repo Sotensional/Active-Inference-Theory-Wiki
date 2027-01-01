@@ -19,7 +19,7 @@ Forms of abstraction that one stage demands only of its informational elite beco
 
 ***
 ### Connections
-
+Supports [[Complex societies need a minimum of trained minds]]
 
 ***
 ##### Metadata

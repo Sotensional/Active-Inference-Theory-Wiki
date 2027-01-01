@@ -13,7 +13,7 @@ The next society no longer relies on status or functions but takes each event as
 
 ***
 ### Connections
-
+Supports [[Modern society makes anticipation unreliable]]
 
 ***
 ##### Metadata

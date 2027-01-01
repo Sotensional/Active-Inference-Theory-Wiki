@@ -13,7 +13,8 @@ Social learning lets organisms adapt to their surroundings faster and more flexi
 
 ***
 ### Connections
-
+Supports [[Agents acquire models through communication]]
+Supports [[Social learning drives human cultural development]]
 
 ***
 ##### Metadata

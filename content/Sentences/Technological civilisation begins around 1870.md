@@ -14,7 +14,7 @@ Technological civilisation starts around 1870, when science, capital and industr
 
 ***
 ### Connections
-
+Supports [[Technology replaces the market as social bond]]
 
 ***
 ##### Metadata

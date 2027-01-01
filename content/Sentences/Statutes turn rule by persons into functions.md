@@ -16,7 +16,9 @@ When authority moves from charismatic persons into offices and statutes, the abs
 
 ***
 ### Connections
-
+Supports [[Reliance on persons varies with social complexity]]
+Supports [[Expectations are bundled at increasing abstraction]]
+Supports [[Modernity couples formal units like machines]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ The better a form is adapted to one stage of evolution, the less potential it ha
 
 ***
 ### Connections
-
+Supports [[Organisations persist only by exploring]]
+Supports [[Innovation begins at the edges of a culture]]
 
 ***
 ##### Metadata

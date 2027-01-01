@@ -14,7 +14,8 @@ Models of organic evolution reach culture only through bridging concepts, and th
 
 ***
 ### Connections
-
+Derivation from [[Cultures shape their own selection pressures]]
+Supports [[Universal Darwinism projects the unity it finds]]
 
 ***
 ##### Metadata

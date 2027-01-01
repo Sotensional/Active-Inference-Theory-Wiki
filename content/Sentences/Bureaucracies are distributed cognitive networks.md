@@ -13,7 +13,8 @@ The work of bureaucracies, such as classifying, planning and reviewing, is cogni
 
 ***
 ### Connections
-
+Derivation from [[Civilisation moves pattern recognition into collectives]]
+Supports [[Intelligences are composed of intelligences]]
 
 ***
 ##### Metadata

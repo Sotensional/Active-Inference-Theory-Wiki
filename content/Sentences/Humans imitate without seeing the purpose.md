@@ -14,7 +14,8 @@ Chimpanzees copy an [[Terms/Action|action]] when they see its goal, whereas huma
 
 ***
 ### Connections
-
+Supports [[Conformity displays group membership]]
+Supports [[Culture accumulates]]
 
 ***
 ##### Metadata

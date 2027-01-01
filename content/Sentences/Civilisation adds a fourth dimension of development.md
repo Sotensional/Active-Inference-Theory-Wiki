@@ -13,7 +13,8 @@ Beside genes, social [[Terms/Learning|learning]] and biography, civilisations de
 
 ***
 ### Connections
-
+Derivation from [[Culture is a second system of inheritance]]
+Supports [[Evolution results from evolution]]
 
 ***
 ##### Metadata

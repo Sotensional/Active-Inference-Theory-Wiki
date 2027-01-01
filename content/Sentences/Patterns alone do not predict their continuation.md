@@ -13,7 +13,9 @@ How a pattern continues cannot be derived from the pattern alone.
 
 ***
 ### Connections
-
+Derivation from [[Patterns must be described before they are explained]]
+Supports [[Observation alone yields no laws of motion]]
+Limits [[Regular history permits extrapolation]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Images and figures work only by referring to a generalised other, so with them s
 
 ***
 ### Connections
-
+Derivation from [[Second-order observation observes observers]]
+Derivation from [[Ideas become tools]]
 
 ***
 ##### Metadata

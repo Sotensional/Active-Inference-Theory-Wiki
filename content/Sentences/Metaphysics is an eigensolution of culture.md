@@ -13,7 +13,8 @@ A prevailing metaphysics is one of the stable, stationary [[Terms/State|states]]
 
 ***
 ### Connections
-
+Derivation from [[A nexus integrates the worlds of a culture]]
+Supports [[Stable forms arise from repeated operations]]
 
 ***
 ##### Metadata

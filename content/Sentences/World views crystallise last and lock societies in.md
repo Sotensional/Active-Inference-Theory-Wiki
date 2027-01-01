@@ -13,7 +13,7 @@ Once relations and abstractions are inscribed in the structure of minds, a cultu
 
 ***
 ### Connections
-
+Derivation from [[Metaphases unfold in four phases]]
 
 ***
 ##### Metadata

@@ -15,7 +15,8 @@ Models of complex [[Terms/System|systems]] and selection make self-maintenance t
 
 ***
 ### Connections
-
+Supports [[Cultural groups are not autonomous systems]]
+Supports [[Universal Darwinism projects the unity it finds]]
 
 ***
 ##### Metadata

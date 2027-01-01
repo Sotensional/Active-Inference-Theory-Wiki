@@ -15,7 +15,8 @@ Every new level of recursion and integration produces its own form of [[Terms/Co
 
 ***
 ### Connections
-
+Derivation from [[World resolution grows with connected agents]]
+Supports [[Worlds arise with meaning systems]]
 
 ***
 ##### Metadata

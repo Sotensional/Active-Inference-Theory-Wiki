@@ -14,7 +14,8 @@ Fiction combines the objects, mechanisms and laws that are available at its time
 
 ***
 ### Connections
-
+Supports [[Everything thinkable is imported]]
+Limits [[Imagination can surprise the imagining system]]
 
 ***
 ##### Metadata

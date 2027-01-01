@@ -15,7 +15,7 @@ With civilisation the frontier moves from nature to the relations, motives and i
 
 ***
 ### Connections
-
+Derivation from [[The frontier has three dimensions]]
 
 ***
 ##### Metadata

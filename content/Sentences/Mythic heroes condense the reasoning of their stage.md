@@ -13,7 +13,7 @@ Odysseus condenses the abstract-operational thought of antiquity into a figure, 
 
 ***
 ### Connections
-
+Supports [[Heroes open new forms of action]]
 
 ***
 ##### Metadata

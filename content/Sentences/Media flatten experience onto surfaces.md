@@ -14,7 +14,8 @@ Media translate what was perceived and thought into coded traces on ever more mo
 
 ***
 ### Connections
-
+Supports [[Storing turns time into space]]
+Supports [[New media increase the distance to the world]]
 
 ***
 ##### Metadata

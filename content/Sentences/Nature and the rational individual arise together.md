@@ -14,7 +14,7 @@ Combining formal elements calls for a subject able to decide rationally, so mode
 
 ***
 ### Connections
-
+Supports [[Minds and cultures differentiate together]]
 
 ***
 ##### Metadata

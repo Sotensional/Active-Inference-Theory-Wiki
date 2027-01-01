@@ -14,7 +14,7 @@ The epochs in the history of mathematics coincide with the stages of civilisatio
 
 ***
 ### Connections
-
+Supports [[Fields of one period share one form]]
 
 ***
 ##### Metadata

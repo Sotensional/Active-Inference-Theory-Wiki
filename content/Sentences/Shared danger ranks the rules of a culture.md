@@ -13,7 +13,8 @@ Practices that carried a group through war or disaster are afterwards ranked as 
 
 ***
 ### Connections
-
+Derivation from [[Culture is a heritable setting of local rules]]
+Supports [[Group competition promotes internal cooperation]]
 
 ***
 ##### Metadata

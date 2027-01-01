@@ -13,7 +13,7 @@ Mathematical tools arise within a culture, yet they can be used in every culture
 
 ***
 ### Connections
-
+Supports [[Platonic process forms are the same everywhere]]
 
 ***
 ##### Metadata

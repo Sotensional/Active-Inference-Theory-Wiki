@@ -14,7 +14,7 @@ A metaphase is an evolutionary search space in which developments are prefigured
 
 ***
 ### Connections
-
+Derivation from [[A generative milieu poses challenges and holds means]]
 
 ***
 ##### Metadata

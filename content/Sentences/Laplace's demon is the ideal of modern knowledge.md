@@ -15,7 +15,8 @@ Modern thought aims at an intelligence to which nothing is uncertain, because on
 
 ***
 ### Connections
-
+Derivation from [[Modernity works by motion, grid and scale]]
+Limits [[Modern chance has no hidden reason]]
 
 ***
 ##### Metadata

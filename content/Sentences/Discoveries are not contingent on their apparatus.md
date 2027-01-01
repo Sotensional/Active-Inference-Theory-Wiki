@@ -13,7 +13,9 @@ An object shows only to a matching apparatus, yet independent discoveries of the
 
 ***
 ### Connections
-
+Derivation from [[Independent discoveries reveal a shared frontier]]
+Limits [[Knowledge is hypothetical in principle]]
+Limits [[Scientific objects mirror their apparatus]]
 
 ***
 ##### Metadata

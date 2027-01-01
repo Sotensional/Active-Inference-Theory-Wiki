@@ -13,7 +13,8 @@ Feelings such as sublimity, home or closeness to ancestors tie individuals to th
 
 ***
 ### Connections
-
+Supports [[Emotions are concepts that interpret affect]]
+Supports [[Moral feeling reports the state of the whole]]
 
 ***
 ##### Metadata

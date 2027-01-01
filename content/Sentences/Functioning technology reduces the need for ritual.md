@@ -13,7 +13,7 @@ Where technical functions refer to one another directly, less ritual is needed t
 
 ***
 ### Connections
-
+Limits [[Producing coherence is the constant task of culture]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ As the world is divided into ever finer objects, the concepts that hold it toget
 
 ***
 ### Connections
-
+Derivation from [[World resolution grows with connected agents]]
 
 ***
 ##### Metadata

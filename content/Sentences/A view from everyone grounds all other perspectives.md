@@ -14,7 +14,9 @@ Shared metaphysics supplies a fourth-person perspective, and only against it can
 
 ***
 ### Connections
-
+Derivation from [[A nexus integrates the worlds of a culture]]
+Limits [[Understanding others starts from oneself]]
+Limits [[Objectivity arises from shared perspectives]]
 
 ***
 ##### Metadata

@@ -16,7 +16,7 @@ In exchange by coin only ownership changes, not the thing, and this practical ab
 
 ***
 ### Connections
-
+Derivation from [[Money makes processes comparable, not things]]
 
 ***
 ##### Metadata

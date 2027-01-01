@@ -14,7 +14,8 @@ Enculturated individuals carry programmes that order events wherever they go in 
 
 ***
 ### Connections
-
+Derivation from [[Culture is a heritable setting of local rules]]
+Supports [[Norms are encoded in agents and environments]]
 
 ***
 ##### Metadata

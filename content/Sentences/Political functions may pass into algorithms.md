@@ -14,7 +14,7 @@ As rule once passed from estates to specialists, whatever specialists do by form
 
 ***
 ### Connections
-
+Assumes [[Statutes turn rule by persons into functions]]
 
 ***
 ##### Metadata

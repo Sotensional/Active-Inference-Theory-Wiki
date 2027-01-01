@@ -13,7 +13,8 @@ A level that can realise more kinds of events absorbs more contingency, tames mo
 
 ***
 ### Connections
-
+Derivation from [[Capacities reduce chance]]
+Contradicts [[Complexity brings no survival advantage]]
 
 ***
 ##### Metadata

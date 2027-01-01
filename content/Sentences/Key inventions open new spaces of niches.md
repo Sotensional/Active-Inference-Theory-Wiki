@@ -13,7 +13,8 @@ Inventions such as the wheel, writing or printing open a continuum of new [[Term
 
 ***
 ### Connections
-
+Supports [[Historical systems change their space of possibilities]]
+Supports [[Generativity, not selection, drives cultural evolution]]
 
 ***
 ##### Metadata

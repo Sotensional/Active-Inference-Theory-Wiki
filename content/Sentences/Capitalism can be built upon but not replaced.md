@@ -13,7 +13,7 @@ A counter-model cannot end capitalism, and only a higher stage of capacity that 
 
 ***
 ### Connections
-
+Derivation from [[Later stages keep earlier capacities]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Mechanical clocks divide time into equal units, so that movements of any kind ca
 
 ***
 ### Connections
-
+Derivation from [[Concepts of time connect cooperating units]]
+Supports [[Modernity works by motion, grid and scale]]
 
 ***
 ##### Metadata

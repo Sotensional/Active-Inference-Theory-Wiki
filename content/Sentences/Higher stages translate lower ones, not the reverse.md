@@ -19,7 +19,8 @@ Each stage is built from abstractions of the previous one and can therefore expr
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Limits [[No observation is uniquely correct]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Levels of technology and culture are qualitatively discontinuous, yet they are f
 
 ***
 ### Connections
-
+Derivation from [[Later stages keep earlier capacities]]
+Derivation from [[Higher orders have new elements and new bonds]]
 
 ***
 ##### Metadata

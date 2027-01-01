@@ -14,7 +14,8 @@ Mathematical truths are out there, yet they become real only with organism and c
 
 ***
 ### Connections
-
+Derivation from [[Incompleteness widens mathematics]]
+Supports [[Knowledge is neither simply real nor constructed]]
 
 ***
 ##### Metadata

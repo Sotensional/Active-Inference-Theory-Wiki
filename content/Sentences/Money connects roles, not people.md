@@ -14,7 +14,8 @@ In a society of functions every payment mediates between roles and so links whol
 
 ***
 ### Connections
-
+Supports [[Success media rest on trust in systems]]
+Supports [[Civilisation makes unlike agents interchangeable]]
 
 ***
 ##### Metadata

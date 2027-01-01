@@ -13,7 +13,7 @@ An arrangement of bodies and things has a truth value only insofar as others, or
 
 ***
 ### Connections
-
+Derivation from [[Truth is rooted in coordination between agents]]
 
 ***
 ##### Metadata

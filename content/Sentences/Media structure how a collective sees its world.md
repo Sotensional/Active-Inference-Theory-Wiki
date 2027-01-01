@@ -13,7 +13,8 @@ The structure of its media determines from within how a collective can structure
 
 ***
 ### Connections
-
+Supports [[Mass media supply knowledge of society]]
+Supports [[Conditions of world access stay invisible from within]]
 
 ***
 ##### Metadata

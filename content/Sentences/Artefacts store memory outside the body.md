@@ -13,7 +13,9 @@ A made object keeps its own form available as a template, so that form need not 
 
 ***
 ### Connections
-
+Supports [[Meaning systems cannot store their operations]]
+Supports [[Niche construction eases expected free energy computation]]
+Supports [[Toolmaking stores potential events in things]]
 
 ***
 ##### Metadata

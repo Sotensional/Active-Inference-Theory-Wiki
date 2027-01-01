@@ -13,7 +13,7 @@ Only when the futures that can grow out of the species come into sight does huma
 
 ***
 ### Connections
-
+Limits [[Only one world society remains]]
 
 ***
 ##### Metadata

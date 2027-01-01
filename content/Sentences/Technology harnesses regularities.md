@@ -14,7 +14,7 @@ A technology is an arrangement of captured regularities that yields regularities
 
 ***
 ### Connections
-
+Supports [[Technologies consist of technologies]]
 
 ***
 ##### Metadata

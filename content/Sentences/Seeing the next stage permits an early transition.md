@@ -13,7 +13,8 @@ Making the next stage of civilisation visible allows a society to change over to
 
 ***
 ### Connections
-
+Supports [[Published predictions change society]]
+Supports [[Social systems co-construct their own future]]
 
 ***
 ##### Metadata

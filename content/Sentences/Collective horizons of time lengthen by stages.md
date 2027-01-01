@@ -13,7 +13,8 @@ Joint operations reached years to decades ahead in antiquity, decades to centuri
 
 ***
 ### Connections
-
+Supports [[Selves reach as far as their goals]]
+Supports [[Higher capacity means longer operation chains]]
 
 ***
 ##### Metadata

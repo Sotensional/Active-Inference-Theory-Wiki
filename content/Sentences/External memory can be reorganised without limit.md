@@ -15,7 +15,9 @@ Records outside the brain outlast their makers, have no fixed format and can be 
 
 ***
 ### Connections
-
+Supports [[Digital media make forgetting harder]]
+Supports [[Artefacts store memory outside the body]]
+Limits [[Individual and public memory are inseparable]]
 
 ***
 ##### Metadata

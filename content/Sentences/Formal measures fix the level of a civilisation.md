@@ -13,7 +13,7 @@ The level of a civilisation shows in how abstract its purposes are, how many lev
 
 ***
 ### Connections
-
+Derivation from [[Civilisational capacity couples whole global orders]]
 
 ***
 ##### Metadata

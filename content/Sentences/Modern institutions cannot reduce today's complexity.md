@@ -14,7 +14,8 @@ The events of technological civilisation arise between the technologies of moder
 
 ***
 ### Connections
-
+Supports [[Functional differentiation increases self-irritation]]
+Supports [[The next society relies on uncertain events]]
 
 ***
 ##### Metadata

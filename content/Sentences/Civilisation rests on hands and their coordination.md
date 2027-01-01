@@ -13,7 +13,7 @@ All achievements of civilisation rest on two foundations: the number of hands an
 
 ***
 ### Connections
-
+Supports [[World resolution grows with connected agents]]
 
 ***
 ##### Metadata

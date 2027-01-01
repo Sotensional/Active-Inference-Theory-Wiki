@@ -13,7 +13,9 @@ Because technology opens a space of second-order futures, societies must negotia
 
 ***
 ### Connections
-
+Derivation from [[Predictive technology makes possible futures into objects]]
+Supports [[Social systems co-construct their own future]]
+Supports [[The direction of technology needs political decision]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ The shape of a tool anticipates possible events, because forces that could occur
 
 ***
 ### Connections
-
+Supports [[Good Regulator Theorem]]
+Supports [[Toolmaking stores potential events in things]]
 
 ***
 ##### Metadata

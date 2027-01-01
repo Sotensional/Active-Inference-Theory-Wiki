@@ -13,7 +13,7 @@ A theory of the human being must also be a theory of the cosmos in which human b
 
 ***
 ### Connections
-
+Derivation from [[Humans are a passage, not an essence]]
 
 ***
 ##### Metadata

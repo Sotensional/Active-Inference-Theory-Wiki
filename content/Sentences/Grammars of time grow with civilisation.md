@@ -14,7 +14,7 @@ Each level adds a layer of operative time that must be addressed, so tenses shou
 
 ***
 ### Connections
-
+Derivation from [[Deeper time is a different time]]
 
 ***
 ##### Metadata

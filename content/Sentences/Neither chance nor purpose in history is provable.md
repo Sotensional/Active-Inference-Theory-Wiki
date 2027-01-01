@@ -13,7 +13,8 @@ That history is a matter of chance can be justified no better than that it pursu
 
 ***
 ### Connections
-
+Supports [[Human history is a regular process]]
+Limits [[Evolution changes structures without a plan]]
 
 ***
 ##### Metadata

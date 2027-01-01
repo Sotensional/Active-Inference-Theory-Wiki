@@ -14,7 +14,8 @@ Technology is not external to humans: both are entangled results of the same pro
 
 ***
 ### Connections
-
+Supports [[Coupling brings forth the coupled systems]]
+Supports [[Technology, economy, society and cognition coevolve]]
 
 ***
 ##### Metadata

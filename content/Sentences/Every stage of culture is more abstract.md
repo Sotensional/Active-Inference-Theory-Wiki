@@ -13,7 +13,8 @@ With each level of cultural capacity the relation to the world, to objects, time
 
 ***
 ### Connections
-
+Derivation from [[Abstractions become material for further abstraction]]
+Supports [[Cultural evolution shows constant trends]]
 
 ***
 ##### Metadata

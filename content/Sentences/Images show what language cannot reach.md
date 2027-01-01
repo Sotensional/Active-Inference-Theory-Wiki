@@ -14,7 +14,7 @@ Images and language realise relations on different levels of time, so neither ca
 
 ***
 ### Connections
-
+Supports [[Perception itself cannot be communicated]]
 
 ***
 ##### Metadata

@@ -13,7 +13,9 @@ Once a collective depends on reproducing learned skills, the motives and charact
 
 ***
 ### Connections
-
+Supports [[Only minds generate contingency]]
+Supports [[Motives arise from the need for explanation]]
+Supports [[Psyche and sociality become objects together]]
 
 ***
 ##### Metadata

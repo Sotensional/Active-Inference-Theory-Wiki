@@ -15,7 +15,7 @@ Forms of [[Terms/Cognition|cognition]] are neither innate nor eternal ideas but 
 
 ***
 ### Connections
-
+Supports [[Cognition coevolves with technology]]
 
 ***
 ##### Metadata

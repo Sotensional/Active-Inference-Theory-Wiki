@@ -13,7 +13,8 @@ Cybernetics carries Cartesian determinism into local [[Terms/System|systems]] an
 
 ***
 ### Connections
-
+Derivation from [[Emergence limits every calculation of the future]]
+Supports [[The concept of system is exhausted]]
 
 ***
 ##### Metadata

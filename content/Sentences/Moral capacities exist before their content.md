@@ -13,7 +13,8 @@ Guilt, shame and the sense of what is proper are slots that exist before a cultu
 
 ***
 ### Connections
-
+Derivation from [[Humans are born at a cultural zero]]
+Limits [[Minds acquire meaning only through socialisation]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Truth occurs where what is perceived locks into what is projected, and it is fel
 
 ***
 ### Connections
-
+Supports [[Experience is fulfilled or frustrated anticipation]]
+Relates [[Truth is what holds from every view]]
 
 ***
 ##### Metadata

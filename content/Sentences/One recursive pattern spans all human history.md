@@ -15,7 +15,8 @@ The same stepwise growth of capacities through recursion runs from prehistory to
 
 ***
 ### Connections
-
+Derivation from [[Recursion abstracts, externalises and emulates processes]]
+Supports [[Four principles unite the history of culture]]
 
 ***
 ##### Metadata

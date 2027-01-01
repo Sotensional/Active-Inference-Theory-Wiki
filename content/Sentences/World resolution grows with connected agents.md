@@ -19,7 +19,9 @@ The more people are integrated into common processes, the more levels of integra
 
 ***
 ### Connections
-
+Derivation from [[Regularities need a system that detects them]]
+Supports [[Belief sharing pools complementary perspectives]]
+Supports [[Internal complexity opens a more complex environment]]
 
 ***
 ##### Metadata

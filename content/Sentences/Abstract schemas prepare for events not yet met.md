@@ -13,7 +13,8 @@ Covering the given with abstract schemas also formats events still to come and s
 
 ***
 ### Connections
-
+Derivation from [[Abstraction extracts invariants from experience]]
+Supports [[Generalised meaning fits many situations]]
 
 ***
 ##### Metadata

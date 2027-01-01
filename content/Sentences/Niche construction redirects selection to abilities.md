@@ -13,7 +13,8 @@ By constructing [[Terms/Niche|niches]] humans shift the pressure of selection fr
 
 ***
 ### Connections
-
+Supports [[Behaviour can lead genetic evolution]]
+Supports [[Cultural selection acts on practices]]
 
 ***
 ##### Metadata

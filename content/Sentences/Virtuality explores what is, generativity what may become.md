@@ -13,7 +13,8 @@ Virtuality varies the possibilities of what exists, while generativity addresses
 
 ***
 ### Connections
-
+Derivation from [[The virtual combines properties freed from things]]
+Derivation from [[Generativity means access to becoming]]
 
 ***
 ##### Metadata

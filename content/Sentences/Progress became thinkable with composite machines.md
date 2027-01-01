@@ -14,7 +14,7 @@ Simple machines could not be made more efficient by recombination, so only linke
 
 ***
 ### Connections
-
+Supports [[Modernity domesticates time itself]]
 
 ***
 ##### Metadata

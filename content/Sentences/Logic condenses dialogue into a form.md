@@ -14,7 +14,7 @@ Deduction contains the joint search for truth as a recipe, so a single person ca
 
 ***
 ### Connections
-
+Derivation from [[Truth is rooted in coordination between agents]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ Work never occurs in pure form and became a separate, measurable and tradable qu
 
 ***
 ### Connections
-
+Derivation from [[Composite machines made force an object]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Processes of growth and becoming show invariants, as convergent evolution, repea
 
 ***
 ### Connections
-
+Supports [[Evolution moves within a matrix of the possible]]
+Supports [[Generativity means access to becoming]]
 
 ***
 ##### Metadata

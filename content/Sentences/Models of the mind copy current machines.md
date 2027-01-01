@@ -15,7 +15,9 @@ Each period explains thinking by its leading apparatus, from Freud's steam engin
 
 ***
 ### Connections
-
+Supports [[Consciousness socially interprets brain events]]
+Supports [[Technology holds concepts before theory names them]]
+Limits [[Generative models can formalise lived experience]]
 
 ***
 ##### Metadata

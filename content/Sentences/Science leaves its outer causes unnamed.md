@@ -13,7 +13,8 @@ Scientific progress depends on factors outside science that may not be treated a
 
 ***
 ### Connections
-
+Supports [[Blindness is the condition of seeing]]
+Supports [[Conditions of world access stay invisible from within]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ The recursive levels set the space of possible objects and relations within whic
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Generativity, not selection, drives cultural evolution]]
 
 ***
 ##### Metadata

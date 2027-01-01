@@ -16,7 +16,7 @@ Abstract reasoning corresponds to Greek antiquity, formal reasoning to modernity
 
 ***
 ### Connections
-
+Derivation from [[Minds and cultures differentiate together]]
 
 ***
 ##### Metadata

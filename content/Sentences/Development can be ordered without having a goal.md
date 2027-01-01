@@ -16,7 +16,8 @@ Stages of development follow each other in a fixed order without being directed 
 
 ***
 ### Connections
-
+Supports [[Human history is a regular process]]
+Limits [[Evolution changes structures without a plan]]
 
 ***
 ##### Metadata

@@ -13,7 +13,9 @@ Each higher global order differs in kind from the lower, because both its elemen
 
 ***
 ### Connections
-
+Derivation from [[Levels of emergence depend one way]]
+Supports [[Emergence requires decoupling from lower levels]]
+Supports [[Elements are ultimate only for their system]]
 
 ***
 ##### Metadata

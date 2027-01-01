@@ -13,7 +13,8 @@ A concept of the world as a whole arises when people represent the ways in which
 
 ***
 ### Connections
-
+Derivation from [[Second-order observation observes observers]]
+Supports [[World is the background of coupling through truth]]
 
 ***
 ##### Metadata

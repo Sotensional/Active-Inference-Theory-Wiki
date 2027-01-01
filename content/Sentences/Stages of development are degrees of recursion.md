@@ -17,7 +17,7 @@ A new stage exists when the achievements of the previous stage return in it as a
 
 ***
 ### Connections
-
+Derivation from [[Recursion abstracts, externalises and emulates processes]]
 
 ***
 ##### Metadata

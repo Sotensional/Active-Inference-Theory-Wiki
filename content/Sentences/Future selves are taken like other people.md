@@ -14,7 +14,8 @@ Taking the view of another person and taking that of one's own past or future se
 
 ***
 ### Connections
-
+Supports [[Self-knowledge runs through other minds]]
+Supports [[Mental time travel rests on recursion]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Where new surroundings demand new forms of self, teaching should foster the comi
 
 ***
 ### Connections
-
+Derivation from [[Cognitive development follows cultural demands]]
+Limits [[Changing people has no success medium]]
 
 ***
 ##### Metadata

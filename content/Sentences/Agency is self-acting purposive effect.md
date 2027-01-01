@@ -13,7 +13,7 @@
 
 ***
 ### Connections
-
+Limits [[Agency is goal-directed feedback control]]
 
 ***
 ##### Metadata

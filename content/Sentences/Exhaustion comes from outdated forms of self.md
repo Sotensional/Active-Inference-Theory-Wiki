@@ -14,7 +14,8 @@ Burnout arises less from acceleration than from holding on to [[Terms/Expectatio
 
 ***
 ### Connections
-
+Supports [[Stress arises when no policy promises success]]
+Supports [[Education must run ahead of technology]]
 
 ***
 ##### Metadata

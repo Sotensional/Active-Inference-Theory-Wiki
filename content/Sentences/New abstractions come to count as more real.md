@@ -16,7 +16,8 @@ At each stage what was newly abstracted counts as more real than the concrete: f
 
 ***
 ### Connections
-
+Supports [[Ontology is one way of observing]]
+Supports [[Each level of integration brings its own world]]
 
 ***
 ##### Metadata

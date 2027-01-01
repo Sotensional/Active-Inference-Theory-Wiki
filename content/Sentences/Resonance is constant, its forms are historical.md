@@ -13,7 +13,7 @@ The need for resonance belongs to being human, whereas the ways in which it is f
 
 ***
 ### Connections
-
+Limits [[Humans are a passage, not an essence]]
 
 ***
 ##### Metadata

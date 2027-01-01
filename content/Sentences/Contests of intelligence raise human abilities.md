@@ -13,7 +13,8 @@ Because humans compete with their intelligence, above all through weapons, cultu
 
 ***
 ### Connections
-
+Derivation from [[Social environments select by their own logic]]
+Supports [[Forms of agency answer social uncertainty]]
 
 ***
 ##### Metadata

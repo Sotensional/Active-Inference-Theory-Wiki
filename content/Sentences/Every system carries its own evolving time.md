@@ -13,7 +13,8 @@ The one arrow of time that held for all of history is dispersed into local cones
 
 ***
 ### Connections
-
+Derivation from [[Laws and truth become local to systems]]
+Supports [[Time arises with systems]]
 
 ***
 ##### Metadata

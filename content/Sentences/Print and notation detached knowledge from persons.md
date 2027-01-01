@@ -16,7 +16,8 @@ Printed books and shared notation addressed an anonymous public, so knowledge ha
 
 ***
 ### Connections
-
+Supports [[Knowledge is social, not psychic]]
+Supports [[Media structure how a collective sees its world]]
 
 ***
 ##### Metadata

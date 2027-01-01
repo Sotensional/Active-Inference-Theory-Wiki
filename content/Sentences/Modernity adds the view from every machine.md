@@ -13,7 +13,7 @@ Modern coordinate systems relate moving systems to one another and so go beyond 
 
 ***
 ### Connections
-
+Supports [[Each epoch widens what holds everywhere]]
 
 ***
 ##### Metadata

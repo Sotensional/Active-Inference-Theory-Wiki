@@ -13,7 +13,8 @@ Enlargement changes size under constant rules, whereas growth takes a [[Terms/Sy
 
 ***
 ### Connections
-
+Supports [[Changing the form of differentiation is catastrophic]]
+Supports [[Reentry of the old set opens new possibilities]]
 
 ***
 ##### Metadata

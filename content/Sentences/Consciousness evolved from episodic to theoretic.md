@@ -13,7 +13,8 @@ Human consciousness passed from episodic through mimetic and mythic to theoretic
 
 ***
 ### Connections
-
+Supports [[Modern consciousness shifts to second-order observation]]
+Supports [[Cognition coevolves with technology]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ By isolating and varying processes, experiments extract constants for technology
 
 ***
 ### Connections
-
+Supports [[Scientific objects mirror their apparatus]]
 
 ***
 ##### Metadata

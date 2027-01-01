@@ -14,7 +14,8 @@ Modern art develops as a sequence of growing abstraction in which each generatio
 
 ***
 ### Connections
-
+Supports [[All fields advance in step]]
+Supports [[Every stage of culture is more abstract]]
 
 ***
 ##### Metadata

@@ -15,7 +15,9 @@ A theory that denies every reality independent of [[Terms/System|systems]] can n
 
 ***
 ### Connections
-
+Derivation from [[Universal theories must include themselves]]
+Supports [[Constructivism must be surpassed, not undone]]
+Limits [[All order is relative to a system]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ What is real is not found in the contents a [[Terms/System|system]] observes but
 
 ***
 ### Connections
-
+Supports [[Greater abstraction yields more reality]]
+Limits [[Reality is meaningful appearance]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Through the hand regularities are filtered out of the stream of events and carri
 
 ***
 ### Connections
-
+Supports [[Storing turns time into space]]
+Supports [[Civilisation rests on hands and their coordination]]
 
 ***
 ##### Metadata

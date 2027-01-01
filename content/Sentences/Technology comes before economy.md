@@ -16,7 +16,8 @@ Technology mediates between society and nature, and the economy only builds on i
 
 ***
 ### Connections
-
+Limits [[Formal thought grew from trade, not from nature]]
+Limits [[Coined money trained abstract thought]]
 
 ***
 ##### Metadata

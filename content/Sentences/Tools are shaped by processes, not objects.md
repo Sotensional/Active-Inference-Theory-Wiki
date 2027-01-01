@@ -14,7 +14,7 @@ New tools answer to the process of using older tools more than to the things the
 
 ***
 ### Connections
-
+Supports [[Recursion abstracts, externalises and emulates processes]]
 
 ***
 ##### Metadata

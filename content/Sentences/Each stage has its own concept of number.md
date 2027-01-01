@@ -19,7 +19,8 @@ Numbers are sets of units in antiquity, ratios in modernity and structures today
 
 ***
 ### Connections
-
+Derivation from [[Abstractions become material for further abstraction]]
+Supports [[Epochs of mathematics match stages of civilisation]]
 
 ***
 ##### Metadata

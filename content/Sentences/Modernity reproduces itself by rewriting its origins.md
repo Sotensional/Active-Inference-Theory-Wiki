@@ -13,7 +13,9 @@ What sets modernity apart is not any single story of its origin but that it keep
 
 ***
 ### Connections
-
+Derivation from [[Modernity defines itself by an open future]]
+Supports [[Meaning systems construct their beginnings afterwards]]
+Supports [[The past is told with reservations]]
 
 ***
 ##### Metadata

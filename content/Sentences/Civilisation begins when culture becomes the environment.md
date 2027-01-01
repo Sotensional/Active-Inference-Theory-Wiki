@@ -13,7 +13,8 @@ Civilisation begins when people relate mainly to a cultural, social and artifici
 
 ***
 ### Connections
-
+Derivation from [[Functional environments depend on culture]]
+Supports [[Other organisms are the main uncertainty]]
 
 ***
 ##### Metadata

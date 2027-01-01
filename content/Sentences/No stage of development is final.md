@@ -19,7 +19,9 @@ Every level of development is a temporary stability and can be a passage to othe
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are attractors]]
+Supports [[Autopoietic systems have no goal]]
+Limits [[Assuming systems show NESS]]
 
 ***
 ##### Metadata

@@ -16,7 +16,7 @@ Each historical form of technology and work comes with its own state of nature, 
 
 ***
 ### Connections
-
+Derivation from [[Each level of integration brings its own world]]
 
 ***
 ##### Metadata

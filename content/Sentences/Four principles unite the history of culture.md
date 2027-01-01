@@ -15,7 +15,7 @@ Accumulation, coevolution, convergence and recursion are the axioms that place t
 
 ***
 ### Connections
-
+Supports [[Human history is a regular process]]
 
 ***
 ##### Metadata

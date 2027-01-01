@@ -13,7 +13,8 @@ Each type of religion binds people through moral feeling to an order of greater 
 
 ***
 ### Connections
-
+Supports [[Deeper operation chains change the subject]]
+Limits [[Religion gives the unobservable a form]]
 
 ***
 ##### Metadata

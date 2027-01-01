@@ -18,7 +18,8 @@ Individuals do not reach the highest cognitive stage everywhere, but only as far
 
 ***
 ### Connections
-
+Derivation from [[Forms of knowing grow from action]]
+Limits [[Reflection does not depend on culture]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Concepts such as atom, spirit or reason hold the regularities of many people's p
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition condenses time]]
+Supports [[Social memory is delayed reuse]]
 
 ***
 ##### Metadata

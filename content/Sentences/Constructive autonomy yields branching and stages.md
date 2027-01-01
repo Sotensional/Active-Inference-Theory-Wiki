@@ -13,7 +13,8 @@ Human inventiveness makes cultural evolution branch openly and, through accumula
 
 ***
 ### Connections
-
+Derivation from [[Culture accumulates]]
+Limits [[Development sequences contain no leaps]]
 
 ***
 ##### Metadata

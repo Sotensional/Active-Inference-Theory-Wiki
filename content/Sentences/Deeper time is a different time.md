@@ -13,7 +13,8 @@ When a level of capacity extends the horizon of [[Terms/Action|action]], it chan
 
 ***
 ### Connections
-
+Supports [[Selves reach as far as their goals]]
+Supports [[Concepts of time mark stages of civilisation]]
 
 ***
 ##### Metadata

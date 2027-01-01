@@ -13,7 +13,7 @@ What physics may call lasting is no longer a thing in space and time but relatio
 
 ***
 ### Connections
-
+Supports [[Structural mathematics defines objects by their rules]]
 
 ***
 ##### Metadata

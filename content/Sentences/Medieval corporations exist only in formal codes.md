@@ -15,7 +15,9 @@ Guilds, towns and universities are not places or peoples but patterns of [[Terms
 
 ***
 ### Connections
-
+Supports [[Social systems consist of communication]]
+Supports [[Institutional facts exist by agreement]]
+Supports [[Modernity begins in the Middle Ages]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ A more differentiated code lets its speakers address more possible events in tim
 
 ***
 ### Connections
-
+Supports [[Deliberate synchronisation requires language]]
+Supports [[Grammars of time grow with civilisation]]
 
 ***
 ##### Metadata

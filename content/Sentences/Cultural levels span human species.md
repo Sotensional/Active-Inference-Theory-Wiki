@@ -13,7 +13,7 @@ Different species of the genus Homo passed through the same sequence of cultural
 
 ***
 ### Connections
-
+Supports [[Development sequences contain no leaps]]
 
 ***
 ##### Metadata

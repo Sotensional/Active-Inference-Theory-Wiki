@@ -15,7 +15,8 @@ Technological civilisation takes the calculable universe of modernity apart into
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Limits [[Laplace's demon is the ideal of modern knowledge]]
 
 ***
 ##### Metadata

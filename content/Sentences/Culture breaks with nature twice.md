@@ -14,7 +14,8 @@ Tools made with tools first release causal events that nature does not produce, 
 
 ***
 ### Connections
-
+Derivation from [[Only humans make tools with tools]]
+Derivation from [[Ideas become tools]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Once purposes and operation chains are carried by symbols and communication, the
 
 ***
 ### Connections
-
+Limits [[Artefacts reveal the cognition of their makers]]
 
 ***
 ##### Metadata

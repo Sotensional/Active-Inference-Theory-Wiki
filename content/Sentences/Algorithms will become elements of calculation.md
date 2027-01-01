@@ -13,7 +13,7 @@ Once algorithms are classified by what they generate and given symbols, one may 
 
 ***
 ### Connections
-
+Assumes [[Symbols hold whole operations as units]]
 
 ***
 ##### Metadata

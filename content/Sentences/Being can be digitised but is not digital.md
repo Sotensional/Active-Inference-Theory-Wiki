@@ -14,7 +14,8 @@ Since the cosmos contains the possibility of digitisation, it must hold more rea
 
 ***
 ### Connections
-
+Derivation from [[Logic, function and information are interfaces]]
+Supports [[Reality contains no distinctions]]
 
 ***
 ##### Metadata

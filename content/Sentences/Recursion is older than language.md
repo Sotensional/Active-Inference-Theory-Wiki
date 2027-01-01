@@ -15,7 +15,8 @@ Nested planning of [[Terms/Action|action]] precedes language, so the capacity fo
 
 ***
 ### Connections
-
+Supports [[Reflection does not depend on culture]]
+Supports [[One recursive pattern spans all human history]]
 
 ***
 ##### Metadata

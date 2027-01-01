@@ -16,7 +16,8 @@ Measuring, scientific thought stems from social relations in a market society, n
 
 ***
 ### Connections
-
+Supports [[Everything thinkable is imported]]
+Supports [[Forms of knowing grow from action]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Meanings put a technical structure into context, but which arrangements of matte
 
 ***
 ### Connections
-
+Supports [[Platonic process forms are the same everywhere]]
+Limits [[Shared worlds are socially constructed]]
 
 ***
 ##### Metadata

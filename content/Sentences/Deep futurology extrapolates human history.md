@@ -13,7 +13,7 @@ Deep futurology is the attempt to derive the next stage of civilisation from the
 
 ***
 ### Connections
-
+Derivation from [[Regular history permits extrapolation]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ A technique can be taken over by other cultures because it reveals a principle t
 
 ***
 ### Connections
-
+Derivation from [[Platonic process forms are the same everywhere]]
 
 ***
 ##### Metadata

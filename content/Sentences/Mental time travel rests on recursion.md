@@ -13,7 +13,8 @@ Imagining other times and other minds requires embedding one mental [[Terms/Stat
 
 ***
 ### Connections
-
+Derivation from [[Recursion applies a rule to its own products]]
+Supports [[Planning needs temporally deep generative models]]
 
 ***
 ##### Metadata

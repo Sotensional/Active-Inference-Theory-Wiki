@@ -13,7 +13,7 @@ What is latent becomes actual only by crossing thresholds, which therefore form 
 
 ***
 ### Connections
-
+Supports [[Reality lies in what becomes realisable]]
 
 ***
 ##### Metadata

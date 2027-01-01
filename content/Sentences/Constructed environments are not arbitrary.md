@@ -14,7 +14,8 @@ Organisms and cultures construct their environments, but what they can construct
 
 ***
 ### Connections
-
+Supports [[Contingent does not mean arbitrary]]
+Limits [[Functional environments depend on culture]]
 
 ***
 ##### Metadata

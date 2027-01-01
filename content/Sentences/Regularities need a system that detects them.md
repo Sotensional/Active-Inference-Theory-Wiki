@@ -13,7 +13,9 @@ Regularities lie hidden in nature but become real only within operations of a [[
 
 ***
 ### Connections
-
+Supports [[Differences are detectable only against reference frames]]
+Supports [[Patterns lie between mind and matter]]
+Limits [[Reality contains no distinctions]]
 
 ***
 ##### Metadata

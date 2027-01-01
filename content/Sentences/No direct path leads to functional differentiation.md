@@ -13,7 +13,9 @@ Functional differentiation could not grow straight from segmentary society, beca
 
 ***
 ### Connections
-
+Derivation from [[Development sequences contain no leaps]]
+Supports [[Changing the form of differentiation is catastrophic]]
+Limits [[Forms of differentiation characterise societies]]
 
 ***
 ##### Metadata

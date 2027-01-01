@@ -13,7 +13,8 @@ Social subsystems separate through the things and events they can produce, and t
 
 ***
 ### Connections
-
+Supports [[Selection needs something beneath communication]]
+Limits [[Binary codes assign communications to function systems]]
 
 ***
 ##### Metadata

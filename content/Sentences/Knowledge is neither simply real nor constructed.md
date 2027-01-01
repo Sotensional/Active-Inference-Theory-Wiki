@@ -14,7 +14,8 @@ Patterns settle as [[Terms/Attractor|attractors]] of given conditions, but the e
 
 ***
 ### Connections
-
+Derivation from [[Patterns lie between mind and matter]]
+Supports [[Constructivism must be surpassed, not undone]]
 
 ***
 ##### Metadata

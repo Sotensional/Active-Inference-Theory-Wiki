@@ -13,7 +13,8 @@ A culture is a [[Terms/System|system]] whose local rules, together with the over
 
 ***
 ### Connections
-
+Derivation from [[Culture is a second system of inheritance]]
+Supports [[Regimes of expectations characterise cultural groups]]
 
 ***
 ##### Metadata

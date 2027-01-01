@@ -14,7 +14,8 @@ The scheme of evolution was drawn from taxonomies of living forms and, once obje
 
 ***
 ### Connections
-
+Supports [[Universal theories must include themselves]]
+Supports [[Constructs are real through what follows from them]]
 
 ***
 ##### Metadata

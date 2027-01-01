@@ -14,7 +14,7 @@ In mathematics nothing is thrown away: a revolution occurs when earlier operatio
 
 ***
 ### Connections
-
+Derivation from [[Later stages keep earlier capacities]]
 
 ***
 ##### Metadata

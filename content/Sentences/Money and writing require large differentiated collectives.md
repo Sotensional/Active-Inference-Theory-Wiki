@@ -13,7 +13,8 @@ Money and writing arise only in collectives that exceed a certain size and are d
 
 ***
 ### Connections
-
+Derivation from [[World resolution grows with connected agents]]
+Limits [[Success media drive functional differentiation]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ Every complex technology nests simpler ones as modules, down to elementary ones,
 
 ***
 ### Connections
-
+Derivation from [[Recursion applies a rule to its own products]]
 
 ***
 ##### Metadata

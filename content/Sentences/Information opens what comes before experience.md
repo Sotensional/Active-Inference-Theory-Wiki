@@ -14,7 +14,7 @@ Resolving the world into [[Terms/Information|information]] makes the conditions 
 
 ***
 ### Connections
-
+Derivation from [[Information abstracts from abstractions]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Technical [[Terms/Action|action]] moves away from its goal first, because the go
 
 ***
 ### Connections
-
+Supports [[Expected free energy permits short-term risk]]
+Supports [[Higher capacity means longer operation chains]]
 
 ***
 ##### Metadata

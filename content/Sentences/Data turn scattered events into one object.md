@@ -15,7 +15,8 @@ Climate change exists as one thing that can be acted upon only because data link
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition compresses data into unities]]
+Supports [[Objects are repeatable indications, not things]]
 
 ***
 ##### Metadata

@@ -19,6 +19,7 @@ Derivation from [[Structures exist only while in use]]
 Supports [[Communication does not transfer information]]
 Limits [[Norms are encoded in agents and environments]]
 Limits [[Individual and public memory are inseparable]]
+Limits [[Concepts store collectively condensed time]]
 Relates [[Shared reference frames need communication and exemplars]]
 
 ***

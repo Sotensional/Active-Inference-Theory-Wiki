@@ -13,7 +13,8 @@ The level of a culture limits what its members commonly achieve but not what sin
 
 ***
 ### Connections
-
+Supports [[Parts can reflect better than wholes]]
+Limits [[Cognitive development follows cultural demands]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Animism arises with notional tools as a general scheme that treats every regular
 
 ***
 ### Connections
-
+Derivation from [[Ideas become tools]]
+Supports [[Bodies are read as displays of minds]]
 
 ***
 ##### Metadata

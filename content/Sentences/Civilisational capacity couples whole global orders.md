@@ -16,7 +16,8 @@ Civilisational capacity is the ability to treat whole cultural units as modules 
 
 ***
 ### Connections
-
+Derivation from [[Cultural capacity is a range of possible performances]]
+Derivation from [[Commensurability arises from a metasystem]]
 
 ***
 ##### Metadata

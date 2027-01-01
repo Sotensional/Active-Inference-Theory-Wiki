@@ -13,7 +13,8 @@ The next grand narrative must also tell how the end of all narratives arose, and
 
 ***
 ### Connections
-
+Derivation from [[Higher stages translate lower ones, not the reverse]]
+Supports [[A theory of knowledge levels can place itself]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ The world relation of a culture is shaped less by its means of production than b
 
 ***
 ### Connections
-
+Derivation from [[World relations code how a culture meets reality]]
+Limits [[Technology comes before economy]]
 
 ***
 ##### Metadata

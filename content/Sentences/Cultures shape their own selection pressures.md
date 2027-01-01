@@ -13,7 +13,8 @@ Natural environments appear differently to each culture and its technology, so t
 
 ***
 ### Connections
-
+Derivation from [[Functional environments depend on culture]]
+Supports [[Evolution is self-selection, not environmental selection]]
 
 ***
 ##### Metadata

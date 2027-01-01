@@ -13,7 +13,8 @@ What intentions and institutions can refer to consists in regularities that recu
 
 ***
 ### Connections
-
+Supports [[Objects are repeatable indications, not things]]
+Supports [[Cultures turn found patterns into objects]]
 
 ***
 ##### Metadata

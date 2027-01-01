@@ -13,7 +13,8 @@ Consciousness may be nothing but the taking of a perspective that spans past, pr
 
 ***
 ### Connections
-
+Assumes [[A view from everyone grounds all other perspectives]]
+Limits [[Consciousness requires executive self-monitoring]]
 
 ***
 ##### Metadata

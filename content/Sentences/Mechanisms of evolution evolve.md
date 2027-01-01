@@ -17,7 +17,8 @@ Levels of development bring mechanisms of evolution that did not exist before, s
 
 ***
 ### Connections
-
+Supports [[Evolution results from evolution]]
+Supports [[Generativity, not selection, drives cultural evolution]]
 
 ***
 ##### Metadata

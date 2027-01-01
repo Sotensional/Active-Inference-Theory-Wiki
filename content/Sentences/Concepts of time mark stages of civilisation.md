@@ -16,7 +16,7 @@ Stages of civilisation can be identified by what a culture takes time to be.
 
 ***
 ### Connections
-
+Supports [[Each level of integration brings its own world]]
 
 ***
 ##### Metadata

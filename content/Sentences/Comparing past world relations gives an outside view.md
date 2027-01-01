@@ -13,7 +13,9 @@ The limits of one's own world relation can be overcome by formalising the histor
 
 ***
 ### Connections
-
+Derivation from [[Observers form by a regularity outside them]]
+Contradicts [[Society has no external observer]]
+Limits [[Second-order observation remains first-order]]
 
 ***
 ##### Metadata

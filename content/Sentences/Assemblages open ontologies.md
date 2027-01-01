@@ -14,7 +14,9 @@ What exists for a user as an object of [[Terms/Action|action]] appears only thro
 
 ***
 ### Connections
-
+Supports [[New forms of agency open new experience]]
+Supports [[Boundaries depend on the adopted configuration]]
+Supports [[Functional environments depend on culture]]
 
 ***
 ##### Metadata

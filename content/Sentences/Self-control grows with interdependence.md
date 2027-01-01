@@ -14,7 +14,9 @@ As technology, differentiation and money lengthen the chains of mutual dependenc
 
 ***
 ### Connections
-
+Supports [[Dependence and independence grow together]]
+Supports [[Executive control regulates one's own action]]
+Supports [[Domesticating nature domesticates the body]]
 
 ***
 ##### Metadata

@@ -15,7 +15,8 @@ Greek thought did not arise from nothing but turns the practices of the early st
 
 ***
 ### Connections
-
+Supports [[Development sequences contain no leaps]]
+Supports [[Axial breaks are degrees of civilisational capacity]]
 
 ***
 ##### Metadata

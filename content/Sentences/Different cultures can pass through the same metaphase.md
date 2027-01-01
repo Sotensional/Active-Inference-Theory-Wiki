@@ -14,7 +14,7 @@ The same stage of development can be realised by different cultures at different
 
 ***
 ### Connections
-
+Derivation from [[Metaphases are search spaces, not epochs]]
 
 ***
 ##### Metadata

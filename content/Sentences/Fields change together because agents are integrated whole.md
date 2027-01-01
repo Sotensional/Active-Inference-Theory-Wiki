@@ -15,7 +15,10 @@ Economy, media, politics and metaphysics shift at once because a new order integ
 
 ***
 ### Connections
-
+Derivation from [[Social synthesis links agents, not bare humans]]
+Derivation from [[Technology, economy, society and cognition coevolve]]
+Contradicts [[Function systems evolve separately]]
+Contradicts [[Ideas evolve apart from social structure]]
 
 ***
 ##### Metadata

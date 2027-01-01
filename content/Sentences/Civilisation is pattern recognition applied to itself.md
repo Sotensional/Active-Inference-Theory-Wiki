@@ -16,7 +16,8 @@ The history of civilisation is a history of recursion: invariants are extracted 
 
 ***
 ### Connections
-
+Derivation from [[Abstractions become material for further abstraction]]
+Assumes [[Pattern recognition is the deepest level of analysis]]
 
 ***
 ##### Metadata

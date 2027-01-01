@@ -14,7 +14,8 @@ The many diagnoses of postmodernity each describe one side of what is beginning 
 
 ***
 ### Connections
-
+Derivation from [[Technological civilisation no longer centres on humans]]
+Supports [[Theories of history project their own time]]
 
 ***
 ##### Metadata

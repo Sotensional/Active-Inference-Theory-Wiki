@@ -15,7 +15,7 @@ Culture evolves by moving [[Terms/Agency|agency]] step by step out of the acting
 
 ***
 ### Connections
-
+Supports [[Environment enables agency beyond information]]
 
 ***
 ##### Metadata

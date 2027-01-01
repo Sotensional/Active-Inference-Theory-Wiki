@@ -13,7 +13,8 @@ Each higher complexity of [[Terms/System|systems]] brings new laws, so the absol
 
 ***
 ### Connections
-
+Supports [[Evolution results from evolution]]
+Supports [[Open physics problems need a new world view]]
 
 ***
 ##### Metadata

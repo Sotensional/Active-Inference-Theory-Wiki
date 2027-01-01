@@ -14,7 +14,7 @@ Of the biological, individual and historical-social dimensions of development, t
 
 ***
 ### Connections
-
+Supports [[Culture is a second system of inheritance]]
 
 ***
 ##### Metadata

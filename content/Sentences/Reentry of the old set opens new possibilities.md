@@ -13,7 +13,8 @@ A qualitatively larger set of combinations appears only when the whole earlier s
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Reduced complexity enables greater complexity]]
 
 ***
 ##### Metadata

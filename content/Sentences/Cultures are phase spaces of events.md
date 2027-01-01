@@ -14,7 +14,7 @@ A culture is the space of events that occur regularly within and around it and t
 
 ***
 ### Connections
-
+Relates [[Culture is a heritable setting of local rules]]
 
 ***
 ##### Metadata

@@ -15,7 +15,8 @@ Technical innovations open a space of possibilities that is realised only when m
 
 ***
 ### Connections
-
+Supports [[Structural coupling irritates without determining states]]
+Limits [[Key inventions open new spaces of niches]]
 
 ***
 ##### Metadata

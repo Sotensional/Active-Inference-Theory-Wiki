@@ -14,7 +14,7 @@ Organisms are selected together with one [[Terms/Niche|niche]], whereas humans c
 
 ***
 ### Connections
-
+Supports [[Humans can acquire new organic traits by learning]]
 
 ***
 ##### Metadata

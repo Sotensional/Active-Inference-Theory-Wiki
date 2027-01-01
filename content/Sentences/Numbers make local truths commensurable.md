@@ -14,7 +14,7 @@ Number abstracts from qualities and contains a reference to any other observer, 
 
 ***
 ### Connections
-
+Derivation from [[Commensurability arises from a metasystem]]
 
 ***
 ##### Metadata

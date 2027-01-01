@@ -14,7 +14,8 @@
 
 ***
 ### Connections
-
+Supports [[Autonomy depends on attributed control]]
+Limits [[Agency is self-acting purposive effect]]
 
 ***
 ##### Metadata

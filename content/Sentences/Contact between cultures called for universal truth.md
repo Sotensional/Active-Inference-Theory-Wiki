@@ -14,7 +14,8 @@ When cultures came to depend on one another they needed a common frame, which mo
 
 ***
 ### Connections
-
+Supports [[Ontologies arise when certainty erodes]]
+Supports [[Axial cultures set an absolute against the world]]
 
 ***
 ##### Metadata

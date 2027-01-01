@@ -16,7 +16,8 @@ Moral feelings let individuals sense what an [[Terms/Action|action]] contributes
 
 ***
 ### Connections
-
+Supports [[Social norms are collective self-regulation]]
+Supports [[Producing coherence is the constant task of culture]]
 
 ***
 ##### Metadata

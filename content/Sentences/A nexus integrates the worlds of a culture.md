@@ -14,7 +14,10 @@ The nexus is the prevailing form in which a culture relates to the world, integr
 
 ***
 ### Connections
-
+Derivation from [[Each level of integration brings its own world]]
+Derivation from [[World relations code how a culture meets reality]]
+Contradicts [[Social systems have no world of their own]]
+Limits [[Modern society has many ontologies]]
 
 ***
 ##### Metadata

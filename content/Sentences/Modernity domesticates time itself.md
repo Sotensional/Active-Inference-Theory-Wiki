@@ -16,7 +16,7 @@ While antiquity opened physical space and thought to use, modernity opens linear
 
 ***
 ### Connections
-
+Derivation from [[The future opens once society can be rearranged]]
 
 ***
 ##### Metadata

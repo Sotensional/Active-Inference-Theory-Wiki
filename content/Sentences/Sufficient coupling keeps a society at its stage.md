@@ -13,7 +13,8 @@ Where existing institutions integrate a growing population well enough, as in Ch
 
 ***
 ### Connections
-
+Supports [[Integration favours steady states]]
+Limits [[Collectives reorganise at population thresholds]]
 
 ***
 ##### Metadata

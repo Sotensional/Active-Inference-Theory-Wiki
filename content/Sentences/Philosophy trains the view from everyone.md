@@ -15,7 +15,8 @@ Greek philosophy is a technique for asking whether a statement would hold from t
 
 ***
 ### Connections
-
+Derivation from [[Truth is what holds from every view]]
+Supports [[Objectivity arises from shared perspectives]]
 
 ***
 ##### Metadata

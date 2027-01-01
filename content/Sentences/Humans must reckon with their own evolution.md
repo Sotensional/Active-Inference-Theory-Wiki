@@ -13,7 +13,7 @@ Humans who can make themselves have to include the evolutionary forces at work i
 
 ***
 ### Connections
-
+Derivation from [[The future of the future becomes negotiable]]
 
 ***
 ##### Metadata

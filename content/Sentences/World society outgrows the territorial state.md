@@ -14,7 +14,8 @@ States become environments of globally operating complexes, so citizenship, demo
 
 ***
 ### Connections
-
+Supports [[Only one world society remains]]
+Supports [[Function systems share no territorial borders]]
 
 ***
 ##### Metadata

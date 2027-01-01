@@ -15,7 +15,9 @@ Each level of civilisational capacity is a degree of the ability to reduce chanc
 
 ***
 ### Connections
-
+Derivation from [[Higher capacity means more realisable events]]
+Supports [[Evolution makes the improbable probable]]
+Supports [[Systems close by modelling or controlling environments]]
 
 ***
 ##### Metadata

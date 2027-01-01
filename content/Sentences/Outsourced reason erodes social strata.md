@@ -13,7 +13,7 @@ Once artificial [[Terms/System|systems]] take over the organising functions of a
 
 ***
 ### Connections
-
+Derivation from [[Political functions may pass into algorithms]]
 
 ***
 ##### Metadata

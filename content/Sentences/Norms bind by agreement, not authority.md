@@ -16,6 +16,7 @@ The force of social norms comes from the agreements that create them, not from a
 ### Connections
 Assumes [[Social norms are collective self-regulation]]
 Limits [[Repeated joint action turns cues into norms]]
+Limits [[Without an author norms lose their ground]]
 Relates [[Reasons cannot ground validity]]
 
 ***

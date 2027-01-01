@@ -13,7 +13,7 @@ Technological civilisation is the stage after modernity that rests on technology
 
 ***
 ### Connections
-
+Supports [[Humans are a passage, not an essence]]
 
 ***
 ##### Metadata

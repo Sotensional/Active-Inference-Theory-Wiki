@@ -14,7 +14,8 @@ World is the shared background against which [[Terms/Agent|agents]] couple by ma
 
 ***
 ### Connections
-
+Derivation from [[Truth is rooted in coordination between agents]]
+Supports [[Every distinction stands out against a world]]
 
 ***
 ##### Metadata

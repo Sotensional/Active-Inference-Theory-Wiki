@@ -14,7 +14,7 @@ Reciprocity and equality in modern justice are the same operations as in logic a
 
 ***
 ### Connections
-
+Supports [[Fields of one period share one form]]
 
 ***
 ##### Metadata

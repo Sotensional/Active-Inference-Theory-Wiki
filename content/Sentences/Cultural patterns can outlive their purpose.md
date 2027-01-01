@@ -13,7 +13,8 @@ Once successful patterns of coping continue to be performed after the danger tha
 
 ***
 ### Connections
-
+Supports [[Systems keep their history in structures]]
+Limits [[Cultural selection acts on practices]]
 
 ***
 ##### Metadata

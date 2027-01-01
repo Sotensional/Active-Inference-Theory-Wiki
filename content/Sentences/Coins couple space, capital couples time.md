@@ -14,7 +14,7 @@ Coined money links existing producers and markets, whereas capital also links pr
 
 ***
 ### Connections
-
+Derivation from [[Money makes processes comparable, not things]]
 
 ***
 ##### Metadata

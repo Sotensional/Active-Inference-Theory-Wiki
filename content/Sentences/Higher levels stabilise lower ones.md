@@ -14,7 +14,8 @@ Boundary processes stabilise the elements of a level, evolution then works on th
 
 ***
 ### Connections
-
+Supports [[Larger scales constrain smaller scales]]
+Supports [[Later stages keep earlier capacities]]
 
 ***
 ##### Metadata

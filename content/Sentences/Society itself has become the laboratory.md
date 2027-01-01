@@ -13,7 +13,8 @@ As science, technology and production merge, experiments leave the laboratory an
 
 ***
 ### Connections
-
+Derivation from [[Experiments turn possible experience into an object]]
+Supports [[Risk cannot be fully costed]]
 
 ***
 ##### Metadata

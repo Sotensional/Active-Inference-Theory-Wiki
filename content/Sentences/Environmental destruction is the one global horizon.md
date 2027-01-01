@@ -14,7 +14,9 @@ Climate change and the destructive force of weapons cannot be deconstructed, sin
 
 ***
 ### Connections
-
+Supports [[Only one world society remains]]
+Supports [[Humanity becomes one in view of its futures]]
+Limits [[Modern society binds meaning only locally]]
 
 ***
 ##### Metadata

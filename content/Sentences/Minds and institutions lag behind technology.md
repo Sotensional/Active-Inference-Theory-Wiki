@@ -16,7 +16,7 @@ A technology opens a [[Terms/Niche|niche]] long before the matching institutions
 
 ***
 ### Connections
-
+Supports [[World views crystallise last and lock societies in]]
 
 ***
 ##### Metadata

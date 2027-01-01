@@ -14,7 +14,7 @@ Phenomena from different fields of a culture are structurally alike because they
 
 ***
 ### Connections
-
+Derivation from [[Fields change together because agents are integrated whole]]
 
 ***
 ##### Metadata

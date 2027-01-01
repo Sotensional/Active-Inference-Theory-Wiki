@@ -15,7 +15,8 @@ A new type of medium, such as alphabet or print, holds the former global order w
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Forms can serve as media again]]
 
 ***
 ##### Metadata

@@ -15,7 +15,7 @@ Greek antiquity learns to form and couple human collectives for rational purpose
 
 ***
 ### Connections
-
+Supports [[Civilisations integrate ever more abstract units]]
 
 ***
 ##### Metadata

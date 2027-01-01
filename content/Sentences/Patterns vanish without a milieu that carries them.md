@@ -14,7 +14,9 @@ A concept becomes effective only if its surroundings sustain it, otherwise the r
 
 ***
 ### Connections
-
+Supports [[Structures exist only while in use]]
+Supports [[Environments select which meanings last]]
+Supports [[Single modern traits make no modern society]]
 
 ***
 ##### Metadata

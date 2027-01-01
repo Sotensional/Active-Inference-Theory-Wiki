@@ -14,7 +14,7 @@ Exact science arose when scholars and craftsmen came together, which had not hap
 
 ***
 ### Connections
-
+Supports [[Axial reason works on people, not on nature]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ Composite machines make production itself their product, as capital is money tha
 
 ***
 ### Connections
-
+Supports [[Capital builds the future into present action]]
 
 ***
 ##### Metadata

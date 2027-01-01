@@ -17,7 +17,8 @@ The order of a collective offers recognised places for [[Terms/Behavior|behaviou
 
 ***
 ### Connections
-
+Derivation from [[Global order arises from commensurable events]]
+Supports [[Social structures constrain feasible policies]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ What modernity calls nature is not an external matter but a continuum of possibl
 
 ***
 ### Connections
-
+Derivation from [[Nature itself has a history]]
 
 ***
 ##### Metadata

@@ -16,7 +16,8 @@ Theories of history turn the problems of their own time into the universal drivi
 
 ***
 ### Connections
-
+Supports [[Observing projects distinctions onto past events]]
+Supports [[Conditions of world access stay invisible from within]]
 
 ***
 ##### Metadata

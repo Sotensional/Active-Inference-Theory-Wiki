@@ -13,7 +13,8 @@ A machine, in the general sense, is a unit of internally coupled, exchangeable f
 
 ***
 ### Connections
-
+Derivation from [[Commensurability arises from a metasystem]]
+Supports [[Functions are problems with alternative solutions]]
 
 ***
 ##### Metadata

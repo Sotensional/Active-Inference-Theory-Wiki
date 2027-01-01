@@ -13,7 +13,8 @@ Once an operation is abstracted, a machine, a river or a group of people can fil
 
 ***
 ### Connections
-
+Derivation from [[Process forms can move from bodies to machines]]
+Supports [[Functions are problems with alternative solutions]]
 
 ***
 ##### Metadata

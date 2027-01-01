@@ -14,7 +14,8 @@ The regular grid read into nature is the one by which formally defined units coo
 
 ***
 ### Connections
-
+Derivation from [[Composite machines made force an object]]
+Limits [[Physical laws restate steady-state conditions]]
 
 ***
 ##### Metadata

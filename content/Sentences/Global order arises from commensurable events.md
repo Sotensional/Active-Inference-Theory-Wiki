@@ -13,7 +13,8 @@ The order of a culture is no thing in space but arises when variable elementary 
 
 ***
 ### Connections
-
+Derivation from [[Commensurability arises from a metasystem]]
+Supports [[Operations must connect to further operations]]
 
 ***
 ##### Metadata

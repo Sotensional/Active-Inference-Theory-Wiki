@@ -13,7 +13,9 @@ Beyond certain sizes or densities the institutions of a collective tip into a ne
 
 ***
 ### Connections
-
+Supports [[Levels of social systems evolved historically]]
+Supports [[Complexity forces selective relations]]
+Supports [[Money and writing require large differentiated collectives]]
 
 ***
 ##### Metadata

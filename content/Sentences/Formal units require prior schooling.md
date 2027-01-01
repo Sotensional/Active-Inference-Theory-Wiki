@@ -14,7 +14,8 @@ Where cooperation runs through law, money and machines, people can take part onl
 
 ***
 ### Connections
-
+Derivation from [[Modernity couples formal units like machines]]
+Supports [[Complex societies need a minimum of trained minds]]
 
 ***
 ##### Metadata

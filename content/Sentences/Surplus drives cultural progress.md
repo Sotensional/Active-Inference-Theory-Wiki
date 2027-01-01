@@ -14,7 +14,8 @@ Lasting technical and institutional innovation arises mostly when there is surpl
 
 ***
 ### Connections
-
+Supports [[Surplus possibilities let systems handle coupling]]
+Limits [[Cultural inventions converge]]
 
 ***
 ##### Metadata

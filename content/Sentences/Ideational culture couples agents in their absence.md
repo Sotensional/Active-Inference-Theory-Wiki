@@ -13,7 +13,7 @@ With images and signs, an organism begins for the first time to communicate thro
 
 ***
 ### Connections
-
+Derivation from [[Ideas become tools]]
 
 ***
 ##### Metadata

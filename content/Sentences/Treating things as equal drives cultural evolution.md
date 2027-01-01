@@ -14,7 +14,8 @@ How far a culture can treat events, [[Terms/Action|actions]] and interpretations
 
 ***
 ### Connections
-
+Derivation from [[Global order arises from commensurable events]]
+Supports [[Civilisation accumulates techniques of commensuration]]
 
 ***
 ##### Metadata

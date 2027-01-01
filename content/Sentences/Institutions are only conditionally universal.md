@@ -13,7 +13,7 @@ Capitalism, democracy and the rational subject are stable [[Terms/State|states]]
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are attractors]]
 
 ***
 ##### Metadata

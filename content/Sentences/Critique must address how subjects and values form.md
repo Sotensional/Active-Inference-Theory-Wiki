@@ -13,7 +13,7 @@ Since norms and subjects are historical formations, critique cannot start from t
 
 ***
 ### Connections
-
+Derivation from [[Humans are a passage, not an essence]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Because pattern recognition condenses time into objects, humans, culture and nat
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition condenses time]]
+Supports [[Pattern recognition is the deepest level of analysis]]
 
 ***
 ##### Metadata

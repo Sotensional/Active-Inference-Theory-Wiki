@@ -14,7 +14,7 @@ In technological civilisation science and industry fuse nature and society, and 
 
 ***
 ### Connections
-
+Supports [[Society itself has become the laboratory]]
 
 ***
 ##### Metadata

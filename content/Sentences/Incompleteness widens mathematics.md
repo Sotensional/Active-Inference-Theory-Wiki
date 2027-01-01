@@ -13,7 +13,8 @@ That no formal system proves its own consistency does not end unification but al
 
 ***
 ### Connections
-
+Supports [[Self-description is necessarily incomplete]]
+Supports [[Revolutions add levels instead of replacing them]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Persons and roles become distinct parts as a collective forms a concept of itsel
 
 ***
 ### Connections
-
+Derivation from [[Global order is a matrix of slots]]
+Supports [[Persons condense from double contingency]]
 
 ***
 ##### Metadata

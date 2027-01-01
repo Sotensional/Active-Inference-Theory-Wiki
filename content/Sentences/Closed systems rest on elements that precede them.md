@@ -14,7 +14,9 @@ The elements from which [[Terms/Autopoiesis|self-reproducing systems]] crystalli
 
 ***
 ### Connections
-
+Derivation from [[Levels of emergence depend one way]]
+Contradicts [[Self-organisation builds structures, autopoiesis builds elements]]
+Supports [[Shared culture cannot explain emerging order]]
 
 ***
 ##### Metadata

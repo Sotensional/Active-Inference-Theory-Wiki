@@ -15,7 +15,8 @@ Double contingency is never total, because people are turned towards others and 
 
 ***
 ### Connections
-
+Supports [[Sociality does not rest on analysing others]]
+Limits [[Double contingency is the problem of order]]
 
 ***
 ##### Metadata

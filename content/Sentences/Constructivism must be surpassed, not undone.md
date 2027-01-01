@@ -15,7 +15,7 @@ Theory may not fall back behind the insight that all observation is historical a
 
 ***
 ### Connections
-
+Supports [[Second-order observation cannot be unlearned]]
 
 ***
 ##### Metadata

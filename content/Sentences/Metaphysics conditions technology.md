@@ -14,7 +14,7 @@ Shared concepts of nature, number, space and time determine which technical arra
 
 ***
 ### Connections
-
+Supports [[The nexus is the generative genotype of culture]]
 
 ***
 ##### Metadata

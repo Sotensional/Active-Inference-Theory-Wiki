@@ -13,7 +13,8 @@ Media make distant effects of long operation chains detectable and couple [[Term
 
 ***
 ### Connections
-
+Supports [[Cultural affordances coordinate groups]]
+Supports [[Global orders reach what individuals cannot]]
 
 ***
 ##### Metadata

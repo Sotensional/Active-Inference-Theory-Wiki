@@ -14,7 +14,8 @@ Technological civilisation is complete only when generative processes are as ord
 
 ***
 ### Connections
-
+Derivation from [[Metaphases unfold in four phases]]
+Supports [[Cybernetics is a passing phase]]
 
 ***
 ##### Metadata

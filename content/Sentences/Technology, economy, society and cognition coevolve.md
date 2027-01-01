@@ -16,7 +16,8 @@ In the history of civilisation coevolution no longer runs through genes but thro
 
 ***
 ### Connections
-
+Supports [[Systems and environments evolve together]]
+Supports [[Four principles unite the history of culture]]
 
 ***
 ##### Metadata

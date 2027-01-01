@@ -15,7 +15,7 @@ The modern world relation cannot integrate futures of futures, so its mere conti
 
 ***
 ### Connections
-
+Derivation from [[Modern institutions cannot reduce today's complexity]]
 
 ***
 ##### Metadata

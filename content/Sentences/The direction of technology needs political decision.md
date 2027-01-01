@@ -13,7 +13,7 @@ Technology solves specific problems and follows its own logic, so markets cannot
 
 ***
 ### Connections
-
+Contradicts [[Function systems can steer only themselves]]
 
 ***
 ##### Metadata

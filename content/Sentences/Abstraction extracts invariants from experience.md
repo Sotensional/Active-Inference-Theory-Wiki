@@ -13,7 +13,8 @@ Abstraction isolates similar or invariant features in the stream of experience, 
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition compresses data into unities]]
+Supports [[Structure formation requires recognising repetition]]
 
 ***
 ##### Metadata

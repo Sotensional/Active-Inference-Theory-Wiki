@@ -13,7 +13,7 @@ Technologies built where billions of people must be coordinated may become the s
 
 ***
 ### Connections
-
+Assumes [[Collectives reorganise at population thresholds]]
 
 ***
 ##### Metadata

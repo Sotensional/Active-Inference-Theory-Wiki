@@ -14,7 +14,8 @@ A global order opens resources and ranges that no single member could reach, and
 
 ***
 ### Connections
-
+Derivation from [[Global order follows from local rules]]
+Supports [[Collectives remember longer than their members]]
 
 ***
 ##### Metadata

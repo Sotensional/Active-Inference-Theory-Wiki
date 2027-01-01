@@ -17,7 +17,7 @@ Only when social units are thought of as freely movable parts does the future be
 
 ***
 ### Connections
-
+Supports [[Modernity defines itself by an open future]]
 
 ***
 ##### Metadata

@@ -16,7 +16,9 @@ A global order forms when each member follows simple local rules, without anyone
 
 ***
 ### Connections
-
+Supports [[Social systems have no control centre]]
+Supports [[Genesis of social systems depends on agents]]
+Supports [[Culture is a heritable setting of local rules]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ From Greek antiquity to modernity to the present, the number of people joined in
 
 ***
 ### Connections
-
+Supports [[World resolution grows with connected agents]]
 
 ***
 ##### Metadata

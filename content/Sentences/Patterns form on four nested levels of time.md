@@ -13,7 +13,8 @@ Patterns are bound in immediate [[Terms/Perception|perception]], in working memo
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition condenses time]]
+Supports [[Learning is slow inference]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ Truth is the regularity of an event or an interpretation that holds for every ac
 
 ***
 ### Connections
-
+Limits [[No observation is uniquely correct]]
 
 ***
 ##### Metadata

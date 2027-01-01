@@ -13,7 +13,8 @@ From the Axial Age on, [[Terms/Action|actions]] connect through reference to rat
 
 ***
 ### Connections
-
+Derivation from [[Truth is what holds from every view]]
+Limits [[Shared goals rest on shared narratives]]
 
 ***
 ##### Metadata

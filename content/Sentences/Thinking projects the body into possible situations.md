@@ -13,7 +13,10 @@ At its base thinking is the anticipatory projection of bodily [[Terms/State|stat
 
 ***
 ### Connections
-
+Supports [[Mammals simulate plans before acting]]
+Supports [[Imagination is action on an inner boundary]]
+Supports [[Thinking is a material relation]]
+Limits [[Planning works without imagination]]
 
 ***
 ##### Metadata

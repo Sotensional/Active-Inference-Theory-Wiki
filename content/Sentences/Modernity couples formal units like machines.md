@@ -14,7 +14,9 @@ Modern institutions are machines in a general sense: formal units with exchangea
 
 ***
 ### Connections
-
+Derivation from [[Machines couple exchangeable functions by rules]]
+Supports [[Institutions couple function systems structurally]]
+Supports [[Civilisations integrate ever more abstract units]]
 
 ***
 ##### Metadata

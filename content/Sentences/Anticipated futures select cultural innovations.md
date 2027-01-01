@@ -15,7 +15,8 @@ Biological selection acts in the present, while cultural evolution takes its sel
 
 ***
 ### Connections
-
+Derivation from [[The human niche is time]]
+Supports [[Social systems co-construct their own future]]
 
 ***
 ##### Metadata

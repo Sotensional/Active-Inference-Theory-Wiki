@@ -13,7 +13,8 @@ Where many [[Terms/System|systems]] each carry their own truth, the logic of tru
 
 ***
 ### Connections
-
+Derivation from [[Laws and truth become local to systems]]
+Supports [[Modern society has many ontologies]]
 
 ***
 ##### Metadata

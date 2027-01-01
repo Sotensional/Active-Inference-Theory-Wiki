@@ -15,7 +15,8 @@ The functional environment of a group is the part of the world that its bodies, 
 
 ***
 ### Connections
-
+Derivation from [[Environments exist only relative to systems]]
+Supports [[Systems and observers see different environments]]
 
 ***
 ##### Metadata

@@ -14,7 +14,9 @@ Every recognised pattern binds impressions that followed one another into a unit
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition compresses data into unities]]
+Supports [[Experience has temporal thickness]]
+Supports [[Time sense and pattern recognition share one root]]
 
 ***
 ##### Metadata

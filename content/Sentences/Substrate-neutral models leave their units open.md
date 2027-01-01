@@ -14,7 +14,9 @@ Where evolution is modelled without regard to its substrate, it remains open whi
 
 ***
 ### Connections
-
+Supports [[Free energy minimisation does not single out life]]
+Supports [[Darwinism describes emergence without explaining it]]
+Limits [[Markov blankets nest across scales]]
 
 ***
 ##### Metadata

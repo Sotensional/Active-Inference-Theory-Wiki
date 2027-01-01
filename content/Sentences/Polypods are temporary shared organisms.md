@@ -16,7 +16,9 @@ A polypod is a short-lived unit of coupled people, tools or phases of one life t
 
 ***
 ### Connections
-
+Supports [[Groups with Markov blankets can be agents]]
+Supports [[Individuals can always leave shared agencies]]
+Supports [[Human cooperation creates a new type of life]]
 
 ***
 ##### Metadata

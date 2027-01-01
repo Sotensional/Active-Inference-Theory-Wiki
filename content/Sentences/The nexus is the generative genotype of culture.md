@@ -15,7 +15,7 @@ A culture creates by carrying causal schemes from one domain to others, and its 
 
 ***
 ### Connections
-
+Derivation from [[A nexus integrates the worlds of a culture]]
 
 ***
 ##### Metadata

@@ -15,7 +15,7 @@ Human history cannot be explained from matter or from mind alone; explanation mu
 
 ***
 ### Connections
-
+Supports [[Technology, economy, society and cognition coevolve]]
 
 ***
 ##### Metadata

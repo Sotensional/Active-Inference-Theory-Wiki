@@ -13,7 +13,9 @@ In early culture single bodies detect regularities, whereas in civilisation coll
 
 ***
 ### Connections
-
+Derivation from [[Civilisation is pattern recognition applied to itself]]
+Supports [[Knowledge is social, not psychic]]
+Supports [[Social systems are observers too]]
 
 ***
 ##### Metadata

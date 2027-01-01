@@ -14,7 +14,8 @@ Without an outer standard, each [[Terms/System|system]] orients itself by a bala
 
 ***
 ### Connections
-
+Derivation from [[Laws and truth become local to systems]]
+Limits [[Active inference makes no metaphysical claims]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Freed from estate, the individual becomes an open stock of possible social funct
 
 ***
 ### Connections
-
+Derivation from [[Modernity couples formal units like machines]]
+Supports [[Inclusion marks relevance, not membership]]
 
 ***
 ##### Metadata

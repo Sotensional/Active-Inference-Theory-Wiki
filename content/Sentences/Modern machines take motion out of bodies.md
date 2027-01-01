@@ -14,7 +14,8 @@ Modern technology draws its motion from natural forces and inorganic energy inst
 
 ***
 ### Connections
-
+Derivation from [[Cultural evolution is the externalisation of agency]]
+Supports [[Composite machines made force an object]]
 
 ***
 ##### Metadata

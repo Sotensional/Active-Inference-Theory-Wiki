@@ -14,7 +14,8 @@ Between 800 and 200 BC several civilisations at the same time set an absolute or
 
 ***
 ### Connections
-
+Supports [[Religion gives the unobservable a form]]
+Supports [[Cultural inventions converge]]
 
 ***
 ##### Metadata

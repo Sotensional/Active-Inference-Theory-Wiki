@@ -14,7 +14,7 @@ A planned [[Terms/Action|action]] with an open outcome abstracts the slow gather
 
 ***
 ### Connections
-
+Supports [[Media become objects at the next stage]]
 
 ***
 ##### Metadata

@@ -16,7 +16,9 @@ The notion of truth stems not from depicting nature but from regularities in how
 
 ***
 ### Connections
-
+Supports [[Objectivity arises from shared perspectives]]
+Supports [[Shared worlds need compatible models]]
+Supports [[Truth is what holds from every view]]
 
 ***
 ##### Metadata

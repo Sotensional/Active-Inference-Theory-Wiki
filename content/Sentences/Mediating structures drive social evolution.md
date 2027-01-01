@@ -14,7 +14,8 @@ What varies and adapts in social evolution lies neither in individuals nor in [[
 
 ***
 ### Connections
-
+Supports [[Minds and cultures differentiate together]]
+Limits [[Evolutionary functions address elements, structures, system]]
 
 ***
 ##### Metadata

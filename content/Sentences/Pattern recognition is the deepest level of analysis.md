@@ -13,7 +13,7 @@ Nothing more basic can be done with the world than to recognise regularities, fo
 
 ***
 ### Connections
-
+Limits [[Observing is distinguishing and indicating]]
 
 ***
 ##### Metadata

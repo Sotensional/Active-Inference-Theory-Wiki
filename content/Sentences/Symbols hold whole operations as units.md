@@ -15,7 +15,8 @@ A number word contains the process of counting, so notation turns past operation
 
 ***
 ### Connections
-
+Derivation from [[Recursion abstracts, externalises and emulates processes]]
+Supports [[Generalised meaning fits many situations]]
 
 ***
 ##### Metadata

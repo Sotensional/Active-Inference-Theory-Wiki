@@ -14,7 +14,9 @@ From a certain stage on, social environments exert essential selection pressures
 
 ***
 ### Connections
-
+Derivation from [[Cultures shape their own selection pressures]]
+Supports [[Other organisms are the main uncertainty]]
+Limits [[Selection needs something beneath communication]]
 
 ***
 ##### Metadata

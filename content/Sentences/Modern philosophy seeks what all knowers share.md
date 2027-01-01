@@ -15,7 +15,8 @@ Modern thought no longer asks which truth stands above all interpretations but w
 
 ***
 ### Connections
-
+Derivation from [[Philosophy trains the view from everyone]]
+Limits [[Subject theory cannot explain intersubjectivity]]
 
 ***
 ##### Metadata

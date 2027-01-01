@@ -14,7 +14,7 @@ Theories of culture need principles beyond Darwin's, because founding innovation
 
 ***
 ### Connections
-
+Supports [[Natural selection eliminates but does not shape]]
 
 ***
 ##### Metadata

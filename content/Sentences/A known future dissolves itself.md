@@ -14,7 +14,9 @@ Calculated futures that enter the present as objects split the paths of developm
 
 ***
 ### Connections
-
+Derivation from [[Pattern recognition multiplies time]]
+Supports [[Published predictions change society]]
+Limits [[Regular history permits extrapolation]]
 
 ***
 ##### Metadata

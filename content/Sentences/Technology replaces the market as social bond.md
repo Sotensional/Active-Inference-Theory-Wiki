@@ -13,7 +13,7 @@ In technological civilisation society is held together by technology, no longer 
 
 ***
 ### Connections
-
+Supports [[Access to technology decides who belongs]]
 
 ***
 ##### Metadata

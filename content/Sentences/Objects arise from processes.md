@@ -13,7 +13,9 @@ Explaining how new structures emerge requires an ontology of the processes that 
 
 ***
 ### Connections
-
+Supports [[Stable forms arise from repeated operations]]
+Supports [[After systems comes the study of their genesis]]
+Limits [[Things have Markov blankets]]
 
 ***
 ##### Metadata

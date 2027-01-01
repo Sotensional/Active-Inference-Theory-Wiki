@@ -15,7 +15,8 @@ Alienation presupposes a universal natural state of being human, but no point in
 
 ***
 ### Connections
-
+Derivation from [[Humans are a passage, not an essence]]
+Supports [[What feels most intimate comes from outside]]
 
 ***
 ##### Metadata

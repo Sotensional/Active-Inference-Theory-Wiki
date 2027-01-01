@@ -13,7 +13,8 @@ Each historical stage of media adds a layer of mediation and makes the relation 
 
 ***
 ### Connections
-
+Derivation from [[Each new medium contains the previous order]]
+Supports [[Every stage of culture is more abstract]]
 
 ***
 ##### Metadata

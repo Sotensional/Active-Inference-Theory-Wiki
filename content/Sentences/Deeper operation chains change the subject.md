@@ -15,7 +15,8 @@ Longer chains of [[Terms/Action|action]] demand more abstract obligations, so ea
 
 ***
 ### Connections
-
+Supports [[New forms of agency open new experience]]
+Supports [[Humans are a passage, not an essence]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ A hero shows that a new way of acting is possible and can be sustained, and so o
 
 ***
 ### Connections
-
+Supports [[Deeper operation chains change the subject]]
 
 ***
 ##### Metadata

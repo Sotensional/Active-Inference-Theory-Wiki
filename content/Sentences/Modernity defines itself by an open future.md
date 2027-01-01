@@ -14,7 +14,8 @@ Modern society grounds itself first in the indeterminacy of its future and only 
 
 ***
 ### Connections
-
+Supports [[Expectations privilege the future]]
+Supports [[Modern society stabilises itself through change]]
 
 ***
 ##### Metadata

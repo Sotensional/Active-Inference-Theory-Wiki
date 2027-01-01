@@ -13,7 +13,7 @@ The guiding question is no longer what hinders present ideas of justice and happ
 
 ***
 ### Connections
-
+Derivation from [[Critique must address how subjects and values form]]
 
 ***
 ##### Metadata

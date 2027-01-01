@@ -15,7 +15,8 @@ The twentieth century laid bare [[Terms/System|systems]] and how they work; the 
 
 ***
 ### Connections
-
+Derivation from [[Science turned from being to becoming]]
+Supports [[Self-organisation is described, not explained]]
 
 ***
 ##### Metadata

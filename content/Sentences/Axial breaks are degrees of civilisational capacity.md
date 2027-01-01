@@ -14,7 +14,7 @@ Ancient Greece, the modern era and technological civilisation are successive deg
 
 ***
 ### Connections
-
+Derivation from [[Civilisational capacity couples whole global orders]]
 
 ***
 ##### Metadata

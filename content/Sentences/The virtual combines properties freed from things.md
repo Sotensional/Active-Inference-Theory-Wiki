@@ -14,7 +14,7 @@ The virtual is a continuum of possible combinations of properties and relations 
 
 ***
 ### Connections
-
+Derivation from [[Abstractions become material for further abstraction]]
 
 ***
 ##### Metadata

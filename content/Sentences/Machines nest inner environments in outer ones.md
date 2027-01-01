@@ -13,7 +13,8 @@ Each part of a machine is shaped by the other parts, while the whole is shaped b
 
 ***
 ### Connections
-
+Derivation from [[Technologies consist of technologies]]
+Supports [[Markov blankets nest across scales]]
 
 ***
 ##### Metadata

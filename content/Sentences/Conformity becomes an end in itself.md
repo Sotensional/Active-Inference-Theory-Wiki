@@ -14,7 +14,8 @@ In higher mammals, behaving like others becomes a purpose of its own, which make
 
 ***
 ### Connections
-
+Supports [[Conformity displays group membership]]
+Limits [[Uncertainty promotes conformity]]
 
 ***
 ##### Metadata

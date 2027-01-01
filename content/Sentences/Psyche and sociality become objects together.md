@@ -16,7 +16,8 @@ The psyche becomes an object in its own right at the moment when sociality does,
 
 ***
 ### Connections
-
+Supports [[Social and psychic systems are mutual environments]]
+Supports [[Minds and cultures differentiate together]]
 
 ***
 ##### Metadata

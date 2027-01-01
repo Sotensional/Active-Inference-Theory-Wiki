@@ -13,7 +13,7 @@ A form of movement is independent of its carrier, so what bodies do can be perfo
 
 ***
 ### Connections
-
+Supports [[Cultural evolution is the externalisation of agency]]
 
 ***
 ##### Metadata

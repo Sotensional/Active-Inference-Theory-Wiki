@@ -16,7 +16,9 @@ Forms of intelligence belong to their technical, social and natural milieu and a
 
 ***
 ### Connections
-
+Derivation from [[Cognition coevolves with technology]]
+Supports [[Intelligence is no single general trait]]
+Supports [[Intelligence exists on both sides of boundaries]]
 
 ***
 ##### Metadata

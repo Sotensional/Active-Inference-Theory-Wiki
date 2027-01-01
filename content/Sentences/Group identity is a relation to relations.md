@@ -13,7 +13,8 @@ With group identity people relate not only to the world but to the ways in which
 
 ***
 ### Connections
-
+Supports [[Coordination needs expectations about expectations]]
+Supports [[Notional artefacts are second-order observation]]
 
 ***
 ##### Metadata

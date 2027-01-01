@@ -13,7 +13,7 @@ A technique may vanish as a thing, yet its principle stays available to every cu
 
 ***
 ### Connections
-
+Limits [[Levels of development can be lost]]
 
 ***
 ##### Metadata

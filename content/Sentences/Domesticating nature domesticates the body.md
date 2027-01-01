@@ -18,7 +18,8 @@ Every regularity found in the environment calls for a matching regularity of the
 
 ***
 ### Connections
-
+Supports [[Systems and environments evolve together]]
+Supports [[Niches appear to infer their agents]]
 
 ***
 ##### Metadata

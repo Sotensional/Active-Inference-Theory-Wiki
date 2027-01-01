@@ -14,7 +14,7 @@ What looks like a conflict between cultures is friction between stages of civili
 
 ***
 ### Connections
-
+Derivation from [[Different cultures can pass through the same metaphase]]
 
 ***
 ##### Metadata

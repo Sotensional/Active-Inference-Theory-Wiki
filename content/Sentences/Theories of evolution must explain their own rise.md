@@ -15,7 +15,8 @@ Treating evolution as an object is itself a product of culture, so a theory of c
 
 ***
 ### Connections
-
+Derivation from [[Universal theories must include themselves]]
+Derivation from [[Evolution is itself a recognised pattern]]
 
 ***
 ##### Metadata

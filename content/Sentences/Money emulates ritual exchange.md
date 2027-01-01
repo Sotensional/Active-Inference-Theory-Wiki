@@ -14,7 +14,7 @@ Money arose when the principle of exchange was detached from ritual feasts and c
 
 ***
 ### Connections
-
+Supports [[Technology emulates more than movement]]
 
 ***
 ##### Metadata

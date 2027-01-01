@@ -14,7 +14,8 @@ Alphabetic writing frees statements from speaker and situation, so they can be e
 
 ***
 ### Connections
-
+Supports [[Writing and complexity make rejection likelier]]
+Supports [[Coin, alphabet and argument integrate human collectives]]
 
 ***
 ##### Metadata

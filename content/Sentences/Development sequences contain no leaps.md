@@ -19,7 +19,7 @@ The order of stages is invariant because each stage supplies the material from w
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
 
 ***
 ##### Metadata

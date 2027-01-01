@@ -13,7 +13,9 @@ What arises from growth itself, from the interplay of [[Terms/System|systems]] o
 
 ***
 ### Connections
-
+Supports [[Self-referential machines are unpredictable]]
+Limits [[Regular history permits extrapolation]]
+Limits [[Laplace's demon is the ideal of modern knowledge]]
 
 ***
 ##### Metadata

@@ -15,7 +15,8 @@ Where modernity mastered motion, technological civilisation reaches into the pro
 
 ***
 ### Connections
-
+Derivation from [[Generativity means access to becoming]]
+Supports [[Civilisations integrate ever more abstract units]]
 
 ***
 ##### Metadata

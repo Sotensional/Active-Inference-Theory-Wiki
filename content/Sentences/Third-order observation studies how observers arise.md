@@ -13,7 +13,10 @@ Third-order observation looks neither at objects nor at observers but at the reg
 
 ***
 ### Connections
-
+Derivation from [[Second-order observation observes observers]]
+Assumes [[Observers form by a regularity outside them]]
+Limits [[Second-order observation remains first-order]]
+Relates [[Third-order observation describes primary distinctions]]
 
 ***
 ##### Metadata

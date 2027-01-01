@@ -13,7 +13,8 @@ Agentiality is the open set of rules by which a unit decides which of its possib
 
 ***
 ### Connections
-
+Derivation from [[Agency is self-acting purposive effect]]
+Supports [[Executive control regulates one's own action]]
 
 ***
 ##### Metadata

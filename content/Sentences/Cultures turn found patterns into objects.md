@@ -13,7 +13,8 @@ Cultures select regularities, turn them into schemes and make these the basis of
 
 ***
 ### Connections
-
+Derivation from [[Abstractions become material for further abstraction]]
+Supports [[Objects are repeatable indications, not things]]
 
 ***
 ##### Metadata

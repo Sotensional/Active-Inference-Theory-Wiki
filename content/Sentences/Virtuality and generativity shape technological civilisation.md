@@ -13,7 +13,8 @@ The performances of technological civilisation share one form, as they work with
 
 ***
 ### Connections
-
+Derivation from [[The virtual combines properties freed from things]]
+Derivation from [[Generativity means access to becoming]]
 
 ***
 ##### Metadata

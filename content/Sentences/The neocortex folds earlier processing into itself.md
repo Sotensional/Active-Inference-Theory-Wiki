@@ -13,7 +13,7 @@ The human neocortex applies earlier ways of processing to themselves, so whole b
 
 ***
 ### Connections
-
+Supports [[Recursion is older than language]]
 
 ***
 ##### Metadata

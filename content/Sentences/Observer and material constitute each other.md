@@ -15,7 +15,9 @@ There is no pure access to data, since every observer is first made able to know
 
 ***
 ### Connections
-
+Supports [[Observers take part in the observed world]]
+Supports [[Culture is learned through regimes of attention]]
+Supports [[Scientific objects mirror their apparatus]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Financial capitalism no longer bets on real products or markets but on the abstr
 
 ***
 ### Connections
-
+Derivation from [[Recursion abstracts, externalises and emulates processes]]
+Supports [[Predictive technology makes possible futures into objects]]
 
 ***
 ##### Metadata

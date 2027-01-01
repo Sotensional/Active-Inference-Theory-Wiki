@@ -14,7 +14,7 @@ A group's cultural capacity is the full range of what it could do, of which its 
 
 ***
 ### Connections
-
+Supports [[Abilities are determined, their use is not]]
 
 ***
 ##### Metadata

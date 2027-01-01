@@ -14,7 +14,8 @@ Tools that act at a distance inform their users about distant events, so reach o
 
 ***
 ### Connections
-
+Derivation from [[Cultural evolution is the externalisation of agency]]
+Supports [[New forms of agency open new experience]]
 
 ***
 ##### Metadata

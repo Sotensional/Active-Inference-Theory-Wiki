@@ -15,7 +15,7 @@ Axial thought sets one unmoving absolute against the concrete and knows only bei
 
 ***
 ### Connections
-
+Derivation from [[Axial cultures set an absolute against the world]]
 
 ***
 ##### Metadata

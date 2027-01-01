@@ -16,7 +16,7 @@ Axial thought abstracts from concrete things but not from abstractions, so it ca
 
 ***
 ### Connections
-
+Derivation from [[Axial thought is static and single-valued]]
 
 ***
 ##### Metadata

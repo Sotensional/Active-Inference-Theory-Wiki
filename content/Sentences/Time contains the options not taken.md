@@ -13,7 +13,8 @@ Operative time has a second dimension besides duration: the range of alternative
 
 ***
 ### Connections
-
+Supports [[Time keeps possibilities apart]]
+Supports [[Deeper time is a different time]]
 
 ***
 ##### Metadata

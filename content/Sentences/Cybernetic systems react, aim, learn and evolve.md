@@ -13,7 +13,8 @@ A closed [[Terms/System|system]] in the cybernetic sense has feedback, a built-i
 
 ***
 ### Connections
-
+Supports [[Agency is goal-directed feedback control]]
+Limits [[Autopoietic systems have no goal]]
 
 ***
 ##### Metadata

@@ -13,7 +13,9 @@ Complex [[Terms/System|systems]] respond to pressure by adding subsystems and fu
 
 ***
 ### Connections
-
+Supports [[Differentiation repeats system formation within systems]]
+Supports [[Internal complexity opens a more complex environment]]
+Supports [[Later stages keep earlier capacities]]
 
 ***
 ##### Metadata

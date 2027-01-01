@@ -18,6 +18,7 @@ The codes of money, power, law or truth have to be morally neutral, so morality 
 ### Connections
 Derivation from [[Binary codes assign communications to function systems]]
 Limits [[Shared goals rest on shared narratives]]
+Limits [[Moral feeling reports the state of the whole]]
 Relates [[Shared culture cannot explain emerging order]]
 
 ***

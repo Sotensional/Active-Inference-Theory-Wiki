@@ -15,7 +15,8 @@ As concrete thinking is taken up into formal thinking, formal thinking must in t
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Stages of thinking match stages of civilisation]]
 
 ***
 ##### Metadata

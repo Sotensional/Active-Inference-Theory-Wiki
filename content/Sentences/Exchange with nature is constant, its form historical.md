@@ -13,7 +13,7 @@ Humans always have to exchange matter with nature; what changes in history is th
 
 ***
 ### Connections
-
+Supports [[Nature itself has a history]]
 
 ***
 ##### Metadata

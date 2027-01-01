@@ -14,7 +14,9 @@ As a unit without regard to substance or meaning, [[Terms/Information|informatio
 
 ***
 ### Connections
-
+Derivation from [[Commensurability arises from a metasystem]]
+Supports [[Laws lie between the domains of science]]
+Limits [[Information exists only within systems]]
 
 ***
 ##### Metadata

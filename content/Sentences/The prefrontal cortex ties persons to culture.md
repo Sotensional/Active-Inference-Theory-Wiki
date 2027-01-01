@@ -14,7 +14,9 @@ The prefrontal cortex mediates between the global order of a culture and the loc
 
 ***
 ### Connections
-
+Derivation from [[Global order follows from local rules]]
+Supports [[Executive control regulates one's own action]]
+Supports [[Minds and cultures differentiate together]]
 
 ***
 ##### Metadata

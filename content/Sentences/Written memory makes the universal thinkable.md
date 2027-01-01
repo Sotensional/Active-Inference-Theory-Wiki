@@ -15,7 +15,7 @@ Once sacred texts were written down and open to interpretation, people could gai
 
 ***
 ### Connections
-
+Derivation from [[Writing forms communities beyond presence]]
 
 ***
 ##### Metadata

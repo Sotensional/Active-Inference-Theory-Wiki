@@ -13,7 +13,8 @@ Every insight differentiates what can be realised in the cosmos, so knowing some
 
 ***
 ### Connections
-
+Supports [[Closed systems do not represent their environment]]
+Supports [[Reality lies in what becomes realisable]]
 
 ***
 ##### Metadata

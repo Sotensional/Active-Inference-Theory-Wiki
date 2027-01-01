@@ -13,7 +13,8 @@ Once creations can no longer be ascribed to one absolute author, no given normat
 
 ***
 ### Connections
-
+Supports [[The author of an utterance blurs]]
+Supports [[Old norms cannot judge new objects]]
 
 ***
 ##### Metadata

@@ -15,7 +15,7 @@ A new technology does not merely automate a movement but emulates the whole form
 
 ***
 ### Connections
-
+Derivation from [[Recursion abstracts, externalises and emulates processes]]
 
 ***
 ##### Metadata

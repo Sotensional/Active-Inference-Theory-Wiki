@@ -13,7 +13,8 @@ The parts of a composite tool have no use on their own; their function exists on
 
 ***
 ### Connections
-
+Supports [[The whole is not an additional part]]
+Supports [[Technologies consist of technologies]]
 
 ***
 ##### Metadata

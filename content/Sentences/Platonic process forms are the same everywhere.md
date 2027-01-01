@@ -14,7 +14,7 @@ A platonic process form is a movement or relation with the same structure wherev
 
 ***
 ### Connections
-
+Supports [[Process forms can move from bodies to machines]]
 
 ***
 ##### Metadata

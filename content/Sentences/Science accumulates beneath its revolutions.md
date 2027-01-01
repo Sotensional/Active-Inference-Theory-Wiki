@@ -13,7 +13,9 @@ Paradigms seem to replace each other by chance, but the real phenomena they brin
 
 ***
 ### Connections
-
+Derivation from [[Culture accumulates]]
+Supports [[Revolutions add levels instead of replacing them]]
+Limits [[Knowledge is hypothetical in principle]]
 
 ***
 ##### Metadata

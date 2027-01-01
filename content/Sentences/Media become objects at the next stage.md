@@ -14,7 +14,8 @@ Historicity and [[Terms/Agency|agency]] were the medium in which axial cultures 
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Forms can serve as media again]]
 
 ***
 ##### Metadata

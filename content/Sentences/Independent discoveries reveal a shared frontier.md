@@ -15,7 +15,7 @@ That the same idea is found several times independently shows that a society has
 
 ***
 ### Connections
-
+Supports [[All fields advance in step]]
 
 ***
 ##### Metadata

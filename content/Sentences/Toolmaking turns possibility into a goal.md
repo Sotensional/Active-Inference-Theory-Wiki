@@ -13,7 +13,8 @@ Whoever makes a tool for later use pursues an abstract possibility of [[Terms/Ac
 
 ***
 ### Connections
-
+Derivation from [[Technical action takes detours]]
+Supports [[Planning needs temporally deep generative models]]
 
 ***
 ##### Metadata

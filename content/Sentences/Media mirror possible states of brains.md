@@ -14,7 +14,7 @@ Each type of external symbol requires a form of [[Terms/Cognition|cognition]], s
 
 ***
 ### Connections
-
+Derivation from [[Minds and cultures differentiate together]]
 
 ***
 ##### Metadata

@@ -14,7 +14,10 @@ Coordination with others and with oneself over time is a major evolutionary tran
 
 ***
 ### Connections
-
+Contradicts [[Cultural groups are not autonomous systems]]
+Supports [[Cultural groups act as collective agents]]
+Supports [[Assuming groups maintain a Markov blanket]]
+Supports [[Global orders reach what individuals cannot]]
 
 ***
 ##### Metadata

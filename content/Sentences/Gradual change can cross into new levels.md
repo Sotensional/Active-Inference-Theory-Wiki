@@ -13,7 +13,9 @@ Small cumulative improvements can exceed limits beyond which qualitatively new t
 
 ***
 ### Connections
-
+Supports [[Deviation amplification creates structure]]
+Supports [[Key inventions open new spaces of niches]]
+Limits [[Iteration adds no new level]]
 
 ***
 ##### Metadata

@@ -15,7 +15,9 @@ The atom of Democritus is not the modern atom, because other [[Terms/Action|acti
 
 ***
 ### Connections
-
+Supports [[Meaning is difference that matters for action]]
+Supports [[Meaning shifts with every use]]
+Supports [[Reality lies in what becomes realisable]]
 
 ***
 ##### Metadata

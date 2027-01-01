@@ -15,7 +15,7 @@ For axial cultures time spreads out what is laid down in the cosmos and is not a
 
 ***
 ### Connections
-
+Derivation from [[Axial thought is static and single-valued]]
 
 ***
 ##### Metadata

@@ -18,7 +18,8 @@ The finer division of the world is a natural process, so mind too develops by ru
 
 ***
 ### Connections
-
+Supports [[Observers form by a regularity outside them]]
+Limits [[Knowledge evolves without rational control]]
 
 ***
 ##### Metadata

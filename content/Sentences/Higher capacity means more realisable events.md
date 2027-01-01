@@ -15,7 +15,7 @@ Levels of civilisation differ in how many regularities and events they can relia
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ Technology, cooperation, science and art move forward together, because they wor
 
 ***
 ### Connections
-
+Derivation from [[The frontier has three dimensions]]
+Derivation from [[Fields of one period share one form]]
 
 ***
 ##### Metadata

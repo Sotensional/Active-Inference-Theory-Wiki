@@ -13,7 +13,7 @@ What defines humans arises step by step under conditions outside them, so no hum
 
 ***
 ### Connections
-
+Derivation from [[Humans and technology emerge together]]
 
 ***
 ##### Metadata

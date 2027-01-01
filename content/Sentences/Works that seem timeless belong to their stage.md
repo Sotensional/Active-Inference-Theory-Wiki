@@ -14,7 +14,7 @@ Works of art and philosophical universals seem timeless because they condense th
 
 ***
 ### Connections
-
+Supports [[Art history is a progression of abstraction]]
 
 ***
 ##### Metadata

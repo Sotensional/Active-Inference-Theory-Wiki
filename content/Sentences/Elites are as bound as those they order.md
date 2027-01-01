@@ -14,7 +14,8 @@ An informational elite does not steer society from outside, because its objects 
 
 ***
 ### Connections
-
+Supports [[Social systems have no control centre]]
+Limits [[An informational elite mediates between whole and parts]]
 
 ***
 ##### Metadata

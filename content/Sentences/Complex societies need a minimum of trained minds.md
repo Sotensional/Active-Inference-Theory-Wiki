@@ -13,7 +13,7 @@ A level of complexity persists only if enough members reach the capacities neede
 
 ***
 ### Connections
-
+Supports [[Communication requires participating consciousness]]
 
 ***
 ##### Metadata

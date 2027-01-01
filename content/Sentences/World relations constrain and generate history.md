@@ -14,7 +14,8 @@ Besides its technology, the world relation of a culture limits its possible path
 
 ***
 ### Connections
-
+Derivation from [[World relations code how a culture meets reality]]
+Supports [[Metaphysics conditions technology]]
 
 ***
 ##### Metadata

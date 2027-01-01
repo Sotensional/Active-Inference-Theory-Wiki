@@ -15,7 +15,7 @@ Cognitive abilities arise together with the prevailing technologies, because eac
 
 ***
 ### Connections
-
+Supports [[Technology, economy, society and cognition coevolve]]
 
 ***
 ##### Metadata

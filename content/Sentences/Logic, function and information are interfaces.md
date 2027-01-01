@@ -14,7 +14,8 @@ Each stage of civilisation renders the shared world through its own formatting m
 
 ***
 ### Connections
-
+Derivation from [[Each level of integration brings its own world]]
+Supports [[The world itself remains unobservable]]
 
 ***
 ##### Metadata

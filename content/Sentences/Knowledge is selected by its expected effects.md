@@ -14,7 +14,9 @@ Progress is not a general growth of knowledge but a selection of it that rests m
 
 ***
 ### Connections
-
+Contradicts [[Knowledge evolves without rational control]]
+Supports [[Anticipated futures select cultural innovations]]
+Supports [[New knowledge does not rule out forecasts]]
 
 ***
 ##### Metadata

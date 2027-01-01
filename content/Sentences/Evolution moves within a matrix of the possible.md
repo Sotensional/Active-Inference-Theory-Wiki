@@ -16,7 +16,9 @@ Biological and cultural evolution unfold within a space of possible forms, so fa
 
 ***
 ### Connections
-
+Supports [[Natural selection eliminates but does not shape]]
+Supports [[Contingent does not mean arbitrary]]
+Supports [[Stages of development are attractors]]
 
 ***
 ##### Metadata

@@ -13,7 +13,9 @@ When people relate to the world only through scattered networks, the reciprocity
 
 ***
 ### Connections
-
+Assumes [[Modern morality shares the form of formal thought]]
+Supports [[Morality cannot integrate modern society]]
+Supports [[Without an author norms lose their ground]]
 
 ***
 ##### Metadata

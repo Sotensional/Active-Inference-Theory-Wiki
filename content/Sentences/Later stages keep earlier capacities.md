@@ -15,7 +15,9 @@ Cultural evolution builds layers: each new one keeps the capacities of the previ
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Systems keep their history in structures]]
+Limits [[Changing the form of differentiation is catastrophic]]
 
 ***
 ##### Metadata

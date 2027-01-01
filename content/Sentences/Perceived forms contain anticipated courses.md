@@ -13,7 +13,9 @@ Even a perceived line or circle includes how the [[Terms/Perception|perception]]
 
 ***
 ### Connections
-
+Supports [[Horizons are sets of unsurprising continuations]]
+Supports [[Protention is implicit anticipation]]
+Supports [[Time sense and pattern recognition share one root]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ A generative milieu comprises the challenges of an environment and the technique
 
 ***
 ### Connections
-
+Supports [[Environment enables agency beyond information]]
 
 ***
 ##### Metadata

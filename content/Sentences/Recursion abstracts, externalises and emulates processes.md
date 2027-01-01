@@ -13,7 +13,8 @@ In process-emulative recursion a process is abstracted, embodied in material and
 
 ***
 ### Connections
-
+Derivation from [[Recursion applies a rule to its own products]]
+Derivation from [[Abstractions become material for further abstraction]]
 
 ***
 ##### Metadata

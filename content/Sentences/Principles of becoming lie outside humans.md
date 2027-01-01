@@ -14,7 +14,8 @@ What shapes humans from outside is not technology but the principles of becoming
 
 ***
 ### Connections
-
+Derivation from [[Humans and technology emerge together]]
+Supports [[Humans are a passage, not an essence]]
 
 ***
 ##### Metadata

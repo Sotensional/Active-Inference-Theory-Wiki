@@ -16,7 +16,8 @@ Axial transformations bring awareness of thinking itself, of the historicity of 
 
 ***
 ### Connections
-
+Derivation from [[Written memory makes the universal thinkable]]
+Limits [[Modern consciousness shifts to second-order observation]]
 
 ***
 ##### Metadata

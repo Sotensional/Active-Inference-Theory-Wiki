@@ -13,7 +13,8 @@ If experience passed directly from brain to brain, media would be obsolete and a
 
 ***
 ### Connections
-
+Assumes [[Opaque bodies make communication necessary]]
+Limits [[Perception itself cannot be communicated]]
 
 ***
 ##### Metadata

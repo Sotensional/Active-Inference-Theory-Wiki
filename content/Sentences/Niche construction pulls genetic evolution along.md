@@ -13,7 +13,8 @@ In human evolution [[Terms/Niche|niches]] built by flexible [[Terms/Action|actio
 
 ***
 ### Connections
-
+Supports [[Behaviour can lead genetic evolution]]
+Supports [[Niche construction redirects selection to abilities]]
 
 ***
 ##### Metadata

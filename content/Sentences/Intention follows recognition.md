@@ -13,7 +13,9 @@ Patterns come over the observer, and only once they are there can [[Terms/Attent
 
 ***
 ### Connections
-
+Supports [[Meaning systems cannot get ahead of themselves]]
+Supports [[Pattern recognition is the deepest level of analysis]]
+Limits [[Attention is goal-directed perception]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ The most basic form of cultural [[Terms/Behavior|behaviour]] is to adjust one's 
 
 ***
 ### Connections
-
+Limits [[Cooperation in pairs precedes culture]]
+Limits [[Culture begins with a choice between traditions]]
 
 ***
 ##### Metadata

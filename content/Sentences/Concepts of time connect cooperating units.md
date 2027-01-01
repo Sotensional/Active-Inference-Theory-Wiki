@@ -15,7 +15,8 @@ A shared concept of time lets separate processes and groups link up with one ano
 
 ***
 ### Connections
-
+Derivation from [[Commensurability arises from a metasystem]]
+Supports [[Deliberate synchronisation requires language]]
 
 ***
 ##### Metadata

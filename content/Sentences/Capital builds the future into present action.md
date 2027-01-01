@@ -16,7 +16,8 @@ Capital makes what does not yet exist a tradable part of present organisation, s
 
 ***
 ### Connections
-
+Derivation from [[Coins couple space, capital couples time]]
+Supports [[Social systems co-construct their own future]]
 
 ***
 ##### Metadata

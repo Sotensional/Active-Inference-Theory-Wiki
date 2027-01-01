@@ -15,7 +15,9 @@ Number series, grammars and scales are discrete templates that open a space of p
 
 ***
 ### Connections
-
+Supports [[Media consist of loosely coupled elements]]
+Supports [[Signs refer to meanings, not things]]
+Supports [[Symbols hold whole operations as units]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Humans now shape the whole surface of the earth and its future, so they have to 
 
 ***
 ### Connections
-
+Supports [[Environmental destruction is the one global horizon]]
 
 ***
 ##### Metadata

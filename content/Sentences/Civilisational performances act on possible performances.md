@@ -15,7 +15,7 @@ Civilisational performances are practices of second order that format, couple an
 
 ***
 ### Connections
-
+Supports [[Civilisation domesticates potential agency]]
 
 ***
 ##### Metadata

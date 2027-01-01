@@ -13,7 +13,8 @@ The matrix of possible functions lies ready in every collective, and tastes and 
 
 ***
 ### Connections
-
+Derivation from [[Global order is a matrix of slots]]
+Supports [[Social structure limits plausible self-descriptions]]
 
 ***
 ##### Metadata

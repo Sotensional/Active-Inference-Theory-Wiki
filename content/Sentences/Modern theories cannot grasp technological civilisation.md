@@ -14,7 +14,8 @@ The theories of modernity belong to the world relation that has to be explained,
 
 ***
 ### Connections
-
+Derivation from [[Higher stages translate lower ones, not the reverse]]
+Derivation from [[Conditions of world access stay invisible from within]]
 
 ***
 ##### Metadata

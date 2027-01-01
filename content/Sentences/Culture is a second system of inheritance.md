@@ -15,7 +15,8 @@ Besides genes, humans pass on learned abilities through a second system of inher
 
 ***
 ### Connections
-
+Supports [[Behaviour can lead genetic evolution]]
+Limits [[Socialisation is self-socialisation]]
 
 ***
 ##### Metadata

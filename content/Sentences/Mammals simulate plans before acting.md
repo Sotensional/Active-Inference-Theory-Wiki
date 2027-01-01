@@ -19,7 +19,6 @@ Assumes [[Executive control regulates one's own action]]
 Supports [[Planning needs temporally deep generative models]]
 Limits [[Planning works without imagination]]
 Relates [[Expected free energy sets policy prior]]
-Relates [[Imagination is action on an inner boundary]]
 
 ***
 ##### Metadata

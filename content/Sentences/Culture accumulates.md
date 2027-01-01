@@ -18,7 +18,8 @@ Abilities and knowledge grow continuously in history, because each achievement p
 
 ***
 ### Connections
-
+Supports [[Evolutionary achievements are practically irreversible]]
+Supports [[Four principles unite the history of culture]]
 
 ***
 ##### Metadata

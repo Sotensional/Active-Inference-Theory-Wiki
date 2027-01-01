@@ -13,7 +13,8 @@ Once a pattern is treated as an object, patterns can be found among such pattern
 
 ***
 ### Connections
-
+Derivation from [[Abstraction extracts invariants from experience]]
+Supports [[Applying processes to themselves amplifies them]]
 
 ***
 ##### Metadata

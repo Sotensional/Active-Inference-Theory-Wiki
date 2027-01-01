@@ -15,7 +15,9 @@ Regularity, objectivity and truth now hold for sections cut out by [[Terms/Syste
 
 ***
 ### Connections
-
+Derivation from [[Technological civilisation computes local universes]]
+Supports [[All order is relative to a system]]
+Supports [[Modern society binds meaning only locally]]
 
 ***
 ##### Metadata

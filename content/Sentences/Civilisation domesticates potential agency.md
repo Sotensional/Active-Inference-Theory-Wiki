@@ -14,7 +14,8 @@ Global orders rest on shaping what their members could do, and history is the wi
 
 ***
 ### Connections
-
+Derivation from [[Agentiality is the space of possible agencies]]
+Supports [[Integration restricts degrees of freedom]]
 
 ***
 ##### Metadata

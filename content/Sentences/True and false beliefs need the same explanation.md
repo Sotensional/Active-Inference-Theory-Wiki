@@ -13,7 +13,7 @@ The sociology of knowledge must explain accepted and rejected beliefs by the sam
 
 ***
 ### Connections
-
+Supports [[Universal theories must include themselves]]
 
 ***
 ##### Metadata

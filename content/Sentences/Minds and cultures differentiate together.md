@@ -19,7 +19,7 @@ The structure of a culture's order corresponds to the inner differentiation of i
 
 ***
 ### Connections
-
+Supports [[Communication and consciousness are co-produced]]
 
 ***
 ##### Metadata

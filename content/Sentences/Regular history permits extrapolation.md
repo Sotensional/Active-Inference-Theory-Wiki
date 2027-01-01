@@ -17,7 +17,7 @@ If cultural evolution is a regular process like a chemical reaction, hypotheses 
 
 ***
 ### Connections
-
+Derivation from [[Human history is a regular process]]
 
 ***
 ##### Metadata

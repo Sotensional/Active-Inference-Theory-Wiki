@@ -13,7 +13,8 @@ In civilisations the purposes that [[Terms/Action|actions]] serve are no longer 
 
 ***
 ### Connections
-
+Derivation from [[Higher capacity means longer operation chains]]
+Supports [[Latent functions are hidden from the system]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Intelligence crystallises in cultural fields, so one should emulate the conditio
 
 ***
 ### Connections
-
+Derivation from [[Intelligence expresses its generative milieu]]
+Supports [[Shared intelligence needs diverse agents]]
 
 ***
 ##### Metadata

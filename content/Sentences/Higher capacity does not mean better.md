@@ -13,7 +13,8 @@ Cognitive abilities and levels of cultural capacity are not absolute quantities,
 
 ***
 ### Connections
-
+Supports [[Development can be ordered without having a goal]]
+Limits [[Higher capacity means higher latent fitness]]
 
 ***
 ##### Metadata

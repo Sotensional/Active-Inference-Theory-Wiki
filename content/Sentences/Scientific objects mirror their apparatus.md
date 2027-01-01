@@ -18,7 +18,9 @@ An object such as the Higgs boson corresponds to the whole chain of operations b
 
 ***
 ### Connections
-
+Derivation from [[Assemblages open ontologies]]
+Supports [[Observers take part in the observed world]]
+Supports [[Things exist only if measurable]]
 
 ***
 ##### Metadata

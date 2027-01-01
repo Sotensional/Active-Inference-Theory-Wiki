@@ -13,7 +13,8 @@ The layer of new material relations that humans add to the earth began some thre
 
 ***
 ### Connections
-
+Derivation from [[Culture breaks with nature twice]]
+Limits [[Humanity has become a force of nature]]
 
 ***
 ##### Metadata

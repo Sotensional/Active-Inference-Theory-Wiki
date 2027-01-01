@@ -14,7 +14,8 @@ More kinds of events require a wider system of description, so physics will need
 
 ***
 ### Connections
-
+Derivation from [[Each level of integration brings its own world]]
+Supports [[Physics cannot see its own observing]]
 
 ***
 ##### Metadata

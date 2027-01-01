@@ -13,7 +13,9 @@ Ancient performances are static and single-valued, modern ones dynamic, gridded 
 
 ***
 ### Connections
-
+Derivation from [[Axial thought is static and single-valued]]
+Derivation from [[Modernity works by motion, grid and scale]]
+Derivation from [[Virtuality and generativity shape technological civilisation]]
 
 ***
 ##### Metadata

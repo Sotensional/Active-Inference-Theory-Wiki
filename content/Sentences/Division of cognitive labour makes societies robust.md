@@ -14,7 +14,8 @@ Specialists such as orators, lawyers and philosophers make societies more flexib
 
 ***
 ### Connections
-
+Supports [[Shared intelligence needs diverse agents]]
+Limits [[Functional differentiation gives up redundancy]]
 
 ***
 ##### Metadata

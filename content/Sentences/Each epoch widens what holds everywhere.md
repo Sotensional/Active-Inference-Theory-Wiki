@@ -16,7 +16,7 @@ First the laws of communication, then the laws of nature, then processes of beco
 
 ***
 ### Connections
-
+Supports [[Civilisation accumulates techniques of commensuration]]
 
 ***
 ##### Metadata

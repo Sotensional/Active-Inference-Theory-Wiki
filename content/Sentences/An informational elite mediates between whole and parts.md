@@ -13,7 +13,8 @@ Priests, scribes and administrators work with abstractions of the whole society 
 
 ***
 ### Connections
-
+Supports [[Parts can reflect better than wholes]]
+Supports [[Social strata operate at different depths of time]]
 
 ***
 ##### Metadata

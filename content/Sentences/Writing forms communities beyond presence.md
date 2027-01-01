@@ -15,7 +15,8 @@ Once cultural memory is written down, communities can hold together beyond face-
 
 ***
 ### Connections
-
+Derivation from [[Writing separates understanding from utterance]]
+Supports [[Levels of social systems evolved historically]]
 
 ***
 ##### Metadata

@@ -13,7 +13,8 @@ Social synthesis connects [[Terms/Agent|agents]] already shaped by local practic
 
 ***
 ### Connections
-
+Supports [[Genesis of social systems depends on agents]]
+Limits [[Social systems consist of communication]]
 
 ***
 ##### Metadata

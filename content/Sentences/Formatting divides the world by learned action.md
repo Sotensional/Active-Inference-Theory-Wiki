@@ -13,7 +13,9 @@ To format an environment is to divide it into units that fit learned, stored and
 
 ***
 ### Connections
-
+Supports [[Cultural affordances coordinate groups]]
+Supports [[Culture is learned through regimes of attention]]
+Supports [[Functional environments depend on culture]]
 
 ***
 ##### Metadata

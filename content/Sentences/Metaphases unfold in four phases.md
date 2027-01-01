@@ -15,7 +15,7 @@ A metaphase is initialised, stabilises, crystallises and runs out.
 
 ***
 ### Connections
-
+Derivation from [[Metaphases are search spaces, not epochs]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ A human is the animal that uses its hand as a tool, sets off chains of causes an
 
 ***
 ### Connections
-
+Supports [[Civilisation rests on hands and their coordination]]
 
 ***
 ##### Metadata

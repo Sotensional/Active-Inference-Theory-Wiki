@@ -15,7 +15,7 @@ New knowledge cannot be foreseen, yet partial forecasts of history remain possib
 
 ***
 ### Connections
-
+Supports [[Regular history permits extrapolation]]
 
 ***
 ##### Metadata

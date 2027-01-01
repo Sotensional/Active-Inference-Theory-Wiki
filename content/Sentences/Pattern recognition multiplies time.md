@@ -17,7 +17,9 @@ Each recognised pattern opens courses of events that could not occur before, so 
 
 ***
 ### Connections
-
+Supports [[Historical systems change their space of possibilities]]
+Supports [[New knowledge increases what is unknown]]
+Supports [[Insight opens possibilities of realisation]]
 
 ***
 ##### Metadata

@@ -13,7 +13,7 @@ Historical stages are told apart not by what cultures believe but by the structu
 
 ***
 ### Connections
-
+Supports [[Metaphases are search spaces, not epochs]]
 
 ***
 ##### Metadata

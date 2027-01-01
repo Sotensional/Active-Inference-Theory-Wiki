@@ -16,7 +16,9 @@ Stages of cultural development are neither goals nor accidents but [[Terms/Attra
 
 ***
 ### Connections
-
+Supports [[Stability can rest on disequilibrium]]
+Supports [[Development can be ordered without having a goal]]
+Limits [[Assuming unitary NESS]]
 
 ***
 ##### Metadata

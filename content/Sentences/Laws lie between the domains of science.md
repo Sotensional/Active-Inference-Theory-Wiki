@@ -13,7 +13,7 @@ Dividing the sciences by levels of emergence opens the search for laws that lie 
 
 ***
 ### Connections
-
+Supports [[Theories of systems belong to the information age]]
 
 ***
 ##### Metadata

@@ -15,7 +15,7 @@ Neosynthesis is the programme of joining the interpretive methods of the humanit
 
 ***
 ### Connections
-
+Derivation from [[Neither matter nor mind explains history]]
 
 ***
 ##### Metadata

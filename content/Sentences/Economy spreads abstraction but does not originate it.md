@@ -14,7 +14,9 @@ Higher forms of abstraction first answer the demands of special functions within
 
 ***
 ### Connections
-
+Derivation from [[An elite's abstraction becomes everyone's later]]
+Supports [[Technology comes before economy]]
+Limits [[Coined money trained abstract thought]]
 
 ***
 ##### Metadata

@@ -14,7 +14,8 @@ To make a tool is to place possible events in an object, where they wait to be t
 
 ***
 ### Connections
-
+Supports [[Storing turns time into space]]
+Supports [[Cultural evolution is the externalisation of agency]]
 
 ***
 ##### Metadata

@@ -16,6 +16,7 @@ The internal structure of a system need not correspond point by point to the str
 Derivation from [[Differentiation repeats system formation within systems]]
 Supports [[Closed systems do not represent their environment]]
 Limits [[Good Regulator Theorem]]
+Limits [[Minds and cultures differentiate together]]
 
 ***
 ##### Metadata

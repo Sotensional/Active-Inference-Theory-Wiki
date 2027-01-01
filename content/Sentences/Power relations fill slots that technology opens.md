@@ -15,7 +15,7 @@ Technical conditions and capital open the positions that relations of power occu
 
 ***
 ### Connections
-
+Derivation from [[Global order is a matrix of slots]]
 
 ***
 ##### Metadata

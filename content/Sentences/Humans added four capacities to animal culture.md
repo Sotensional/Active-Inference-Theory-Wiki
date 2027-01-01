@@ -14,7 +14,8 @@ Building on four kinds of [[Terms/Behavior|behaviour]] found among animals, the 
 
 ***
 ### Connections
-
+Derivation from [[Cultural capacity is a range of possible performances]]
+Supports [[Stages of development are degrees of recursion]]
 
 ***
 ##### Metadata

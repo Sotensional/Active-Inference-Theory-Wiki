@@ -14,7 +14,7 @@ The more strictly cultural evolution is studied through models and tests, the mo
 
 ***
 ### Connections
-
+Supports [[Scientific objects mirror their apparatus]]
 
 ***
 ##### Metadata

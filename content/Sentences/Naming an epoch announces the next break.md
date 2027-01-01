@@ -13,7 +13,8 @@ An earlier break in history can be recognised as an epoch only from a differentl
 
 ***
 ### Connections
-
+Derivation from [[A capacity shows only in later abstraction]]
+Supports [[Theories of history project their own time]]
 
 ***
 ##### Metadata

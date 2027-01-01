@@ -14,7 +14,10 @@ Whoever sets a regularity of the environment free also sets free a stable [[Term
 
 ***
 ### Connections
-
+Supports [[Meanings are attractors of cognitive systems]]
+Supports [[Agents are models of their environment]]
+Supports [[Observation shapes the structure of systems]]
+Supports [[Domesticating nature domesticates the body]]
 
 ***
 ##### Metadata

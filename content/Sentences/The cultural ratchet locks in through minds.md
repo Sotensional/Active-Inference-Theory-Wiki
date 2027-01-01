@@ -13,7 +13,8 @@ Technical and economic progress is secured against loss once it has become embod
 
 ***
 ### Connections
-
+Supports [[Evolutionary achievements are practically irreversible]]
+Supports [[Culture accumulates]]
 
 ***
 ##### Metadata

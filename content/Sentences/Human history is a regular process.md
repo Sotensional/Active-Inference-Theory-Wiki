@@ -15,7 +15,7 @@ The sequence of breaks in human history is not accidental but shows a regularity
 
 ***
 ### Connections
-
+Contradicts [[Evolution changes structures without a plan]]
 
 ***
 ##### Metadata

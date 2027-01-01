@@ -14,7 +14,7 @@ Whenever technology presses new regularities out of nature, art runs alongside a
 
 ***
 ### Connections
-
+Supports [[Art history is a progression of abstraction]]
 
 ***
 ##### Metadata

@@ -15,7 +15,8 @@ A stage counts as a civilisational capacity only when a later stage has abstract
 
 ***
 ### Connections
-
+Derivation from [[Stages of development are degrees of recursion]]
+Supports [[Operations gain identity only in hindsight]]
 
 ***
 ##### Metadata

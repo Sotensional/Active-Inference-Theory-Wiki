@@ -14,7 +14,8 @@ The steps needed to make and use a tool show which cognitive, linguistic and soc
 
 ***
 ### Connections
-
+Derivation from [[Cognition coevolves with technology]]
+Limits [[Internal states cannot be verified from outside]]
 
 ***
 ##### Metadata

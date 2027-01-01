@@ -16,7 +16,7 @@ Population, settled [[Terms/Niche|niches]], operation chains, division of labour
 
 ***
 ### Connections
-
+Supports [[Human history is a regular process]]
 
 ***
 ##### Metadata

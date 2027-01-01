@@ -14,7 +14,8 @@ A culture is a stock of performances that exist only while carried out, so its u
 
 ***
 ### Connections
-
+Derivation from [[Cultures are phase spaces of events]]
+Supports [[Communication has no location]]
 
 ***
 ##### Metadata

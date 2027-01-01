@@ -13,7 +13,7 @@ A world relation is the order in which [[Terms/Agent|agents]], culture, technolo
 
 ***
 ### Connections
-
+Supports [[Regimes of expectations characterise cultural groups]]
 
 ***
 ##### Metadata

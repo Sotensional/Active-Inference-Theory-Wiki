@@ -13,7 +13,9 @@ Every formal whole leaves new regularities between its parts, so a theory can co
 
 ***
 ### Connections
-
+Derivation from [[Incompleteness widens mathematics]]
+Supports [[Organisms accept no single largest model]]
+Supports [[Being can be digitised but is not digital]]
 
 ***
 ##### Metadata

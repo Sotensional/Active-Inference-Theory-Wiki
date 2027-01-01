@@ -13,7 +13,8 @@ In a hierarchy of emergent levels the lower elements can exist without the highe
 
 ***
 ### Connections
-
+Supports [[Later stages keep earlier capacities]]
+Limits [[Emergence requires decoupling from lower levels]]
 
 ***
 ##### Metadata

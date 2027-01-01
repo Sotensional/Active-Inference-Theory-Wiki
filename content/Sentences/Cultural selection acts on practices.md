@@ -15,7 +15,8 @@ In cultural evolution it is practices and their organisation that vary and are s
 
 ***
 ### Connections
-
+Derivation from [[Culture is a second system of inheritance]]
+Supports [[Activity systems can be described without their agents]]
 
 ***
 ##### Metadata

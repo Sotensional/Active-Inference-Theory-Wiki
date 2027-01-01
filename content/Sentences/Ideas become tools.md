@@ -13,7 +13,7 @@ Notional tools such as figures, instruments and myths work only within shared me
 
 ***
 ### Connections
-
+Supports [[Institutional facts exist by agreement]]
 
 ***
 ##### Metadata

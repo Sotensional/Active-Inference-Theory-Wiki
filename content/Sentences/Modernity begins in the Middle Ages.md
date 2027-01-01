@@ -14,7 +14,7 @@ Corporations under law, a renewed money economy and composite machines opened th
 
 ***
 ### Connections
-
+Supports [[Metaphases are search spaces, not epochs]]
 
 ***
 ##### Metadata

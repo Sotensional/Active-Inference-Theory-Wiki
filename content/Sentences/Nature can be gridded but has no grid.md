@@ -14,7 +14,8 @@ The grid of measurement radiates from working machines into nature and is not fo
 
 ***
 ### Connections
-
+Derivation from [[Laws of nature emerged with composite machines]]
+Supports [[Reality contains no distinctions]]
 
 ***
 ##### Metadata

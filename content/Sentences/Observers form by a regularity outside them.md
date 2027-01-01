@@ -16,7 +16,9 @@ Not only is knowledge constructed by observing [[Terms/System|systems]]; the way
 
 ***
 ### Connections
-
+Derivation from [[Human history is a regular process]]
+Contradicts [[All order is relative to a system]]
+Supports [[Systems presuppose a continuous reality]]
 
 ***
 ##### Metadata

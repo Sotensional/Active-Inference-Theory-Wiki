@@ -13,7 +13,9 @@ Cultural gains arise not from random mutation of practices but from isolating ex
 
 ***
 ### Connections
-
+Derivation from [[Recursion abstracts, externalises and emulates processes]]
+Limits [[Surplus meaning supplies variation for evolution]]
+Limits [[Rejection drives social evolution]]
 
 ***
 ##### Metadata

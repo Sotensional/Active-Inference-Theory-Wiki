@@ -13,7 +13,9 @@ A [[Terms/State space|phase space]] holds the possible [[Terms/State|states]] of
 
 ***
 ### Connections
-
+Supports [[Historical systems change their space of possibilities]]
+Supports [[Classical free energy principle omits structural change]]
+Supports [[Generativity means access to becoming]]
 
 ***
 ##### Metadata

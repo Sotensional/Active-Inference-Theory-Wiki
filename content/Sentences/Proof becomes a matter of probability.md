@@ -14,7 +14,8 @@ Where computers check more than any human can follow, a result counts as true if
 
 ***
 ### Connections
-
+Derivation from [[Computers put thinking into matter]]
+Supports [[Knowledge is hypothetical in principle]]
 
 ***
 ##### Metadata

@@ -14,7 +14,7 @@ Capacities are ideal limits that real cultures realise only at single points, as
 
 ***
 ### Connections
-
+Derivation from [[Cultural capacity is a range of possible performances]]
 
 ***
 ##### Metadata

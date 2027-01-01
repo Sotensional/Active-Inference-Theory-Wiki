@@ -14,7 +14,9 @@ The view that only a subject can understand may be given up as information [[Ter
 
 ***
 ### Connections
-
+Assumes [[Computers put thinking into matter]]
+Contradicts [[Only minds can supply understanding]]
+Supports [[The observer replaces the subject]]
 
 ***
 ##### Metadata

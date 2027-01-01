@@ -16,7 +16,7 @@ Beyond the resolution of classical science, regularities can be found only by ch
 
 ***
 ### Connections
-
+Supports [[Information emerges from coupled machines]]
 
 ***
 ##### Metadata

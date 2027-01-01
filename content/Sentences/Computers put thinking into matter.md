@@ -15,7 +15,9 @@ A classical machine is bound to properties of nature, whereas a computer carries
 
 ***
 ### Connections
-
+Derivation from [[Process forms can move from bodies to machines]]
+Supports [[Meaning can be processed without understanding]]
+Limits [[Machines lack flexible attention to relevance]]
 
 ***
 ##### Metadata

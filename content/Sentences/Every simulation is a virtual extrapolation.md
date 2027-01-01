@@ -14,7 +14,7 @@ A simulation renders data-based concepts of things at a technically limited reso
 
 ***
 ### Connections
-
+Derivation from [[The virtual combines properties freed from things]]
 
 ***
 ##### Metadata
