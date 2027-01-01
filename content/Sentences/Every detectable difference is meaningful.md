@@ -10,7 +10,7 @@ A [[Terms/Living system|living system]] cannot detect a difference without chang
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 87 · argued · Neural systems process no meaning: "dass das neuronale System nicht Sinn prozessiert, nicht einmal Wahrnehmungen" | [](https://doi.org/10.5771/9783845277288) |
 
 ***
 ### Connections

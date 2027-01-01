@@ -12,6 +12,7 @@ Communication and consciousness are two sides of a single process; neither exist
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 277 · argued · Joint evolution through language: "in dem Sinne koevolutiv entwickeln" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 140 · argued · Conditioning in both directions: "Jedes dieser Systeme bedingt (konditioniert) die Systeme, durch die es konditioniert (bedingt) ist." | [](https://doi.org/10.5771/9783845277288) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 48 · argued · Each needs the other in its environment: "Kein Sozialsystem ohne psychische Systeme in seiner Umwelt; kein psychisches System ohne soziale Systeme in seiner Umwelt." | [](https://doi.org/10.5771/9783845277288) |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 140 · argued · Each is what it is through what it is not: "Psychische und soziale Systeme sind, was sie sind, durch das, was sie nicht sind." | [](https://doi.org/10.5771/9783845277288) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

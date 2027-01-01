@@ -7,6 +7,7 @@ Only observing observes; no one stands behind it who produces it.
 | ------ | ----- | ---------------------------- | ---- |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 250 · argued · "dass nur das Beobachten beobachtet. Beobachten ist herstellerlos." | [](https://doi.org/10.5771/9783845277288) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 255 · argued · The observer as a simplification: "Der Beobachter wäre kein System, sondern eine pragmatische Simplifikation." | [](https://doi.org/10.5771/9783845277288) |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 116 · argued · The system as an occurrence without a subject: "Das System ist subjektloses Geschehen, ermöglicht durch eine Zeit, in der etwas auf etwas folgen kann" | [](https://doi.org/10.5771/9783845277288) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

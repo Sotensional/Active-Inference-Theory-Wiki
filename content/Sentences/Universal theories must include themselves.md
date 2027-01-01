@@ -8,6 +8,7 @@ A theory that claims to cover its whole field has to treat itself as one of its 
 | Luhmann-Lexikon 2005 | "Universaltheorie" | cited (Luhmann, no. 446 in the lexicon, p. 29) · Universality through self-inclusion: "Universalität wird durch den Ausschluß von Selbstexemption erreicht" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "Soziologie" | argued · Sociology occurs within society: "muss S. [Soziologie] sehen, dass sie in der Gesellschaft vorkommt und sich darauf beziehen muss" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "Konstruktivismus, systemtheoretischer" | cited (Luhmann, no. 277 in the lexicon, p. 77) · Every theory is the construction of an observer: "Jede Theorie ist die Konstruktion eines Beobachters, auch die Theorie autopoietischer Systeme" | [](https://d-nb.info/97394272X) |
+| Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 10 · argued · Supertheories reflect their own conditions: "Supertheorien sind damit auf ein gerütteltes Maß an Selbstreferenz angewiesen" | [](https://doi.org/10.5771/9783845277288) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
