@@ -1,7 +1,10 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import TheoryGraph from "./quartz/components/theory-graph/TheoryGraph"
+import { CreatedFromGit } from "./quartz/plugins/created-from-git/createdFromGit"
 
 const config = await loadQuartzConfig()
+// the pages show the day their file was first committed, not the day of the deploy
+config.plugins.transformers.push(CreatedFromGit())
 export default config
 
 // The sentence network: only pages in content/Sentences, coloured by the type of the sentence.
