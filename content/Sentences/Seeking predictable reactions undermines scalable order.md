@@ -15,6 +15,7 @@ In a simulated population, social order breaks down with growing size if [[Terms
 ***
 ### Connections
 Limits [[Observing third parties makes order scalable]]
+Limits [[Mutual predictability lowers joint free energy]]
 Relates [[Sentences/Expected Free Energy|Expected Free Energy]]
 
 ***

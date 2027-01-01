@@ -16,7 +16,6 @@ With writing, deciding what is remembered and what is forgotten moves increasing
 ### Connections
 Assumes [[Memory must forget as well as remember]]
 Relates [[Writing separates understanding from utterance]]
-Relates [[Norms are encoded in agents and environments]]
 Relates [[Collectives remember longer than their members]]
 
 ***

@@ -15,7 +15,6 @@ Emotions are culturally learned concepts with which people interpret their bodil
 
 ***
 ### Connections
-Relates [[Self-observation relies on socially supplied signs]]
 Relates [[Words mean the beliefs they express]]
 
 ***
