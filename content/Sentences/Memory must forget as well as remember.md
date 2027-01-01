@@ -15,7 +15,6 @@ A memory works only if it forgets as well as it remembers.
 ***
 ### Connections
 Derivation from [[Memory is ongoing consistency checking]]
-Relates [[Collectives remember longer than their members]]
 Relates [[Occam's Razor]]
 
 ***

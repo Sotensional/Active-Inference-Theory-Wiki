@@ -17,7 +17,6 @@ Communication media differ in whether they treat the selections of the participa
 ### Connections
 Assumes [[Success media make acceptance probable]]
 Assumes [[Actions are attributed within communication]]
-Relates [[Autonomy depends on attributed control]]
 
 ***
 ##### Metadata

@@ -17,7 +17,6 @@ Observing means using a distinction to indicate one side and not the other.
 
 ***
 ### Connections
-Relates [[A system is its difference from its environment]]
 Relates [[Measurement costs entropy]]
 
 ***

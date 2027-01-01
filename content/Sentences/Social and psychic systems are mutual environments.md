@@ -21,7 +21,6 @@ Social and psychic [[Terms/System|systems]] do not contain each other; each belo
 ***
 ### Connections
 Assumes [[A system is its difference from its environment]]
-Relates [[Markov blankets nest across scales]]
 
 ***
 ##### Metadata

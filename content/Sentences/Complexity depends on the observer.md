@@ -16,7 +16,7 @@ Complexity is not a property of things but exists only for a system that disting
 ### Connections
 Derivation from [[Every statement depends on an observer]]
 Relates [[Systems are less complex than their environment]]
-Relates [[Expected Free Energy]]
+Relates [[Sentences/Expected Free Energy|Expected Free Energy]]
 
 ***
 ##### Metadata

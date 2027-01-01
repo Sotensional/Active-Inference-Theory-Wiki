@@ -17,7 +17,7 @@ Only systems that operate with meaning, that is psychic and social systems, can 
 Assumes [[Observing is distinguishing and indicating]]
 Limits [[Observation shapes the structure of systems]]
 Limits [[Intelligence exists on both sides of boundaries]]
-Relates [[Social systems are observers too]]
+Supports [[Social systems are observers too]]
 
 ***
 ##### Metadata

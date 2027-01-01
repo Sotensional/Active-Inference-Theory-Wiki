@@ -16,7 +16,7 @@ Whether behaviour counts as the action of a system or as its experience of the e
 ### Connections
 Derivation from [[Every statement depends on an observer]]
 Supports [[Media attribute selections to experience or action]]
-Relates [[Autonomy depends on attributed control]]
+Supports [[Autonomy depends on attributed control]]
 Relates [[Causality is judged by observers]]
 
 ***
