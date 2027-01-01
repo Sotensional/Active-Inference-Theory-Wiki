@@ -19,6 +19,7 @@ Derivation from [[A system is its difference from its environment]]
 Supports [[Systems and observers see different environments]]
 Relates [[Norms precede information]]
 Relates [[Assuming a perception-action interface]]
+Supports [[No observation is uniquely correct]]
 
 ***
 ##### Metadata

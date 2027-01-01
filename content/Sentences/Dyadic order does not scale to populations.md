@@ -18,6 +18,7 @@ Order that arises between two [[Terms/Agent|agents]] usually disappears when man
 ***
 ### Connections
 Limits [[Mutual expectations create order in dyads]]
+Supports [[Social norms are collective self-regulation]]
 
 ***
 ##### Metadata

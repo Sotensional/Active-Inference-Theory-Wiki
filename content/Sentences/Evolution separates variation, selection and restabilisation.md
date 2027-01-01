@@ -17,6 +17,7 @@ Evolution consists of variation, selection and restabilisation as three separate
 ### Connections
 Relates [[Learning is slow inference]]
 Relates [[Historical systems change their space of possibilities]]
+Supports [[Natural selection eliminates but does not shape]]
 
 ***
 ##### Metadata
