@@ -13,7 +13,7 @@ If [[Terms/Agent|agents]] model their own and the other’s [[Terms/Behavior|beh
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 173 · cited (Schelling 1960) · A common background still requires recursion: "dass ein gemeinsamer Hintergrund jeglicher Art – also auch ein kultureller gemeinsamer Hintergrund – einen bestimmten Typ von rekursivem Gedankenlesen erfordert" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 
 ***
 ### Connections

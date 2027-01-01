@@ -11,6 +11,7 @@ Social structures, social order and social systems are first of all structures o
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 103 · defined · Structures as expectations about what can follow: "Strukturen sind Erwartungen in Bezug auf die Anschlussfähigkeit von Operationen" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann-Lexikon 2005 | "Struktur" | defined · Structure as instruction for forming expectations: "festgelegte Anweisung für die Bildung von Erwartungen in verschiedenen Situationen" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "Erwartungen" | argued · Mutual imputation creates expectations of expectations: "Die wechselseitige Unterstellung von E. [Erwartungen] begründet E.gs-E. [Erwartungserwartungen]" | [](https://d-nb.info/97394272X) |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 176 · argued · Norms as expectations of expectations: "Jeder erwartete von jedem in der Kulturgruppe, dass er oder sie sich an ihre Konventionen und Normen hielt" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

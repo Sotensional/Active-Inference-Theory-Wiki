@@ -13,7 +13,6 @@ Humans predict and organise their [[Terms/Behavior|behaviour]] mainly by means o
 
 ***
 ### Connections
-Relates [[Social structures are mutual expectations]]
 Relates [[Double contingency depends on expected future states]]
 
 ***

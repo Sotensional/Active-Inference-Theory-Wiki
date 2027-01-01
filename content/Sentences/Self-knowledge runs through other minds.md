@@ -10,7 +10,7 @@ People [[Terms/Inference|infer]] their own mental [[Terms/State|states]] always 
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 132 · argued · Access to one's own decisions comes first: "aus der Zuschreibung einiger ihrer eigenen Entscheidungsprozesse, auf die sie nun von ihrer neuen reflexiven Funktionsschicht aus zugreifen konnten, zu äußeren Ereignissen entstand" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 
 ***
 ### Connections

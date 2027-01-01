@@ -11,7 +11,7 @@ Clearly intelligent systems tend to consist of parts that are themselves intelli
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 50 · argued · Single cells pursue no goals: "Sie sind reizgesteuert, nicht zielgerichtet" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 
 ***
 ### Connections

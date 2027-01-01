@@ -10,7 +10,7 @@ Only observing observes; no one stands behind it who produces it.
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Tomasello 2024 | Die Evolution des Handelns. Von den Eidechsen zum Menschen (übers. von J. Schröder) | p. 206 · argued · The deciding agent cannot be removed: "dass der Entscheidungen treffende Akteur für die bedeutendsten Phänomene der Psychologie nicht beseitigt werden kann, ohne dass diese Phänomene dabei verloren gehen" | [](https://www.suhrkamp.de/ebook/michael-tomasello-die-evolution-des-handelns-t-9783518778838) |
 
 ***
 ### Connections
