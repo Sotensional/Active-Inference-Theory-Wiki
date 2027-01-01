@@ -18,16 +18,14 @@ $$ \dot{x} = f(x,t) + \omega$$
 
 ***
 ### Connections
-Underlying Assumptions: 
-[[Assuming Noise is Gaussian]]
-[[Assuming Noise is additive]]
-[[Assuming Noise is white]]
-[[Assuming stable Systems]]
-[[Assuming systems show NESS]]
-[[Assuming unitary NESS]]
-[[Assuming a differentiable flow function]]
+Assumes [[Assuming Noise is Gaussian]]
+Assumes [[Assuming Noise is additive]]
+Assumes [[Assuming Noise is white]]
+Assumes [[Assuming stable Systems]]
+Assumes [[Assuming systems show NESS]]
+Assumes [[Assuming unitary NESS]]
+Assumes [[Assuming a differentiable flow function]]
 
-Basis for [[Ao Decomposition]]
 ***
 ##### Metadata
 ***

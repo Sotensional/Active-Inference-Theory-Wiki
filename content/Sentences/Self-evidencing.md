@@ -24,8 +24,6 @@ $$
 ### Connections
 Derivation from [[Marginal flow lemma derivation]]
 Relates [[Self-evidencing is existing]]
-
-Is tracked by [[Variational Inference]]
 ***
 ##### Metadata
 ***
