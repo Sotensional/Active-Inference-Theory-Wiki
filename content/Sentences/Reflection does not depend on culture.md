@@ -15,6 +15,8 @@ Because great apes reflect on their own decisions, this ability cannot stem from
 ### Connections
 Derivation from [[Great apes monitor their own decisions]]
 Contradicts [[Self-observation relies on socially supplied signs]]
+Supports [[Minds can observe themselves through their bodies]]
+Limits [[Minds acquire meaning only through socialisation]]
 
 ***
 ##### Metadata

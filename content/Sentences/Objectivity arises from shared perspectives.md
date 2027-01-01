@@ -15,6 +15,7 @@ Humans learn to tell subjective beliefs from objective reality by coordinating d
 ***
 ### Connections
 Assumes [[Coordinating roles requires the other's perspective]]
+Limits [[Shared worlds are socially constructed]]
 Relates [[Subject theory cannot explain intersubjectivity]]
 Relates [[No observation is uniquely correct]]
 

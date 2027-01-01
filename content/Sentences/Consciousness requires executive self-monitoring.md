@@ -16,7 +16,9 @@ Only organisms that attend from an executive level to their own goals, [[Terms/A
 ### Connections
 Assumes [[Executive control regulates one's own action]]
 Limits [[Consciousness is mainly perception]]
+Limits [[Agents do not experience their model parameters]]
 Relates [[Self-consciousness is observed consciousness]]
+Relates [[The free energy principle constrains theories of consciousness]]
 
 ***
 ##### Metadata

@@ -16,6 +16,7 @@ Social norms are collective [[Terms/Expectation|expectations]] through which a g
 ### Connections
 Assumes [[Coordination needs expectations about expectations]]
 Supports [[Cultural groups act as collective agents]]
+Supports [[Persons couple minds and social systems]]
 Relates [[Deontic cues signal what one should do]]
 Relates [[Norms are encoded in agents and environments]]
 

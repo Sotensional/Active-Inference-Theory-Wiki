@@ -15,6 +15,7 @@ Nothing in the environment can be relevant to an organism that has no goals.
 ***
 ### Connections
 Supports [[Norms precede information]]
+Supports [[Meaning is difference that matters for action]]
 Relates [[Stimuli are identified only against expectations]]
 
 ***

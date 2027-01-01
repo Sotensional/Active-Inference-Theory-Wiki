@@ -17,6 +17,7 @@
 Assumes [[Relevance presupposes goals]]
 Limits [[Language captures attention]]
 Relates [[Culture is learned through regimes of attention]]
+Relates [[Attention allocates thermodynamic free energy]]
 
 ***
 ##### Metadata

@@ -15,6 +15,7 @@ In shared [[Terms/Agency|agencies]], a person acts at the same time as an indivi
 ### Connections
 Derivation from [[Shared agencies are socially constituted feedback systems]]
 Assumes [[Individuals can always leave shared agencies]]
+Limits [[Persons are forms, not systems]]
 Relates [[Observers construct the unity of persons]]
 
 ***

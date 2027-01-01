@@ -18,6 +18,7 @@ Contradicts [[Shared models dissolve mutual modelling regress]]
 Supports [[Social structures are mutual expectations]]
 Supports [[Expectations of others guide human behaviour]]
 Relates [[Double contingency depends on expected future states]]
+Relates [[Coordinating agents model each other's models]]
 
 ***
 ##### Metadata

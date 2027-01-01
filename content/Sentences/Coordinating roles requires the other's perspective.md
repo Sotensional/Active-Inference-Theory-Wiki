@@ -14,6 +14,7 @@ To coordinate their roles, partners have to understand the role and the perspect
 
 ***
 ### Connections
+Supports [[Coordinating agents model each other's models]]
 Limits [[Sociality does not rest on analysing others]]
 Relates [[Belief sharing pools complementary perspectives]]
 

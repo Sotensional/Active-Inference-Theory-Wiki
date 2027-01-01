@@ -18,6 +18,8 @@ Single-celled organisms are driven by stimuli and pursue no goals of their own, 
 Assumes [[Agency is goal-directed feedback control]]
 Limits [[Intelligences are composed of intelligences]]
 Limits [[Active Inference in Biology]]
+Limits [[All living systems create meaning]]
+Relates [[Bodies process differences without distinguishing them]]
 
 ***
 ##### Metadata

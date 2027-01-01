@@ -16,6 +16,7 @@ Money, marriages and offices have power only because a group jointly grants them
 ### Connections
 Derivation from [[Norms bind by agreement, not authority]]
 Supports [[Reasons cannot ground validity]]
+Supports [[Shared worlds are socially constructed]]
 Relates [[Success media make acceptance probable]]
 
 ***

@@ -17,6 +17,7 @@ Individuals who pursue a shared goal and hold each other to it form a shared [[T
 Assumes [[Agency is goal-directed feedback control]]
 Supports [[Groups with Markov blankets can be agents]]
 Relates [[Shared expectations belong to no single agent]]
+Relates [[Shared intentionality needs shared anticipated content]]
 
 ***
 ##### Metadata

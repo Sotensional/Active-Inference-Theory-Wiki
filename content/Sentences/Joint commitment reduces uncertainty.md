@@ -16,6 +16,7 @@ By committing themselves together to a goal, partners reduce the risk that one o
 ### Connections
 Supports [[Shared agencies are socially constituted feedback systems]]
 Supports [[Cooperation can follow from surprise minimisation]]
+Supports [[Mutual predictability lowers joint free energy]]
 Relates [[Double contingency is the problem of order]]
 
 ***

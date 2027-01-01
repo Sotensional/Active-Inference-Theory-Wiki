@@ -17,6 +17,7 @@ Natural selection removes individuals that cannot cope with their environment bu
 Supports [[Autopoietic systems are always adapted]]
 Limits [[Evolution is self-selection, not environmental selection]]
 Relates [[Behaviour can lead genetic evolution]]
+Relates [[Environments select which meanings last]]
 
 ***
 ##### Metadata

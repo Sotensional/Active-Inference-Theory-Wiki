@@ -14,6 +14,7 @@ An explanation of [[Terms/Behavior|behaviour]] that leaves out the individual th
 ***
 ### Connections
 Assumes [[Agency is goal-directed feedback control]]
+Contradicts [[Observing has no author]]
 Supports [[Genesis of social systems depends on agents]]
 Limits [[Activity systems can be described without their agents]]
 Limits [[Actions are attributed within communication]]
