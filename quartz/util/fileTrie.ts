@@ -1,9 +1,10 @@
-import { ContentDetails } from "../plugins/emitters/contentIndex"
+import type { ContentDetails } from "../plugins/types"
 import { FullSlug, joinSegments } from "./path"
 
 interface FileTrieData {
   slug: string
   title: string
+  filePath: string
 }
 
 export class FileTrieNode<T extends FileTrieData = ContentDetails> {
@@ -11,6 +12,11 @@ export class FileTrieNode<T extends FileTrieData = ContentDetails> {
   children: Array<FileTrieNode<T>>
 
   private slugSegments: string[]
+  // prefer showing the file path segment over the slug segment
+  // so that folders that dont have index files can be shown as is
+  // without dashes in the slug
+  private fileSegmentHint?: string
+  private displayNameOverride?: string
   data: T | null
 
   constructor(segments: string[], data?: T) {
@@ -18,10 +24,18 @@ export class FileTrieNode<T extends FileTrieData = ContentDetails> {
     this.slugSegments = segments
     this.data = data ?? null
     this.isFolder = false
+    this.displayNameOverride = undefined
   }
 
   get displayName(): string {
-    return this.data?.title ?? this.slugSegment ?? ""
+    const nonIndexTitle = this.data?.title === "index" ? undefined : this.data?.title
+    return (
+      this.displayNameOverride ?? nonIndexTitle ?? this.fileSegmentHint ?? this.slugSegment ?? ""
+    )
+  }
+
+  set displayName(name: string) {
+    this.displayNameOverride = name
   }
 
   get slug(): FullSlug {
@@ -55,7 +69,12 @@ export class FileTrieNode<T extends FileTrieData = ContentDetails> {
     if (path.length === 1) {
       // base case, we are at the end of the path
       if (segment === "index") {
-        this.data ??= file
+        // Last-insert-wins on collision. Matches the emitter's last-write-wins
+        // semantics at plugins/emitters/helpers.ts so the trie's data and the
+        // file on disk agree on which source file "owns" a colliding slug.
+        // Collision detection happens upstream in build.ts; this assignment is
+        // the fallback for any duplicates that still reach the trie.
+        this.data = file
       } else {
         this.makeChild(path, file)
       }
@@ -63,13 +82,47 @@ export class FileTrieNode<T extends FileTrieData = ContentDetails> {
       // recursive case, we are not at the end of the path
       const child =
         this.children.find((c) => c.slugSegment === segment) ?? this.makeChild(path, undefined)
+
+      const fileParts = file.filePath.split("/")
+      child.fileSegmentHint = fileParts.at(-path.length)
       child.insert(path.slice(1), file)
     }
   }
 
   // Add new file to trie
-  add(file: T) {
-    this.insert(file.slug.split("/"), file)
+  /**
+   * Add a page at `position` (its slug by default). The build passes the page's slugified file
+   * path, so a note with a permalink stays in its folder for navigation (explorer, folder pages,
+   * breadcrumbs) while `data.slug` — what links point at — is its permalink.
+   */
+  add(file: T, position: string = file.slug) {
+    this.insert(position.split("/"), file)
+  }
+
+  findNode(path: string[]): FileTrieNode<T> | undefined {
+    if (path.length === 0 || (path.length === 1 && path[0] === "index")) {
+      return this
+    }
+
+    return this.children.find((c) => c.slugSegment === path[0])?.findNode(path.slice(1))
+  }
+
+  ancestryChain(path: string[]): Array<FileTrieNode<T>> | undefined {
+    if (path.length === 0 || (path.length === 1 && path[0] === "index")) {
+      return [this]
+    }
+
+    const child = this.children.find((c) => c.slugSegment === path[0])
+    if (!child) {
+      return undefined
+    }
+
+    const childPath = child.ancestryChain(path.slice(1))
+    if (!childPath) {
+      return undefined
+    }
+
+    return [this, ...childPath]
   }
 
   /**

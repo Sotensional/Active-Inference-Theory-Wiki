@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# Only what differs from quartz.config.default.yaml, so that `npx quartz upgrade` can keep
+# updating the defaults. The graph is configured in quartz.ts.
+extends: default
+configuration:
+  pageTitle: Active Inference Theory Wiki
+  baseUrl: sotensional.github.io/Active-Inference-Theory-Wiki
+  theme:
+    colors:
+      lightMode:
+        gray: "#b8b8b8"
+        tertiary: "#84a59d"
+      darkMode:
+        gray: "#646464"
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      defaultDateType: created
+      priority:
+        - frontmatter
+        - filesystem
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    options:
+      # as in Quartz 4: a single line break inside a paragraph is a space, not a <br>
+      strictLineBreaks: true
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/comments"
+    enabled: true
+    options:
+      provider: giscus
+      options:
+        repo: sotensional/Active-Inference-Theory-Wiki
+        repoId: R_kgDOOGsX-w
+        category: Announcements
+        categoryId: DIC_kwDOOGsX-84Cn08l
+  # no custom domain: the site is served from a path on github.io
+  - source: "@quartz-community/cname"
+    enabled: false
+  # replaced by quartz/components/theory-graph, see quartz.ts
+  - source: "@quartz-community/graph"
+    enabled: false
+  # new or moved in the Quartz 5 defaults, not part of this site's layout
+  - source: "@quartz-community/table-of-contents"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/short-permalinks"
+    enabled: false
+layout:
+  byPageType:
+    folder:
+      exclude:
+        - tag-list
+    tag:
+      exclude:
+        - tag-list
