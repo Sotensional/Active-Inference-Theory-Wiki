@@ -1,0 +1,27 @@
+An environment exists only as the environment of a system; the system is the condition of its environment, not the other way round.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann-Lexikon 2005 | "System, autopoietisches" | argued · The system is the condition of the environment: "Umwelt ist nicht Voraussetzung von System, sondern System ist Voraussetzung von Umwelt" | [](https://d-nb.info/97394272X) |
+| Luhmann-Lexikon 2005 | "Umwelt" | defined · No environment in itself: "immer nur in Bezug auf etwas, z.B. ein System" | [](https://d-nb.info/97394272X) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann-Lexikon 2005 | "System, autopoietisches" | argued · Every system needs its environment in order to exist: "dass jedes System seiner Umwelt als seiner Existenzbedingung bedarf" | [](https://d-nb.info/97394272X) |
+
+***
+### Connections
+Derivation from [[A system is its difference from its environment]]
+Supports [[Systems and observers see different environments]]
+Relates [[Norms precede information]]
+Relates [[Assuming a perception-action interface]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Derivation
