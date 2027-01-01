@@ -18,6 +18,8 @@ plugins:
       defaultDateType: created
       priority:
         - frontmatter
+        # the date of the last change; the creation date is set in quartz.ts
+        - git
         - filesystem
   - source: "@quartz-community/obsidian-flavored-markdown"
     options:
