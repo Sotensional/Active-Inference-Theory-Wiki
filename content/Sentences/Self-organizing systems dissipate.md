@@ -13,7 +13,7 @@
 
 ***
 ### Connections
-Following [[Second law of Thermodynamics]]
+Derivation from [[Second law of Thermodynamics]]
 
 ***
 ##### Metadata

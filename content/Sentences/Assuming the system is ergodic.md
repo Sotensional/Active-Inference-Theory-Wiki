@@ -13,10 +13,11 @@ The [[System]] is ergodic, which means that [[State|state]] and time averages co
 | ------ | ----- | ---------------------------- | ---- |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 30 · argued, for most systems the principle is meant for · "the ergodicity assumption does not hold" | [](http://arxiv.org/abs/2108.13343) |
 | Millidge et al. 2021 | A Mathematical Walkthrough and Discussion of the Free Energy Principle | p. 34 · argued · "Most interesting systems which self-organize are, almost tautologically, non-ergodic" | [](http://arxiv.org/abs/2108.13343) |
+| Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 217 · argued · For societies: evolution cannot return to earlier states: "der Punkt sind, in dem die Evolution praktisch irreversibel wird" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
 
 ***
 ### Connections
-[[Systems exists]]
+Relates [[Systems exists]]
 
 ***
 ##### Metadata

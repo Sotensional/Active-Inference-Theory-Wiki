@@ -1,0 +1,24 @@
+Time can be observed only by distinguishing before and after.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 208 · argued · "Man kann Zeit eigentlich nur sehen, wenn man Vorher und Nachher unterscheiden kann" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Derivation from [[Observing is distinguishing and indicating]]
+Relates [[Planning needs temporally deep generative models]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Regular

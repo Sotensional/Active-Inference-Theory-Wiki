@@ -19,6 +19,7 @@ $p(x,t)$: density over the states $x$ at time $t$, from any initial state; $p^*$
 | ------ | ----- | ---------------------------- | ---- |
 | McMillen & Levin 2024 | Collective intelligence: A unifying concept for integrating biology across scales and substrates | p. 8 · empirical (review) · Flatworms grow heads of other species: "visiting attractors in morphospace normally reserved for other genetic lineages" | [](https://doi.org/10.1038/s42003-024-06037-4) |
 | McMillen & Levin 2024 | Collective intelligence: A unifying concept for integrating biology across scales and substrates | p. 8 · empirical (review) · Two stable outcomes from the same animal: "fragments (even from the same parent worm) will form 1-head and 2-head forms at a set frequency" | [](https://doi.org/10.1038/s42003-024-06037-4) |
+| Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 260 · defined · For societies: one basis of stability can replace another: "Austausch eines Stabilitätssystems gegen ein anderes" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
 
 ***
 ### Connections
