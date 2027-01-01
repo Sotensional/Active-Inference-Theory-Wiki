@@ -9,7 +9,7 @@ New knowledge arises through variation, selection and stabilisation, a process t
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 120 · argued · "Die Selektion des Wissens beruht im Wesentlichen gerade auf der Antizipation der Auswirkungen dieses Wissens." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

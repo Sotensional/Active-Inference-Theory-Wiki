@@ -10,7 +10,7 @@ In modern society, a single social evolution increasingly gives way to separate 
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 628 · argued · All fields change at the same time and in the same way: "Da also nicht reine Subjekte, sondern Aktanten sozial synthetisiert sind, drücken sich die fundamentalen Transformationen in der Veränderung aller medialen, technischen, subjektfigurativen, metaphysischen, kognitiven und sozialorganisatorischen Bereichen gleichzeitig und gleichartig aus." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

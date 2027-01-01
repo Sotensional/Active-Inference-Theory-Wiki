@@ -11,7 +11,7 @@ Structural complexity is a by-product of autopoiesis and does not arise because 
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 619 · derived · Higher capacity absorbs more contingency: "jede höhere Kardinalität bedeutet ein qualitativ höheres Niveau der latenten 'Fitness' kultureller Einheiten im Sinne der höheren Absorptionsfähigkeit von Kontingenz" | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

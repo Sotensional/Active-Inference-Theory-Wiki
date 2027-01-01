@@ -11,6 +11,7 @@ An observer is a real system within the world it observes, so observing takes pl
 | Luhmann-Lexikon 2005 | "Beobachtung" | argued · Observing is a real process: "selbst ist dennoch real, ein zweifellos empirischer Vorgang" | [](https://d-nb.info/97394272X) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 139 · argued · Holds for science too: "dass auch der wissenschaftlich orientierte Beobachter in das Sinnspiel untrennbar eingestrickt ist" | [](https://doi.org/10.5771/9783845277288) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 248 · argued · Measuring in quantum physics: "sondern daran beteiligt, die Welt, die er beschreibt, zu erzeugen: durch die Operation des Messens" | [](https://doi.org/10.5771/9783845277288) |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 213 · argued · Referring to objects is itself an objective relation: "Der Bezug auf Objektivität ist entsprechend auf dieselbe Weise objektiv wie die Strukturen, die diese Bezüge ermöglichen und erzeugen." | [](https://doi.org/10.5771/9783748906582) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

@@ -12,7 +12,7 @@ Evolution explains how structures change without being planned; planning is only
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 35 · assumed · History is assumed to follow universal principles of development: "Zum anderen muss heuristisch angenommen werden, dass die Folge von epochalen Zäsuren der Menschheitsgeschichte nicht zufällig oder kontingent ist, sondern eine Regularität aufweist und universalen Entwicklungsprinzipien folgt." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

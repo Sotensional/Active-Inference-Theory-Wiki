@@ -10,7 +10,7 @@ A world exists only for [[Terms/System|systems]] that can grasp themselves as a 
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 278 · cited (Whitehead) · A culture as a whole relates to the world: "Der Nexus ist also die vorherrschende, kollektivübergreifende Form des Weltverhältnisses, das die lokalen Weltverhältnisse der differenzierten, operativ in Reihe geschalteten und eine globale Ordnung bildenden Subschichten und Aktantenmilieus integriert." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections
