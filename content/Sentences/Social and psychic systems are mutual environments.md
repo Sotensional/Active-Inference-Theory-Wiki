@@ -11,6 +11,8 @@ Social and psychic [[Terms/System|systems]] do not contain each other; each belo
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 257 · argued · Human beings belong to the environment of social systems: "der Mensch im Sinne eines biologisch und psychologisch individualisierten Lebewesens nicht zum sozialen System, sondern zur Umwelt des sozialen Systems gehört" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 257 · argued · Radical individualism in the environment: "einen radikalen Individualismus in der Umwelt des Systems zu denken" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 60 · defined · Human beings as environment of society: "der Mensch gehört zur Umwelt der Gesellschaft" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
+| Luhmann-Lexikon 2005 | "System, psychisches" | argued · Psychic systems are not part of other systems: "kann nicht Bestandteil eines anderen sinnfrei operierenden oder sinnbeanspruchenden S.s [Systems] sein" | [](https://d-nb.info/97394272X) |
+| Luhmann-Lexikon 2005 | "Evolution von Wissen" | argued · Scientists are environment of science: "Für das soziale System Wissenschaft sind die Wissenschaftler Umwelt" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
@@ -19,7 +21,6 @@ Social and psychic [[Terms/System|systems]] do not contain each other; each belo
 ***
 ### Connections
 Assumes [[A system is its difference from its environment]]
-Relates [[Markov blankets nest across scales]]
 
 ***
 ##### Metadata

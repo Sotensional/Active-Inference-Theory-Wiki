@@ -8,6 +8,7 @@ A system exists only in its current operation, and its structures are real only 
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 329 · derived · "Nur dann, wenn Strukturen benutzt werden, gibt es sie" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 328 · argued · Systems exist in the present: "Systeme bestehen immer nur in der Gegenwart ihres momentanen realen Operierens" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 109 · argued · Structures and operations need each other: "Die Strukturen sind auf Operationen angewiesen, weil die Operationen auf Strukturen angewiesen sind" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann-Lexikon 2005 | "Struktur" | defined · Actualised from moment to moment: "eine von Augenblick zu Augenblick durch autopoietische Systeme zu aktualisierende" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

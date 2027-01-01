@@ -1,0 +1,27 @@
+Different observations are possible at the same time, and none of them can claim to be the only correct one.
+***
+### Evidence
+##### Supporting
+
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+| Luhmann-Lexikon 2005 | "Beobachter" | argued · No uniquely correct observer: "es kann keinen richtig oder einzig richtig beobachtenden B. [Beobachter] geben" | [](https://d-nb.info/97394272X) |
+| Luhmann-Lexikon 2005 | "Polykontexturalität" | defined · Equal and simultaneous observations: "die formal gleiche und faktisch gleichzeitige Möglichkeit verschiedener Beobachtungen" | [](https://d-nb.info/97394272X) |
+##### Counter
+| Handle | Title | Summary of relevant evidence | Link |
+| ------ | ----- | ---------------------------- | ---- |
+|        |       |                              |      |
+
+***
+### Connections
+Derivation from [[Second-order observation makes the world contingent]]
+Supports [[Modern society lacks a binding description]]
+Relates [[Markov blankets are model-relative]]
+Relates [[Belief sharing pools complementary perspectives]]
+
+***
+##### Metadata
+***
+#Sentence
+
+#Derivation

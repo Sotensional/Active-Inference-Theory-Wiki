@@ -7,6 +7,8 @@ An [[Terms/Autopoiesis|autopoietic]] [[Terms/System|system]] is a network of pro
 | ------ | ----- | ---------------------------- | ---- |
 | Di Paolo et al. 2022 | Laying down a forking path: Tensions between enaction and the free energy principle | p. 5 · cited (Maturana & Varela 1980) · "(self-production) the operation of the processes in the network regenerates the set of relations between processes in the network; and (2) (self-distinction) the network emerges as a distinct topological unity" | [](https://doi.org/10.33735/phimisci.2022.9187) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 110 · defined · Operations from the own network: "dass ein autopoietisches System die Operationen, die es benötigt, um Operationen zu erzeugen, durch das Netzwerk der eigenen Operationen erzeugt" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann-Lexikon 2005 | "System, autopoietisches" | cited (Luhmann, no. 032 in the lexicon, p. 56) · Elements produced by elements: "die Elemente aus denen sie bestehen, durch die Elemente, aus denen sie bestehen, selbst produzieren und reproduzieren" | [](https://d-nb.info/97394272X) |
+| Luhmann-Lexikon 2005 | "Operation" | argued · Operations produce the system: "O.en [Operationen] sind Systemproduzenten" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

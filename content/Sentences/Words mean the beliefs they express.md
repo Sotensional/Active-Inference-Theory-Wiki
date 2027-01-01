@@ -10,7 +10,7 @@ The meaning of a word corresponds to the [[Terms/Belief|beliefs]] it expresses, 
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Luhmann-Lexikon 2005 | "System, soziales" | argued · What is said cannot be reduced to what is thought: "das Kommunizierte nicht auf das Gedachte und das Gedachte nicht auf das Kommunizierte reduzierbar ist" | [](https://d-nb.info/97394272X) |
 
 ***
 ### Connections

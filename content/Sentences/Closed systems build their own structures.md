@@ -9,7 +9,7 @@ The structures of an operationally closed system are built up only by its own op
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Luhmann-Lexikon 2005 | "Programme" | argued · Programmes need not come from the system itself: "die P. [Programme] dazu aber nicht unbedingt selbst erzeugen" | [](https://d-nb.info/97394272X) |
 
 ***
 ### Connections
