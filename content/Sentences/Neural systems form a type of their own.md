@@ -17,6 +17,7 @@ Neural systems are neither machines nor organisms, neither social nor psychic sy
 Derivation from [[Each system rests on one operation type]]
 Relates [[Consciousness is mainly perception]]
 Relates [[Structural coupling irritates without determining states]]
+Supports [[Agents do not experience their model parameters]]
 
 ***
 ##### Metadata

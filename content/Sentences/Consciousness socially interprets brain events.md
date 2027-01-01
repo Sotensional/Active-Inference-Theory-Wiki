@@ -15,6 +15,7 @@ What is called consciousness is a social interpretation of events in the brain.
 ### Connections
 Supports [[Self-observation relies on socially supplied signs]]
 Supports [[Emotions are concepts that interpret affect]]
+Supports [[Communication and consciousness are co-produced]]
 
 ***
 ##### Metadata

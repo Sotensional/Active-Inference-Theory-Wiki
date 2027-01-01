@@ -18,6 +18,7 @@ Derivation from [[Classical information exists only on boundaries]]
 Supports [[Markov blankets nest across scales]]
 Relates [[Internal complexity opens a more complex environment]]
 Relates [[Attention allocates thermodynamic free energy]]
+Supports [[Intelligences are composed of intelligences]]
 
 ***
 ##### Metadata

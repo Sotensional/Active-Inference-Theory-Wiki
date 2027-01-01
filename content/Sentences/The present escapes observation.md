@@ -17,6 +17,7 @@ An observer cannot reach the present, because an event can be observed only thro
 Relates [[Only the present allows action]]
 Supports [[Second-order observation takes time]]
 Relates [[Experience has temporal thickness]]
+Derivation from [[Meaning is a model made in hindsight]]
 
 ***
 ##### Metadata

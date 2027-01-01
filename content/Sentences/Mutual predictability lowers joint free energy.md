@@ -16,6 +16,7 @@ When [[Terms/Agent|agents]] become predictable to each other, the [[Terms/Free E
 Assumes [[Variational free energy is extensive]]
 Supports [[Mutual expectations create order in dyads]]
 Relates [[Mutual predictability indicates operational closure]]
+Supports [[Coupled active inference yields generalised synchrony]]
 
 ***
 ##### Metadata

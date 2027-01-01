@@ -18,6 +18,7 @@ Limits [[Friston blankets are real system boundaries]]
 Supports [[Markov blankets are not operational closure]]
 Supports [[Markov blankets need not be spatial]]
 Assumes [[Operations must connect to further operations]]
+Derivation from [[A system is its difference from its environment]]
 
 ***
 ##### Metadata

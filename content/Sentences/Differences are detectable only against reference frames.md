@@ -19,6 +19,7 @@ Relates [[Every beginning presupposes a distinction]]
 Supports [[Stimuli are identified only against expectations]]
 Relates [[Observing is distinguishing and indicating]]
 Supports [[Meaning is difference that matters for action]]
+Supports [[Objects are repeatable indications, not things]]
 
 ***
 ##### Metadata

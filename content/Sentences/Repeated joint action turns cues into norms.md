@@ -17,6 +17,7 @@ Ordinary features of the environment become normative cues because many [[Terms/
 ### Connections
 Relates [[Deontic cues signal what one should do]]
 Relates [[Shared culture cannot explain emerging order]]
+Supports [[Shared protentions emerge in collective self-organisation]]
 
 ***
 ##### Metadata

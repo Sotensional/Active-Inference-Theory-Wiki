@@ -16,6 +16,7 @@ The experience of extended objects is a flow of anticipations that are fulfilled
 Derivation from [[Protention is implicit anticipation]]
 Supports [[Stimuli are identified only against expectations]]
 Relates [[Information measures deviation from expectation]]
+Relates [[Normative expectations persist, cognitive ones adapt]]
 
 ***
 ##### Metadata

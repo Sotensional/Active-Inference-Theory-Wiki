@@ -18,6 +18,7 @@ Derivation from [[Meaning is difference that matters for action]]
 Limits [[Irritation is not yet information]]
 Supports [[Repeated information no longer informs]]
 Relates [[Observation shapes the structure of systems]]
+Assumes [[Every reference frame costs energy]]
 
 ***
 ##### Metadata

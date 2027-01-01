@@ -16,6 +16,7 @@ In the quantum formulation, [[Terms/Variational Free Energy|variational free ene
 Assumes [[Classical information exists only on boundaries]]
 Reformulates [[Variational Inference]]
 Relates [[Free energy measures frustrated anticipation]]
+Supports [[Zero free energy would dissolve the system]]
 
 ***
 ##### Metadata

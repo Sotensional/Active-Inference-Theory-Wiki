@@ -20,6 +20,7 @@ $$
 ### Connections
 Relates [[Self-evidencing is existing]]
 Relates [[Self-evidencing underwrites self-organisation]]
+Supports [[All living systems create meaning]]
 ***
 ##### Metadata
 ***

@@ -17,6 +17,7 @@ Social systems connect events selectively but do not know the meaning that they 
 Limits [[Social systems are observers too]]
 Derivation from [[Only psychic systems experience meaning]]
 Limits [[Groups with Markov blankets can be agents]]
+Limits [[Communication unites three selections]]
 
 ***
 ##### Metadata

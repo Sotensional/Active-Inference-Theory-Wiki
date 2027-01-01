@@ -19,6 +19,7 @@ An operationally closed system cannot use its own operations to make contact wit
 Derivation from [[Operational closure is mutual enabling of processes]]
 Limits [[Assuming a perception-action interface]]
 Supports [[Markov blankets are not operational closure]]
+Supports [[Consciousness separates itself from an outside]]
 
 ***
 ##### Metadata
