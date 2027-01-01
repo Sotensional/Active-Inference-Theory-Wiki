@@ -6,6 +6,7 @@ Each success medium refers to a point at which bodies can disturb communication,
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 171 · argued · "dass die Kommunikationsmedien offensichtlich spezialisierte Referenzen auf Körperlichkeit haben" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
+| Luhmann-Lexikon 2005 | "Kommunikationsmedien, symbolisch generalisierte" | argued · Symbiotic mechanisms: "wird auch über zugehörige symbiotischen Mechanismen wirksam" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

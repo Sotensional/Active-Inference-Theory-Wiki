@@ -6,6 +6,8 @@ If operations are applied again and again to their own results, stable forms eme
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 90 · cited (mathematics) · Eigenvalues: "dass die Anwendung von Operationen auf das Resultat der Operationen letztlich eine stabile Form ergibt" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
+| Luhmann-Lexikon 2005 | "Eigenwert" | argued · Eigenvalues from recursive observing: "entsteht durch Kopplungen rekursiven (Rekursivität) Beobachtens" | [](https://d-nb.info/97394272X) |
+| Luhmann-Lexikon 2005 | "Rekursivität" | defined · Results become the basis of further operations: "werden die Ergebnisse vorhergehender zur Grundlage von sich anschließenden Operationen" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

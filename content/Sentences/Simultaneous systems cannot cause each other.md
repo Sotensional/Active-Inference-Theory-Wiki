@@ -9,6 +9,7 @@
 | Fuchs o. J. | Die konditionierte Koproduktion von Kommunikation und Bewußtsein | PDF p. 10 · argued · "tradierte Modelle der Kausalität, die vom Beobachter abstrahieren, der Kausalitäten attribuiert, nicht geeignet sind, die Rolle von Bewußtsein für Kommunikation zu präzisieren" | [](https://www.fen.ch/texte/gast_fuchs_mensch.pdf) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 201 · derived · Not reachable and not causable: "Wenn etwas gleichzeitig ist, können wir es operativ nicht erreichen" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 199 · assumed · Simultaneity of all events: "Alles, was geschieht, geschieht gleichzeitig" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann-Lexikon 2005 | "Zeit" | argued · Everything happens simultaneously: "alles, was geschieht, geschieht gleichzeitig" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

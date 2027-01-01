@@ -12,7 +12,7 @@ $$ \frac{\partial f(x,t)}{\partial t} = 0 $$
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Luhmann-Lexikon 2005 | "System" | argued · Autopoietic systems change their own structure continually: "die Menge seiner Elemente und seine Struktur laufend durch das S. [System] selbst erzeugten Änderungen unterworfen" | [](https://d-nb.info/97394272X) |
 
 ***
 ### Connections

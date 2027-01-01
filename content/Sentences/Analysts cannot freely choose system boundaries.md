@@ -6,6 +6,7 @@ An observer is not free to combine arbitrary units into a system, because system
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 61 · derived · "dass es dem Analytiker nicht schlechthin freistehen kann, welche Einheiten er unter dem Systembegriff zusammenfasst" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann-Lexikon 2005 | "System" | argued · Observers must take up existing observations: "kann also nicht mit beliebigen S.-Umwelt-Unterscheidungen [System-Umwelt-Unterscheidungen] operieren" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

@@ -7,6 +7,7 @@ Information is an event that changes the state of a system once; repeated, it ha
 | ------ | ----- | ---------------------------- | ---- |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 128 · derived · "wird die Selektion wiederholt, enthält sie keine Information mehr" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 69 · defined · Information changes the state of a system: "wenn ein System daraufhin den eigenen Zustand ändert" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
+| Luhmann-Lexikon 2005 | "Information" | argued · Repetition is no information: "die wiederholt wird, ist keine I. [Information] mehr" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

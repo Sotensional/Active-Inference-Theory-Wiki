@@ -6,6 +6,7 @@ Evolution consists of variation, selection and restabilisation as three separate
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
 | Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 189 · defined · "Variation, Selektion und Restabilisierung" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
+| Luhmann-Lexikon 2005 | "Evolution" | defined · Three evolutionary mechanisms: "wahrnehmen (Variation), diese das System zu Strukturänderungen veranlassen (Selektion), die sich bewähren können (Stabilisierung)" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

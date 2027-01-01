@@ -11,6 +11,8 @@ Social systems consist of communications, not of activities or persons.
 | Luhmann 2008 | Einführung in die Systemtheorie (Vorlesung 1991/92, hrsg. von D. Baecker, 4. Aufl.) | p. 79 · argued · Action, unlike communication, needs no others: "Handlung gibt es auch dann, wenn niemand zuschaut" | [](https://www.carl-auer.de/einfuhrung-in-die-systemtheorie) |
 | Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 58 · defined · Nothing but communication: "das aus nichts anderem besteht als aus Kommunikation" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
 | Luhmann 2005 | Einführung in die Theorie der Gesellschaft (Vorlesung 1992/93, hrsg. von D. Baecker) | p. 90 · argued · Reproduced in a network of like operations: "in einem Netzwerk von anderen Operationen der gleichen Art reproduziert werden" | [](https://www.carl-auer.de/einfuhrung-in-die-theorie-der-gesellschaft) |
+| Luhmann-Lexikon 2005 | "System, soziales" | defined · Communication as elementary unit: "Kommunikation ist die elementare Einheit der Selbstkonstitution s.r S.e [sozialer Systeme]" | [](https://d-nb.info/97394272X) |
+| Luhmann-Lexikon 2005 | "Gesellschaft" | defined · Not human beings: "aus je füreinander erreichten, weil erreichbaren Kommunikationen und nicht aus Menschen" | [](https://d-nb.info/97394272X) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

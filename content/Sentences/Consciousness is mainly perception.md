@@ -10,7 +10,7 @@ The main achievement of consciousness is perception; thinking is a special achie
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Luhmann-Lexikon 2005 | "System, psychisches" | defined · Thoughts as the elements of the psychic system: "Die Elemente des p.n S.s [psychischen Systems] sind Gedanken" | [](https://d-nb.info/97394272X) |
 
 ***
 ### Connections

@@ -9,7 +9,7 @@ Once all human experience and action can reach each other through communication,
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Luhmann-Lexikon 2005 | "System, soziales" | argued · Several societies at the same time: "immer nur gleichzeitig eine Mehrheit s.r S.e. [sozialer Systeme], d.h. von Gesellschaften und in Gesellschaften" | [](https://d-nb.info/97394272X) |
 
 ***
 ### Connections
