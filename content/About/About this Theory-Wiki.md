@@ -13,5 +13,8 @@ As with the custom connections, the current graph view does not support filterin
 #### Community 
 In the third layer the interaction and work is organized. Here changes, additions, restructurings are concerted. A changelog for major revisions and on a sentence basis are planed. 
 Also: Tutorials, Intros, About Texts etc.
+
+A [[Dossier 0 - Übersicht|dossier on the sentence network]] (in German, with an [[Dossier 8 - English Summary|English summary]]) reviews all sentences as of January 2027. It describes groups and patterns and lists open questions, contradictions, gaps and diverging definitions as tasks.
+
 #### The hidden States
 Behind the scenes. Templates, Tasks etc.
