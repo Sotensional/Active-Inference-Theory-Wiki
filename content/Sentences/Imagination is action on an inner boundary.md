@@ -16,7 +16,6 @@ Imagining means acting on an internal boundary whose content is fed back to [[Te
 Assumes [[Assuming imagination uses perceptual reference frames]]
 Relates [[Language separates fiction from reality]]
 Relates [[Perception-Action Loop]]
-Relates [[Planning works without imagination]]
 
 ***
 ##### Metadata

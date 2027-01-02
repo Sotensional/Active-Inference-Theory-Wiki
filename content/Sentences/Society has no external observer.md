@@ -12,7 +12,7 @@ Because sociology communicates within society, no competent observer can describ
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 34 · argued · The sequence of world relations can be formalised: "Eine Möglichkeit, die epistemologischen Beschränkungen der jeweiligen historisch-epochalen Arten der Erfassung von Welt zu überwinden liegt darin, ihre Entwicklungsfolge der Weltenfassungen und Weltzustände selbst zu formalisieren und übergreifende Muster darin auszuweisen." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

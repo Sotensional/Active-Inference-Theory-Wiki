@@ -17,6 +17,7 @@ Humans first pursued joint goals in face-to-face cooperation and only later form
 Supports [[Shared culture cannot explain emerging order]]
 Limits [[Shared goals rest on shared narratives]]
 Supports [[Levels of social systems evolved historically]]
+Limits [[Persons arise from the collective]]
 Relates [[Dyadic order does not scale to populations]]
 
 ***

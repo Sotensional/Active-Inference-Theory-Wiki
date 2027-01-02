@@ -9,7 +9,7 @@ Societies differ in their primary form of differentiation, that is, in whether t
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 88 fn. · cited (Breuer) · Only heuristic value: "diese hat aber lediglich heuristischen Wert, denn diesem Schema wurde im Verweis auf historische Fakten widersprochen" | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

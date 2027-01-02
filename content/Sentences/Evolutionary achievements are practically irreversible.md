@@ -9,7 +9,7 @@ Once a society depends on achievements such as writing or money, it can return t
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 157 · empirical · Societies have fallen back to lower complexity: "Tatsächlich jedoch weist die Kulturevolution und Zivilisationsgeschichte auch Innovationsstagnationen oder Abstiege von einem einmal erreichten Komplexitätsniveau kultureller Performanzen und technischer Mittel auf." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections

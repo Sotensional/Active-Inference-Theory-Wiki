@@ -20,6 +20,7 @@ Physical, chemical and biological events affect society only if they are perceiv
 Derivation from [[Communication requires participating consciousness]]
 Derivation from [[Communication cannot perceive]]
 Limits [[Environment enables agency beyond information]]
+Limits [[Selection needs something beneath communication]]
 
 ***
 ##### Metadata

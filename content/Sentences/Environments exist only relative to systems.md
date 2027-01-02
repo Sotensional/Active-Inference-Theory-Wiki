@@ -9,6 +9,7 @@ An environment exists only as the environment of a system; the system is the con
 | Luhmann-Lexikon 2005 | "System, autopoietisches" | argued · The system is the condition of the environment: "Umwelt ist nicht Voraussetzung von System, sondern System ist Voraussetzung von Umwelt" | [](https://d-nb.info/97394272X) |
 | Luhmann-Lexikon 2005 | "Umwelt" | defined · No environment in itself: "immer nur in Bezug auf etwas, z.B. ein System" | [](https://d-nb.info/97394272X) |
 | Fuchs 2015 | DAS Sinnsystem. Prospekt einer sehr allgemeinen Theorie | p. 32 · argued · Seen from the system: "Sie ist immer Umwelt-von-Systemen-aus." | [](https://doi.org/10.5771/9783845277288) |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 152 · cited (Haidle et al.) · Specific functional environment: "the sum of the cultural and social aspects of the environment of an organism or a group, plus the section of the natural environment which affects, or is affected by, the organism or the group" | [](https://doi.org/10.5771/9783748906582) |
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |

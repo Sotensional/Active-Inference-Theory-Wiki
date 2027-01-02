@@ -17,7 +17,6 @@ Systems exist only as results of real observations, made by themselves or by oth
 ### Connections
 Derivation from [[Every statement depends on an observer]]
 Relates [[Systems exists]]
-Relates [[Analysts cannot freely choose system boundaries]]
 Relates [[Markov blankets are model-relative]]
 
 ***

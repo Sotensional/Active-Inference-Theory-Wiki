@@ -17,6 +17,7 @@ Freedom of choice does not apply to social [[Terms/System|systems]], because the
 Derivation from [[Social systems arrange meaning without knowing it]]
 Limits [[Cultural groups act as collective agents]]
 Limits [[Organisations consist of decisions]]
+Limits [[The future of the future becomes negotiable]]
 
 ***
 ##### Metadata

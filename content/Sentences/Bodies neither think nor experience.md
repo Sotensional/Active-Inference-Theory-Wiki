@@ -10,7 +10,7 @@ The body is the indispensable infrastructure of meaning, but meaning is not embo
 ##### Counter
 | Handle | Title | Summary of relevant evidence | Link |
 | ------ | ----- | ---------------------------- | ---- |
-|        |       |                              |      |
+| Löffler 2019 | Generative Realitäten I. Die Technologische Zivilisation als neue Achsenzeit und Zivilisationsstufe | p. 55 fn. · argued · Thinking is itself a relation of matter: "Das 'Denken' ist nun selbst eine unter historischen Bedingungen entstandene und entstehende Form der Materierelation." | [](https://doi.org/10.5771/9783748906582) |
 
 ***
 ### Connections
